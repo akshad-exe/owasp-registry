@@ -8,8 +8,8 @@ No single comprehensive registry of OWASP projects exists across GitHub — this
 
 | Resource | Count | Description |
 |----------|-------|-------------|
-| **Organizations** | 20+ | All known OWASP GitHub orgs (main + project-specific) |
-| **Repositories** | 1,500+ | Every repo across all orgs with rich metadata |
+| **Organizations** | 18 | All known OWASP GitHub orgs (main + project-specific) |
+| **Repositories** | 1,874+ | Every repo across all orgs with rich metadata |
 | **Contribution Data** | Per-repo | Good-first-issue counts, help-wanted, language, stars, activity |
 
 ## 🗂️ Data Structure
@@ -22,9 +22,9 @@ owasp-registry/
 │   ├── by-org/                 # Per-org repo lists
 │   └── by-language/            # Repos grouped by language
 ├── scripts/
-│   ├── fetch-all.ts            # Fetch fresh data from GitHub API
-│   ├── enrich.ts               # Add contribution labels, good-first-issue counts
-│   └── generate-pages.ts       # Build static site for GitHub Pages
+│   ├── fetch-all.mjs           # Fetch fresh data from GitHub API (gh CLI)
+│   ├── enrich.mjs              # Add contribution labels, good-first-issue counts
+│   └── generate-pages.mjs      # Build static site for GitHub Pages
 ├── site/                       # Static site (GitHub Pages)
 │   ├── index.html              # Searchable table
 │   ├── orgs.html               # Org browser
@@ -32,6 +32,33 @@ owasp-registry/
 ├── package.json
 └── README.md
 ```
+
+## 🏢 All OWASP Organizations (18)
+
+| Org | Name | Maturity | Repos | Description |
+|-----|------|----------|-------|-------------|
+| [OWASP](https://github.com/OWASP) | The OWASP Foundation | 🏆 Flagship | 1,446 | Main foundation org — core projects, Top 10, Cheat Sheets |
+| [OWASP-Foundation](https://github.com/OWASP-Foundation) | OWASP Foundation (Ops) | 🏛️ Foundation | 22 | Operations staff repos separate from community projects |
+| [CycloneDX](https://github.com/CycloneDX) | CycloneDX BOM Standard | 🏆 Flagship | 70 | SBOM/SaaSBOM/CBOM/OBOM/VEX standard (ECMA-424) |
+| [DependencyTrack](https://github.com/DependencyTrack) | Dependency-Track | 🏆 Flagship | 22 | Component analysis platform for supply chain risk |
+| [DefectDojo](https://github.com/DefectDojo) | DefectDojo | 🏆 Flagship | 31 | DevSecOps, ASPM & Vulnerability Management |
+| [juice-shop](https://github.com/juice-shop) | OWASP Juice Shop | 🏆 Flagship | 12 | Insecure web app for training, CTFs, tool testing |
+| [owasp-amass](https://github.com/owasp-amass) | OWASP Amass | 🏆 Flagship | 10 | Attack Surface Mapping & Asset Discovery |
+| [owasp-modsecurity](https://github.com/owasp-modsecurity) | OWASP ModSecurity | 🏆 Flagship | 9 | Open source WAF |
+| [coreruleset](https://github.com/coreruleset) | CRS Project | 🏆 Flagship | 54 | Core Rule Set — first line of defense for WAFs |
+| [owtf](https://github.com/owtf) | OWASP OWTF | 🏆 Flagship | 26 | Offensive Web Testing Framework |
+| [owaspsamm](https://github.com/owaspsamm) | OWASP SAMM | 🏆 Flagship | 21 | Software Assurance Maturity Model |
+| [zaproxy](https://github.com/zaproxy) | ZAP | 🏆 Flagship | 48 | Zed Attack Proxy — DAST scanner |
+| [corazawaf](https://github.com/corazawaf) | Coraza WAF | 🚀 Production | 20 | Go-based Web Application Firewall |
+| [SasanLabs](https://github.com/SasanLabs) | SasanLabs | 🚀 Production | 14 | Security training labs & vulnerable apps |
+| [owasp-noir](https://github.com/owasp-noir) | OWASP Noir | 🌱 Incubator | 11 | Endpoint hunting, Shadow API discovery, Attack Surface mapping |
+| [GenAI-Security-Project](https://github.com/GenAI-Security-Project) | GenAI Security Project | 🌱 Incubator | 16 | LLM/GenAI security, FinBot CTF, Top 10 for LLMs |
+| [OWASP-ASI](https://github.com/OWASP-ASI) | Agentic Security Initiative | 🌱 Incubator | 2 | AI agent security research |
+| [owasp-oasis](https://github.com/owasp-oasis) | OASIS | 🌱 Incubator | 40 | Open-source AI Security Improvement Squad |
+
+**Maturity Legend:** 🏆 Flagship = Core/flagship projects | 🏛️ Foundation = Foundation ops | 🚀 Production = Production-ready | 🌱 Incubator = Incubating projects
+
+Total: **1,874+ repositories** across all orgs.
 
 ## 🚀 Quick Start
 
@@ -52,9 +79,16 @@ npm run build
 npm run dev
 ```
 
-## 🔑 Required Token
+## 🔑 Authentication
 
-Create a GitHub Personal Access Token with `public_repo` scope:
+Uses your existing **`gh` CLI auth** — no extra token needed:
+
+```bash
+gh auth status  # verify you're logged in
+npm run fetch   # uses gh api under the hood
+```
+
+If you need a fresh token with `public_repo` scope:
 
 ```bash
 export GH_TOKEN="ghp_xxx"
