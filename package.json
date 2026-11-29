@@ -1,0 +1,20 @@
+{
+  "name": "owasp-registry",
+  "version": "1.0.0",
+  "description": "Unified registry of all OWASP GitHub organizations and repositories",
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/fetch-all.mjs",
+    "enrich": "node scripts/enrich.mjs",
+    "build": "node scripts/generate-pages.mjs",
+    "dev": "npx serve site -p 3000",
+    "all": "npm run fetch && npm run enrich && npm run build"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "serve": "^14.2.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

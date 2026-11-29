@@ -1,0 +1,25 @@
+[
+  {
+    "org": "OWASP",
+    "repo": "www-committee-chapter",
+    "full_name": "OWASP/www-committee-chapter",
+    "url": "https://github.com/OWASP/www-committee-chapter",
+    "description": "OWASP Foundation Web Respository",
+    "language": "PostScript",
+    "stars": 16,
+    "forks": 26,
+    "open_issues": 2,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-10-28T10:32:41Z",
+    "created_at": "2020-08-06T20:13:19Z",
+    "archived": false,
+    "license": null,
+    "default_branch": "master",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 54504,
+    "watchers": 16
+  }
+]

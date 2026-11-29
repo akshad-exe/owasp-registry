@@ -1,0 +1,25 @@
+[
+  {
+    "org": "OWASP",
+    "repo": "Patton",
+    "full_name": "OWASP/Patton",
+    "url": "https://github.com/OWASP/Patton",
+    "description": "The clever vulnerability dependency finder",
+    "language": "Gherkin",
+    "stars": 3,
+    "forks": 1,
+    "open_issues": 0,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2021-04-29T08:28:58Z",
+    "created_at": "2019-08-28T14:13:36Z",
+    "archived": true,
+    "license": "Apache-2.0",
+    "default_branch": "master",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 3179,
+    "watchers": 3
+  }
+]

@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organizations — OWASP Registry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --bg: #0d1117; --bg-elevated: #161b22; --border: #30363d; --fg: #e6edf3; --fg-muted: #8b949e; --accent: #58a6ff; --success: #3fb950; --warning: #d29922; --card: #161b22; }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--fg); line-height: 1.6; min-height: 100vh; }
+    .container { max-width: 1000px; margin: 0 auto; padding: 2rem; }
+    header { margin-bottom: 2rem; }
+    h1 { font-size: 2rem; font-weight: 700; }
+    .back { display: inline-block; margin-bottom: 1rem; color: var(--accent); text-decoration: none; font-size: 0.9rem; }
+    .back:hover { text-decoration: underline; }
+    .org-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 1.5rem; }
+    .org-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; transition: transform 0.2s, box-shadow 0.2s; }
+    .org-card:hover { transform: translateY(-4px); box-shadow: 0 12px 24px rgba(0,0,0,0.3); }
+    .org-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+    .org-avatar { width: 56px; height: 56px; border-radius: 8px; }
+    .org-info h2 { font-size: 1.1rem; font-weight: 600; }
+    .org-info p { color: var(--fg-muted); font-size: 0.85rem; }
+    .maturity { display: inline-block; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.65rem; font-weight: 700; text-transform: uppercase; }
+    .maturity-flagship { background: rgba(63,185,80,0.2); color: var(--success); border: 1px solid var(--success); }
+    .maturity-production { background: rgba(88,166,255,0.2); color: var(--accent); border: 1px solid var(--accent); }
+    .maturity-incubator { background: rgba(210,153,34,0.2); color: var(--warning); border: 1px solid var(--warning); }
+    .maturity-foundation { background: rgba(163,113,247,0.2); color: #a371f7; border: 1px solid #a371f7; }
+    .org-stats { display: flex; gap: 1.5rem; margin: 1rem 0; font-size: 0.85rem; color: var(--fg-muted); }
+    .org-stat { display: flex; align-items: center; gap: 0.35rem; }
+    .org-stat strong { color: var(--fg); font-family: 'JetBrains Mono', monospace; }
+    .top-repos { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+    .top-repos h4 { font-size: 0.8rem; color: var(--fg-muted); margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 0.05em; }
+    .top-repo { display: flex; justify-content: space-between; align-items: center; padding: 0.35rem 0; font-size: 0.8rem; }
+    .top-repo a { color: var(--accent); text-decoration: none; font-family: 'JetBrains Mono', monospace; }
+    .top-repo a:hover { text-decoration: underline; }
+    .top-repo span { color: var(--warning); font-family: 'JetBrains Mono', monospace; }
+    footer { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border); color: var(--fg-muted); font-size: 0.85rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a href="index.html" class="back">← Back to Registry</a>
+      <h1>OWASP Organizations</h1>
+      <p style="color: var(--fg-muted); margin-top: 0.5rem;">18 organizations • 1874 total repositories</p>
+    </header>
+
+    <div class="org-grid">
+      
+        <div class="org-card">
+          <div class="org-header">
+            <img src="https://avatars.githubusercontent.com/u/155815?v=4" alt="" class="org-avatar">
+            <div class="org-info">
+              <h2>OWASP</h2>
+              <p>OWASP</p>
+            </div>
+            <span class="maturity maturity-flagship">flagship</span>
+          </div>
+          <div class="org-stats">
+            <span class="org-stat"><strong>1446</strong> repos</span>
+            <span class="org-stat"><strong>13,086</strong> followers</span>
+            <span class="org-stat"><strong>0</strong> GFI</span>
+            <span class="org-stat"><strong>0</strong> Help Wanted</span>
+          </div>
+          <div class="top-repos">
+            <h4>Top Repositories</h4>
+            
+              <div class="top-repo">
+                <a href="https://github.com/OWASP/CheatSheetSeries" target="_blank" rel="noopener">CheatSheetSeries</a>
+                <span>★ 34231</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/OWASP/mastg" target="_blank" rel="noopener">mastg</a>
+                <span>★ 13379</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/OWASP/wstg" target="_blank" rel="noopener">wstg</a>
+                <span>★ 10493</span>
+              </div>
+            
+          </div>
+          <div style="margin-top: 1rem;">
+            <a href="https://github.com/OWASP" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; font-size: 0.85rem;">View all repositories →</a>
+          </div>
+        </div>
+        
+        <div class="org-card">
+          <div class="org-header">
+            <img src="https://avatars.githubusercontent.com/u/26266956?v=4" alt="" class="org-avatar">
+            <div class="org-info">
+              <h2>OWASP Foundation</h2>
+              <p>OWASP-Foundation</p>
+            </div>
+            <span class="maturity maturity-foundation">foundation</span>
+          </div>
+          <div class="org-stats">
+            <span class="org-stat"><strong>22</strong> repos</span>
+            <span class="org-stat"><strong>67</strong> followers</span>
+            <span class="org-stat"><strong>0</strong> GFI</span>
+            <span class="org-stat"><strong>0</strong> Help Wanted</span>
+          </div>
+          <div class="top-repos">
+            <h4>Top Repositories</h4>
+            
+              <div class="top-repo">
+                <a href="https://github.com/OWASP-Foundation/OWASP-wiki-md" target="_blank" rel="noopener">OWASP-wiki-md</a>
+                <span>★ 21</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/OWASP-Foundation/Project-Handbook" target="_blank" rel="noopener">Project-Handbook</a>
+                <span>★ 19</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/OWASP-Foundation/owaspadmin-azurefunctions" target="_blank" rel="noopener">owaspadmin-azurefunctions</a>
+                <span>★ 7</span>
+              </div>
+            
+          </div>
+          <div style="margin-top: 1rem;">
+            <a href="https://github.com/OWASP-Foundation" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; font-size: 0.85rem;">View all repositories →</a>
+          </div>
+        </div>
+        
+        <div class="org-card">
+          <div class="org-header">
+            <img src="https://avatars.githubusercontent.com/u/29029855?v=4" alt="" class="org-avatar">
+            <div class="org-info">
+              <h2>CycloneDX BOM Standard</h2>
+              <p>CycloneDX</p>
+            </div>
+            <span class="maturity maturity-flagship">flagship</span>
+          </div>
+          <div class="org-stats">
+            <span class="org-stat"><strong>70</strong> repos</span>
+            <span class="org-stat"><strong>983</strong> followers</span>
+            <span class="org-stat"><strong>0</strong> GFI</span>
+            <span class="org-stat"><strong>0</strong> Help Wanted</span>
+          </div>
+          <div class="top-repos">
+            <h4>Top Repositories</h4>
+            
+              <div class="top-repo">
+                <a href="https://github.com/CycloneDX/specification" target="_blank" rel="noopener">specification</a>
+                <span>★ 588</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/CycloneDX/cyclonedx-cli" target="_blank" rel="noopener">cyclonedx-cli</a>
+                <span>★ 565</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/CycloneDX/cyclonedx-python" target="_blank" rel="noopener">cyclonedx-python</a>
+                <span>★ 408</span>
+              </div>
+            
+          </div>
+          <div style="margin-top: 1rem;">
+            <a href="https://github.com/CycloneDX" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; font-size: 0.85rem;">View all repositories →</a>
+          </div>
+        </div>
+        
+        <div class="org-card">
+          <div class="org-header">
+            <img src="https://avatars.githubusercontent.com/u/40258585?v=4" alt="" class="org-avatar">
+            <div class="org-info">
+              <h2>Dependency-Track</h2>
+              <p>DependencyTrack</p>
+            </div>
+            <span class="maturity maturity-flagship">flagship</span>
+          </div>
+          <div class="org-stats">
+            <span class="org-stat"><strong>22</strong> repos</span>
+            <span class="org-stat"><strong>574</strong> followers</span>
+            <span class="org-stat"><strong>0</strong> GFI</span>
+            <span class="org-stat"><strong>0</strong> Help Wanted</span>
+          </div>
+          <div class="top-repos">
+            <h4>Top Repositories</h4>
+            
+              <div class="top-repo">
+                <a href="https://github.com/DependencyTrack/dependency-track" target="_blank" rel="noopener">dependency-track</a>
+                <span>★ 4544</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/DependencyTrack/frontend" target="_blank" rel="noopener">frontend</a>
+                <span>★ 187</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/DependencyTrack/hyades" target="_blank" rel="noopener">hyades</a>
+                <span>★ 103</span>
+              </div>
+            
+          </div>
+          <div style="margin-top: 1rem;">
+            <a href="https://github.com/DependencyTrack" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; font-size: 0.85rem;">View all repositories →</a>
+          </div>
+        </div>
+        
+        <div class="org-card">
+          <div class="org-header">
+            <img src="https://avatars.githubusercontent.com/u/35606478?v=4" alt="" class="org-avatar">
+            <div class="org-info">
+              <h2>DefectDojo</h2>
+              <p>DefectDojo</p>
+            </div>
+            <span class="maturity maturity-flagship">flagship</span>
+          </div>
+          <div class="org-stats">
+            <span class="org-stat"><strong>31</strong> repos</span>
+            <span class="org-stat"><strong>354</strong> followers</span>
+            <span class="org-stat"><strong>0</strong> GFI</span>
+            <span class="org-stat"><strong>0</strong> Help Wanted</span>
+          </div>
+          <div class="top-repos">
+            <h4>Top Repositories</h4>
+            
+              <div class="top-repo">
+                <a href="https://github.com/DefectDojo/django-DefectDojo" target="_blank" rel="noopener">django-DefectDojo</a>
+                <span>★ 5294</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/DefectDojo/sample-scan-files" target="_blank" rel="noopener">sample-scan-files</a>
+                <span>★ 86</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/DefectDojo/defectdojo_api" target="_blank" rel="noopener">defectdojo_api</a>
+                <span>★ 43</span>
+              </div>
+            
+          </div>
+          <div style="margin-top: 1rem;">
+            <a href="https://github.com/DefectDojo" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; font-size: 0.85rem;">View all repositories →</a>
+          </div>
+        </div>
+        
+        <div class="org-card">
+          <div class="org-header">
+            <img src="https://avatars.githubusercontent.com/u/83415759?v=4" alt="" class="org-avatar">
+            <div class="org-info">
+              <h2>OWASP Juice Shop</h2>
+              <p>juice-shop</p>
+            </div>
+            <span class="maturity maturity-flagship">flagship</span>
+          </div>
+          <div class="org-stats">
+            <span class="org-stat"><strong>12</strong> repos</span>
+            <span class="org-stat"><strong>619</strong> followers</span>
+            <span class="org-stat"><strong>0</strong> GFI</span>
+            <span class="org-stat"><strong>0</strong> Help Wanted</span>
+          </div>
+          <div class="top-repos">
+            <h4>Top Repositories</h4>
+            
+              <div class="top-repo">
+                <a href="https://github.com/juice-shop/juice-shop" target="_blank" rel="noopener">juice-shop</a>
+                <span>★ 14577</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/juice-shop/juice-shop-ctf" target="_blank" rel="noopener">juice-shop-ctf</a>
+                <span>★ 485</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/juice-shop/multi-juicer" target="_blank" rel="noopener">multi-juicer</a>
+                <span>★ 332</span>
+              </div>
+            
+          </div>
+          <div style="margin-top: 1rem;">
+            <a href="https://github.com/juice-shop" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; font-size: 0.85rem;">View all repositories →</a>
+          </div>
+        </div>
+        
+        <div class="org-card">
+          <div class="org-header">
+            <img src="https://avatars.githubusercontent.com/u/128647419?v=4" alt="" class="org-avatar">
+            <div class="org-info">
+              <h2>OWASP Amass Project</h2>
+              <p>owasp-amass</p>
+            </div>
+            <span class="maturity maturity-flagship">flagship</span>
+          </div>
+          <div class="org-stats">
+            <span class="org-stat"><strong>10</strong> repos</span>
+            <span class="org-stat"><strong>837</strong> followers</span>
+            <span class="org-stat"><strong>0</strong> GFI</span>
+            <span class="org-stat"><strong>0</strong> Help Wanted</span>
+          </div>
+          <div class="top-repos">
+            <h4>Top Repositories</h4>
+            
+              <div class="top-repo">
+                <a href="https://github.com/owasp-amass/amass" target="_blank" rel="noopener">amass</a>
+                <span>★ 15573</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/owasp-amass/open-asset-model" target="_blank" rel="noopener">open-asset-model</a>
+                <span>★ 70</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/owasp-amass/amass-docker-compose" target="_blank" rel="noopener">amass-docker-compose</a>
+                <span>★ 55</span>
+              </div>
+            
+          </div>
+          <div style="margin-top: 1rem;">
+            <a href="https://github.com/owasp-amass" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; font-size: 0.85rem;">View all repositories →</a>
+          </div>
+        </div>
+        
+        <div class="org-card">
+          <div class="org-header">
+            <img src="https://avatars.githubusercontent.com/u/157431874?v=4" alt="" class="org-avatar">
+            <div class="org-info">
+              <h2>OWASP ModSecurity</h2>
+              <p>owasp-modsecurity</p>
+            </div>
+            <span class="maturity maturity-flagship">flagship</span>
+          </div>
+          <div class="org-stats">
+            <span class="org-stat"><strong>9</strong> repos</span>
+            <span class="org-stat"><strong>241</strong> followers</span>
+            <span class="org-stat"><strong>0</strong> GFI</span>
+            <span class="org-stat"><strong>0</strong> Help Wanted</span>
+          </div>
+          <div class="top-repos">
+            <h4>Top Repositories</h4>
+            
+              <div class="top-repo">
+                <a href="https://github.com/owasp-modsecurity/ModSecurity" target="_blank" rel="noopener">ModSecurity</a>
+                <span>★ 9896</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/owasp-modsecurity/ModSecurity-nginx" target="_blank" rel="noopener">ModSecurity-nginx</a>
+                <span>★ 1865</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/owasp-modsecurity/ModSecurity-apache" target="_blank" rel="noopener">ModSecurity-apache</a>
+                <span>★ 101</span>
+              </div>
+            
+          </div>
+          <div style="margin-top: 1rem;">
+            <a href="https://github.com/owasp-modsecurity" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; font-size: 0.85rem;">View all repositories →</a>
+          </div>
+        </div>
+        
+        <div class="org-card">
+          <div class="org-header">
+            <img src="https://avatars.githubusercontent.com/u/60900565?v=4" alt="" class="org-avatar">
+            <div class="org-info">
+              <h2>CRS Project</h2>
+              <p>coreruleset</p>
+            </div>
+            <span class="maturity maturity-flagship">flagship</span>
+          </div>
+          <div class="org-stats">
+            <span class="org-stat"><strong>54</strong> repos</span>
+            <span class="org-stat"><strong>290</strong> followers</span>
+            <span class="org-stat"><strong>0</strong> GFI</span>
+            <span class="org-stat"><strong>0</strong> Help Wanted</span>
+          </div>
+          <div class="top-repos">
+            <h4>Top Repositories</h4>
+            
+              <div class="top-repo">
+                <a href="https://github.com/coreruleset/coreruleset" target="_blank" rel="noopener">coreruleset</a>
+                <span>★ 3377</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/coreruleset/modsecurity-crs-docker" target="_blank" rel="noopener">modsecurity-crs-docker</a>
+                <span>★ 463</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/coreruleset/go-ftw" target="_blank" rel="noopener">go-ftw</a>
+                <span>★ 192</span>
+              </div>
+            
+          </div>
+          <div style="margin-top: 1rem;">
+            <a href="https://github.com/coreruleset" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; font-size: 0.85rem;">View all repositories →</a>
+          </div>
+        </div>
+        
+        <div class="org-card">
+          <div class="org-header">
+            <img src="https://avatars.githubusercontent.com/u/1230211?v=4" alt="" class="org-avatar">
+            <div class="org-info">
+              <h2>OWASP OWTF</h2>
+              <p>owtf</p>
+            </div>
+            <span class="maturity maturity-flagship">flagship</span>
+          </div>
+          <div class="org-stats">
+            <span class="org-stat"><strong>26</strong> repos</span>
+            <span class="org-stat"><strong>52</strong> followers</span>
+            <span class="org-stat"><strong>0</strong> GFI</span>
+            <span class="org-stat"><strong>0</strong> Help Wanted</span>
+          </div>
+          <div class="top-repos">
+            <h4>Top Repositories</h4>
+            
+              <div class="top-repo">
+                <a href="https://github.com/owtf/owtf" target="_blank" rel="noopener">owtf</a>
+                <span>★ 1972</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/owtf/wafbypasser" target="_blank" rel="noopener">wafbypasser</a>
+                <span>★ 81</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/owtf/owtf-docker" target="_blank" rel="noopener">owtf-docker</a>
+                <span>★ 34</span>
+              </div>
+            
+          </div>
+          <div style="margin-top: 1rem;">
+            <a href="https://github.com/owtf" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; font-size: 0.85rem;">View all repositories →</a>
+          </div>
+        </div>
+        
+        <div class="org-card">
+          <div class="org-header">
+            <img src="https://avatars.githubusercontent.com/u/74980410?v=4" alt="" class="org-avatar">
+            <div class="org-info">
+              <h2>OWASP SAMM</h2>
+              <p>owaspsamm</p>
+            </div>
+            <span class="maturity maturity-flagship">flagship</span>
+          </div>
+          <div class="org-stats">
+            <span class="org-stat"><strong>21</strong> repos</span>
+            <span class="org-stat"><strong>245</strong> followers</span>
+            <span class="org-stat"><strong>0</strong> GFI</span>
+            <span class="org-stat"><strong>0</strong> Help Wanted</span>
+          </div>
+          <div class="top-repos">
+            <h4>Top Repositories</h4>
+            
+              <div class="top-repo">
+                <a href="https://github.com/owaspsamm/core" target="_blank" rel="noopener">core</a>
+                <span>★ 113</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/owaspsamm/sammwise" target="_blank" rel="noopener">sammwise</a>
+                <span>★ 81</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/owaspsamm/dashboard-webapp" target="_blank" rel="noopener">dashboard-webapp</a>
+                <span>★ 22</span>
+              </div>
+            
+          </div>
+          <div style="margin-top: 1rem;">
+            <a href="https://github.com/owaspsamm" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; font-size: 0.85rem;">View all repositories →</a>
+          </div>
+        </div>
+        
+        <div class="org-card">
+          <div class="org-header">
+            <img src="https://avatars.githubusercontent.com/u/6716868?v=4" alt="" class="org-avatar">
+            <div class="org-info">
+              <h2>ZAP</h2>
+              <p>zaproxy</p>
+            </div>
+            <span class="maturity maturity-flagship">flagship</span>
+          </div>
+          <div class="org-stats">
+            <span class="org-stat"><strong>48</strong> repos</span>
+            <span class="org-stat"><strong>1,712</strong> followers</span>
+            <span class="org-stat"><strong>0</strong> GFI</span>
+            <span class="org-stat"><strong>0</strong> Help Wanted</span>
+          </div>
+          <div class="top-repos">
+            <h4>Top Repositories</h4>
+            
+              <div class="top-repo">
+                <a href="https://github.com/zaproxy/zaproxy" target="_blank" rel="noopener">zaproxy</a>
+                <span>★ 16316</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/zaproxy/zap-extensions" target="_blank" rel="noopener">zap-extensions</a>
+                <span>★ 957</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/zaproxy/community-scripts" target="_blank" rel="noopener">community-scripts</a>
+                <span>★ 897</span>
+              </div>
+            
+          </div>
+          <div style="margin-top: 1rem;">
+            <a href="https://github.com/zaproxy" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; font-size: 0.85rem;">View all repositories →</a>
+          </div>
+        </div>
+        
+        <div class="org-card">
+          <div class="org-header">
+            <img src="https://avatars.githubusercontent.com/u/90621731?v=4" alt="" class="org-avatar">
+            <div class="org-info">
+              <h2>Coraza Web Application Firewall</h2>
+              <p>corazawaf</p>
+            </div>
+            <span class="maturity maturity-production">production</span>
+          </div>
+          <div class="org-stats">
+            <span class="org-stat"><strong>20</strong> repos</span>
+            <span class="org-stat"><strong>209</strong> followers</span>
+            <span class="org-stat"><strong>0</strong> GFI</span>
+            <span class="org-stat"><strong>0</strong> Help Wanted</span>
+          </div>
+          <div class="top-repos">
+            <h4>Top Repositories</h4>
+            
+              <div class="top-repo">
+                <a href="https://github.com/corazawaf/coraza" target="_blank" rel="noopener">coraza</a>
+                <span>★ 4065</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/corazawaf/coraza-caddy" target="_blank" rel="noopener">coraza-caddy</a>
+                <span>★ 706</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/corazawaf/coraza-proxy-wasm" target="_blank" rel="noopener">coraza-proxy-wasm</a>
+                <span>★ 226</span>
+              </div>
+            
+          </div>
+          <div style="margin-top: 1rem;">
+            <a href="https://github.com/corazawaf" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; font-size: 0.85rem;">View all repositories →</a>
+          </div>
+        </div>
+        
+        <div class="org-card">
+          <div class="org-header">
+            <img src="https://avatars.githubusercontent.com/u/55012000?v=4" alt="" class="org-avatar">
+            <div class="org-info">
+              <h2>SasanLabs</h2>
+              <p>SasanLabs</p>
+            </div>
+            <span class="maturity maturity-production">production</span>
+          </div>
+          <div class="org-stats">
+            <span class="org-stat"><strong>14</strong> repos</span>
+            <span class="org-stat"><strong>45</strong> followers</span>
+            <span class="org-stat"><strong>0</strong> GFI</span>
+            <span class="org-stat"><strong>0</strong> Help Wanted</span>
+          </div>
+          <div class="top-repos">
+            <h4>Top Repositories</h4>
+            
+              <div class="top-repo">
+                <a href="https://github.com/SasanLabs/VulnerableApp" target="_blank" rel="noopener">VulnerableApp</a>
+                <span>★ 485</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/SasanLabs/VulnerableApp-facade" target="_blank" rel="noopener">VulnerableApp-facade</a>
+                <span>★ 58</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/SasanLabs/owasp-zap-jwt-addon" target="_blank" rel="noopener">owasp-zap-jwt-addon</a>
+                <span>★ 43</span>
+              </div>
+            
+          </div>
+          <div style="margin-top: 1rem;">
+            <a href="https://github.com/SasanLabs" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; font-size: 0.85rem;">View all repositories →</a>
+          </div>
+        </div>
+        
+        <div class="org-card">
+          <div class="org-header">
+            <img src="https://avatars.githubusercontent.com/u/150104587?v=4" alt="" class="org-avatar">
+            <div class="org-info">
+              <h2>OWASP Noir</h2>
+              <p>owasp-noir</p>
+            </div>
+            <span class="maturity maturity-incubator">incubator</span>
+          </div>
+          <div class="org-stats">
+            <span class="org-stat"><strong>11</strong> repos</span>
+            <span class="org-stat"><strong>108</strong> followers</span>
+            <span class="org-stat"><strong>0</strong> GFI</span>
+            <span class="org-stat"><strong>0</strong> Help Wanted</span>
+          </div>
+          <div class="top-repos">
+            <h4>Top Repositories</h4>
+            
+              <div class="top-repo">
+                <a href="https://github.com/owasp-noir/noir" target="_blank" rel="noopener">noir</a>
+                <span>★ 1517</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/owasp-noir/alibi" target="_blank" rel="noopener">alibi</a>
+                <span>★ 11</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/owasp-noir/noir-passive-rules" target="_blank" rel="noopener">noir-passive-rules</a>
+                <span>★ 6</span>
+              </div>
+            
+          </div>
+          <div style="margin-top: 1rem;">
+            <a href="https://github.com/owasp-noir" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; font-size: 0.85rem;">View all repositories →</a>
+          </div>
+        </div>
+        
+        <div class="org-card">
+          <div class="org-header">
+            <img src="https://avatars.githubusercontent.com/u/249179055?v=4" alt="" class="org-avatar">
+            <div class="org-info">
+              <h2>GenAI Security Project</h2>
+              <p>GenAI-Security-Project</p>
+            </div>
+            <span class="maturity maturity-incubator">incubator</span>
+          </div>
+          <div class="org-stats">
+            <span class="org-stat"><strong>16</strong> repos</span>
+            <span class="org-stat"><strong>415</strong> followers</span>
+            <span class="org-stat"><strong>0</strong> GFI</span>
+            <span class="org-stat"><strong>0</strong> Help Wanted</span>
+          </div>
+          <div class="top-repos">
+            <h4>Top Repositories</h4>
+            
+              <div class="top-repo">
+                <a href="https://github.com/GenAI-Security-Project/agent-control-standard" target="_blank" rel="noopener">agent-control-standard</a>
+                <span>★ 279</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/GenAI-Security-Project/GenAI-LLM-Top10" target="_blank" rel="noopener">GenAI-LLM-Top10</a>
+                <span>★ 183</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/GenAI-Security-Project/finbot-ctf" target="_blank" rel="noopener">finbot-ctf</a>
+                <span>★ 126</span>
+              </div>
+            
+          </div>
+          <div style="margin-top: 1rem;">
+            <a href="https://github.com/GenAI-Security-Project" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; font-size: 0.85rem;">View all repositories →</a>
+          </div>
+        </div>
+        
+        <div class="org-card">
+          <div class="org-header">
+            <img src="https://avatars.githubusercontent.com/u/222023633?v=4" alt="" class="org-avatar">
+            <div class="org-info">
+              <h2>OWASP Gen AI - Agentic Security Initiative</h2>
+              <p>OWASP-ASI</p>
+            </div>
+            <span class="maturity maturity-incubator">incubator</span>
+          </div>
+          <div class="org-stats">
+            <span class="org-stat"><strong>2</strong> repos</span>
+            <span class="org-stat"><strong>30</strong> followers</span>
+            <span class="org-stat"><strong>0</strong> GFI</span>
+            <span class="org-stat"><strong>0</strong> Help Wanted</span>
+          </div>
+          <div class="top-repos">
+            <h4>Top Repositories</h4>
+            
+              <div class="top-repo">
+                <a href="https://github.com/OWASP-ASI/finbot-ctf-demo" target="_blank" rel="noopener">finbot-ctf-demo</a>
+                <span>★ 72</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/OWASP-ASI/FinBot-CTF-workstream" target="_blank" rel="noopener">FinBot-CTF-workstream</a>
+                <span>★ 15</span>
+              </div>
+            
+          </div>
+          <div style="margin-top: 1rem;">
+            <a href="https://github.com/OWASP-ASI" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; font-size: 0.85rem;">View all repositories →</a>
+          </div>
+        </div>
+        
+        <div class="org-card">
+          <div class="org-header">
+            <img src="https://avatars.githubusercontent.com/u/262433231?v=4" alt="" class="org-avatar">
+            <div class="org-info">
+              <h2>OASIS</h2>
+              <p>owasp-oasis</p>
+            </div>
+            <span class="maturity maturity-incubator">incubator</span>
+          </div>
+          <div class="org-stats">
+            <span class="org-stat"><strong>40</strong> repos</span>
+            <span class="org-stat"><strong>19</strong> followers</span>
+            <span class="org-stat"><strong>0</strong> GFI</span>
+            <span class="org-stat"><strong>0</strong> Help Wanted</span>
+          </div>
+          <div class="top-repos">
+            <h4>Top Repositories</h4>
+            
+              <div class="top-repo">
+                <a href="https://github.com/owasp-oasis/project-overview" target="_blank" rel="noopener">project-overview</a>
+                <span>★ 30</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/owasp-oasis/owasp-oasis-app" target="_blank" rel="noopener">owasp-oasis-app</a>
+                <span>★ 5</span>
+              </div>
+            
+              <div class="top-repo">
+                <a href="https://github.com/owasp-oasis/openmrs-module-webservices.rest" target="_blank" rel="noopener">openmrs-module-webservices.rest</a>
+                <span>★ 0</span>
+              </div>
+            
+          </div>
+          <div style="margin-top: 1rem;">
+            <a href="https://github.com/owasp-oasis" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; font-size: 0.85rem;">View all repositories →</a>
+          </div>
+        </div>
+        
+    </div>
+
+    <footer>
+      <p>Data sourced from GitHub API • <a href="https://github.com/akshad-exe/owasp-registry" target="_blank" rel="noopener" style="color: var(--accent);">Source</a></p>
+    </footer>
+  </div>
+</body>
+</html>

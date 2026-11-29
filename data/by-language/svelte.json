@@ -1,0 +1,25 @@
+[
+  {
+    "org": "OWASP",
+    "repo": "www-project-dungeons-and-daemons",
+    "full_name": "OWASP/www-project-dungeons-and-daemons",
+    "url": "https://github.com/OWASP/www-project-dungeons-and-daemons",
+    "description": "This repository contains OWASP Dungeons & Daemons a collection of security games. It's purpose is to promote security awareness and practices.",
+    "language": "Svelte",
+    "stars": 9,
+    "forks": 4,
+    "open_issues": 3,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-23T10:19:08Z",
+    "created_at": "2024-10-21T13:33:45Z",
+    "archived": false,
+    "license": "CC-BY-SA-4.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 23782,
+    "watchers": 9
+  }
+]

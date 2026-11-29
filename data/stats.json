@@ -1,0 +1,55 @@
+{
+  "total_orgs": 18,
+  "total_repos": 1874,
+  "total_stars": 236078,
+  "languages": 40,
+  "by_maturity": {
+    "flagship": 11,
+    "foundation": 1,
+    "production": 2,
+    "incubator": 4
+  },
+  "top_langs": [
+    {
+      "lang": "HTML",
+      "count": 1043
+    },
+    {
+      "lang": "Unknown",
+      "count": 282
+    },
+    {
+      "lang": "Python",
+      "count": 146
+    },
+    {
+      "lang": "Java",
+      "count": 68
+    },
+    {
+      "lang": "JavaScript",
+      "count": 64
+    },
+    {
+      "lang": "Ruby",
+      "count": 50
+    },
+    {
+      "lang": "TypeScript",
+      "count": 39
+    },
+    {
+      "lang": "Go",
+      "count": 37
+    },
+    {
+      "lang": "CSS",
+      "count": 26
+    },
+    {
+      "lang": "Shell",
+      "count": 20
+    }
+  ],
+  "fetched_at": "2026-11-29T04:46:18.900Z"
+}

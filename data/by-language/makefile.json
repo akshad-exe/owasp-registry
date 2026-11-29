@@ -1,0 +1,53 @@
+[
+  {
+    "org": "DependencyTrack",
+    "repo": "hyades",
+    "full_name": "DependencyTrack/hyades",
+    "url": "https://github.com/DependencyTrack/hyades",
+    "description": "Incubating project for decoupling responsibilities from Dependency-Track's monolithic API server into separate, scalable services.",
+    "language": "Makefile",
+    "stars": 103,
+    "forks": 42,
+    "open_issues": 5,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-05-29T14:55:04Z",
+    "created_at": "2022-09-30T08:44:20Z",
+    "archived": true,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 42930,
+    "watchers": 103
+  },
+  {
+    "org": "owtf",
+    "repo": "community-plugins",
+    "full_name": "owtf/community-plugins",
+    "url": "https://github.com/owtf/community-plugins",
+    "description": "3rd party plugins contributed by the community",
+    "language": "Makefile",
+    "stars": 2,
+    "forks": 1,
+    "open_issues": 0,
+    "topics": [
+      "community",
+      "owasp",
+      "owtf",
+      "plugins"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2018-05-05T19:52:08Z",
+    "created_at": "2017-08-15T15:47:26Z",
+    "archived": true,
+    "license": "BSD-3-Clause",
+    "default_branch": "master",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 9,
+    "watchers": 2
+  }
+]
