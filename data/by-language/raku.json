@@ -7,7 +7,7 @@
     "description": "OWASP Joomla Vulnerability Scanner Project https://www.secologist.com/",
     "language": "Raku",
     "stars": 1200,
-    "forks": 249,
+    "forks": 250,
     "open_issues": 24,
     "topics": [
       "0day",

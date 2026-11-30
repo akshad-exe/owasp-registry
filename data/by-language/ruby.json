@@ -995,8 +995,8 @@
     "description": "A taxonomy of all official CycloneDX property namespaces and names",
     "language": "Ruby",
     "stars": 28,
-    "forks": 55,
-    "open_issues": 34,
+    "forks": 56,
+    "open_issues": 35,
     "topics": [
       "cyclonedx",
       "registry",

@@ -1,26 +1,141 @@
 [
   {
     "org": "OWASP",
-    "repo": "Agentic-Evidence",
-    "full_name": "OWASP/Agentic-Evidence",
-    "url": "https://github.com/OWASP/Agentic-Evidence",
-    "description": "Agentic Evidence is an OWASP open-source project advancing security evidence and observability for agentic AI. It enables security practitioners to correlate agent execution, identity, tool calls, authorization decisions, and data flows to investigate incidents, assess evidence integrity, and identify security gaps.",
-    "language": "Python",
-    "stars": 7,
-    "forks": 10,
-    "open_issues": 18,
+    "repo": "www-project-dungeons-and-daemons",
+    "full_name": "OWASP/www-project-dungeons-and-daemons",
+    "url": "https://github.com/OWASP/www-project-dungeons-and-daemons",
+    "description": "This repository contains OWASP Dungeons & Daemons a collection of security games. It's purpose is to promote security awareness and practices.",
+    "language": "Svelte",
+    "stars": 9,
+    "forks": 4,
+    "open_issues": 3,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-11-29T04:39:16Z",
-    "created_at": "2026-10-18T20:24:25Z",
+    "pushed_at": "2026-11-30T10:12:58Z",
+    "created_at": "2024-10-21T13:33:45Z",
     "archived": false,
-    "license": "Apache-2.0",
+    "license": "CC-BY-SA-4.0",
     "default_branch": "main",
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 219,
-    "watchers": 7
+    "size_kb": 23782,
+    "watchers": 9
+  },
+  {
+    "org": "OWASP",
+    "repo": "owasp-java-encoder",
+    "full_name": "OWASP/owasp-java-encoder",
+    "url": "https://github.com/OWASP/owasp-java-encoder",
+    "description": "Contextual output encoding for Java 8+: HTML, JavaScript, CSS, XML and URI components. Zero-dependency core with optional JSP and Jakarta adapters.",
+    "language": "Java",
+    "stars": 551,
+    "forks": 133,
+    "open_issues": 3,
+    "topics": [
+      "css",
+      "html",
+      "jakarta",
+      "java",
+      "javascript",
+      "jsp",
+      "output-encoding",
+      "owasp",
+      "xml",
+      "xss"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T09:27:05Z",
+    "created_at": "2015-03-30T00:16:37Z",
+    "archived": false,
+    "license": "BSD-3-Clause",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 2593,
+    "watchers": 551
+  },
+  {
+    "org": "OWASP",
+    "repo": "wrongsecrets-binaries",
+    "full_name": "OWASP/wrongsecrets-binaries",
+    "url": "https://github.com/OWASP/wrongsecrets-binaries",
+    "description": "Source code for the Binaries of OWASP WrongSecrets",
+    "language": "Shell",
+    "stars": 13,
+    "forks": 7,
+    "open_issues": 3,
+    "topics": [
+      "hacktoberfest"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T08:46:36Z",
+    "created_at": "2022-06-09T04:51:07Z",
+    "archived": false,
+    "license": "AGPL-3.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 17577,
+    "watchers": 13
+  },
+  {
+    "org": "OWASP",
+    "repo": "cornucopia",
+    "full_name": "OWASP/cornucopia",
+    "url": "https://github.com/OWASP/cornucopia",
+    "description": "The source files and tools needed to build the OWASP Cornucopia decks in various languages",
+    "language": "Python",
+    "stars": 160,
+    "forks": 110,
+    "open_issues": 49,
+    "topics": [
+      "appsec",
+      "card-games",
+      "cardgame",
+      "games",
+      "gameserver",
+      "gamification",
+      "owasp",
+      "requirements-analysis",
+      "threat-modeling"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T07:11:50Z",
+    "created_at": "2020-12-15T14:22:02Z",
+    "archived": false,
+    "license": "CC-BY-SA-4.0",
+    "default_branch": "master",
+    "has_discussions": true,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 965469,
+    "watchers": 160
+  },
+  {
+    "org": "OWASP",
+    "repo": "ASVS",
+    "full_name": "OWASP/ASVS",
+    "url": "https://github.com/OWASP/ASVS",
+    "description": "Application Security Verification Standard",
+    "language": "HTML",
+    "stars": 3838,
+    "forks": 860,
+    "open_issues": 119,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T06:45:03Z",
+    "created_at": "2014-10-30T21:39:07Z",
+    "archived": false,
+    "license": "CC-BY-SA-4.0",
+    "default_branch": "master",
+    "has_discussions": true,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 162342,
+    "watchers": 3838
   },
   {
     "org": "OWASP",
@@ -34,7 +149,7 @@
     "open_issues": 19,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-11-29T04:31:17Z",
+    "pushed_at": "2026-11-30T05:16:35Z",
     "created_at": "2019-07-01T15:50:57Z",
     "archived": false,
     "license": "CC-BY-SA-4.0",
@@ -42,39 +157,8 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 222110,
+    "size_kb": 222184,
     "watchers": 670
-  },
-  {
-    "org": "OWASP",
-    "repo": "owasp-ctf-in-a-box",
-    "full_name": "OWASP/owasp-ctf-in-a-box",
-    "url": "https://github.com/OWASP/owasp-ctf-in-a-box",
-    "description": "Self-hosted OWASP CTF kit: one box, one free GitHub org, no cloud dependencies",
-    "language": "TypeScript",
-    "stars": 28,
-    "forks": 30,
-    "open_issues": 29,
-    "topics": [
-      "capture-the-flag",
-      "ctf",
-      "docker-compose",
-      "owasp-ctf",
-      "secure-coding",
-      "security-education",
-      "self-hosted"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-29T04:27:17Z",
-    "created_at": "2026-08-14T00:55:46Z",
-    "archived": false,
-    "license": "MIT",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 16750,
-    "watchers": 28
   },
   {
     "org": "OWASP",
@@ -85,7 +169,7 @@
     "language": "TypeScript",
     "stars": 13,
     "forks": 6,
-    "open_issues": 2,
+    "open_issues": 0,
     "topics": [
       "cryptography",
       "ctf",
@@ -96,7 +180,7 @@
       "security"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-11-29T04:26:31Z",
+    "pushed_at": "2026-11-30T05:02:32Z",
     "created_at": "2026-10-18T23:52:08Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -104,8 +188,81 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 1733,
+    "size_kb": 2798,
     "watchers": 13
+  },
+  {
+    "org": "OWASP",
+    "repo": "OWASP-CRT",
+    "full_name": "OWASP/OWASP-CRT",
+    "url": "https://github.com/OWASP/OWASP-CRT",
+    "description": "An automated tool to verify contributions and generate verifiable credentials for OWASP community members.",
+    "language": "JavaScript",
+    "stars": 5,
+    "forks": 11,
+    "open_issues": 1,
+    "topics": [
+      "automation",
+      "certificates",
+      "community-recognition",
+      "credentials",
+      "owasp"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T04:45:44Z",
+    "created_at": "2026-04-24T18:04:34Z",
+    "archived": false,
+    "license": "MIT",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 6658,
+    "watchers": 5
+  },
+  {
+    "org": "OWASP",
+    "repo": "legacy2mcp",
+    "full_name": "OWASP/legacy2mcp",
+    "url": "https://github.com/OWASP/legacy2mcp",
+    "description": "OWASP legacy2mcp: understand any Python or JS/TS codebase, label every business flow by risk, and turn the flows you approve into a safe, audit-logged MCP server.",
+    "language": "Python",
+    "stars": 15,
+    "forks": 12,
+    "open_issues": 89,
+    "topics": [
+      "ai-agents",
+      "anthropic",
+      "api-integration",
+      "claude",
+      "claude-ai",
+      "codebase-analysis",
+      "enterprise-automation",
+      "javascript",
+      "legacy-code",
+      "legacy-modernization",
+      "llm-tools",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "python",
+      "rest-api",
+      "soap",
+      "typescript",
+      "wsdl",
+      "zeep"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T04:14:08Z",
+    "created_at": "2026-09-07T03:12:22Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 4386,
+    "watchers": 15
   },
   {
     "org": "OWASP",
@@ -114,9 +271,9 @@
     "url": "https://github.com/OWASP/cve-lite-cli",
     "description": "Fast, developer-friendly JS/TS dependency vulnerability scanner with local lockfile scanning, OSV matching, direct vs transitive visibility, --fix, JSON output, and practical remediation guidance.",
     "language": "TypeScript",
-    "stars": 808,
-    "forks": 218,
-    "open_issues": 163,
+    "stars": 810,
+    "forks": 222,
+    "open_issues": 182,
     "topics": [
       "appsec",
       "cve",
@@ -139,7 +296,7 @@
       "vulnerability-scanner"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-11-29T03:14:07Z",
+    "pushed_at": "2026-11-30T01:43:53Z",
     "created_at": "2026-03-27T21:27:59Z",
     "archived": false,
     "license": "MIT",
@@ -147,45 +304,8 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 30803,
-    "watchers": 808
-  },
-  {
-    "org": "OWASP",
-    "repo": "openshield",
-    "full_name": "OWASP/openshield",
-    "url": "https://github.com/OWASP/openshield",
-    "description": "Open source CSPM for Azure - scan for misconfigurations and quantum-unsafe cryptography, map findings to CIS/NIST/ISO27001/SOC2, and fix them with one command",
-    "language": "Python",
-    "stars": 68,
-    "forks": 71,
-    "open_issues": 17,
-    "topics": [
-      "azure-devops",
-      "azure-security",
-      "cloud-security",
-      "compliance",
-      "cspm",
-      "devsecops-pipeline",
-      "misconfiguration",
-      "open-source",
-      "owasp",
-      "post-quantum-cryptography",
-      "python",
-      "security-scanner",
-      "security-tools"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-29T01:38:32Z",
-    "created_at": "2026-04-25T13:49:11Z",
-    "archived": false,
-    "license": "MIT",
-    "default_branch": "dev",
-    "has_discussions": true,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 2553,
-    "watchers": 68
+    "size_kb": 30875,
+    "watchers": 810
   },
   {
     "org": "OWASP",
@@ -194,7 +314,7 @@
     "url": "https://github.com/OWASP/www-project-agent-memory-guard",
     "description": "Runtime defense against memory poisoning in AI agents (OWASP ASI06). Drop-in for LangChain, OpenAI Agents, AutoGen, CrewAI and mem0.",
     "language": "Python",
-    "stars": 214,
+    "stars": 215,
     "forks": 65,
     "open_issues": 29,
     "topics": [
@@ -220,7 +340,7 @@
       "security"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-11-29T01:05:41Z",
+    "pushed_at": "2026-11-30T01:05:49Z",
     "created_at": "2026-02-16T21:59:18Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -228,8 +348,289 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 4681,
-    "watchers": 214
+    "size_kb": 4703,
+    "watchers": 215
+  },
+  {
+    "org": "OWASP",
+    "repo": "owasp-ctf-in-a-box",
+    "full_name": "OWASP/owasp-ctf-in-a-box",
+    "url": "https://github.com/OWASP/owasp-ctf-in-a-box",
+    "description": "Self-hosted OWASP CTF kit: one box, one free GitHub org, no cloud dependencies",
+    "language": "TypeScript",
+    "stars": 28,
+    "forks": 31,
+    "open_issues": 25,
+    "topics": [
+      "capture-the-flag",
+      "ctf",
+      "docker-compose",
+      "owasp-ctf",
+      "secure-coding",
+      "security-education",
+      "self-hosted"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T00:42:26Z",
+    "created_at": "2026-08-14T00:55:46Z",
+    "archived": false,
+    "license": "MIT",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 17101,
+    "watchers": 28
+  },
+  {
+    "org": "OWASP",
+    "repo": "wstg",
+    "full_name": "OWASP/wstg",
+    "url": "https://github.com/OWASP/wstg",
+    "description": "The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.",
+    "language": "CSS",
+    "stars": 10522,
+    "forks": 1764,
+    "open_issues": 9,
+    "topics": [
+      "application-security",
+      "appsec",
+      "best-practices",
+      "bugbounty",
+      "guide",
+      "hacking",
+      "hacktoberfest",
+      "owasp",
+      "penetration-testing",
+      "pentesting",
+      "security"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T00:21:44Z",
+    "created_at": "2017-05-14T23:20:40Z",
+    "archived": false,
+    "license": "CC-BY-SA-4.0",
+    "default_branch": "master",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 30289,
+    "watchers": 10522
+  },
+  {
+    "org": "OWASP",
+    "repo": "Nest",
+    "full_name": "OWASP/Nest",
+    "url": "https://github.com/OWASP/Nest",
+    "description": "Your gateway to OWASP. Discover, engage, and help shape the future!",
+    "language": "Python",
+    "stars": 489,
+    "forks": 798,
+    "open_issues": 493,
+    "topics": [
+      "django",
+      "graphql",
+      "gsoc",
+      "gsoc-2027",
+      "gsoc2027",
+      "heroui",
+      "nextjs",
+      "python",
+      "react",
+      "rest",
+      "tailwindcss",
+      "typescript"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T00:14:30Z",
+    "created_at": "2024-08-27T21:47:35Z",
+    "archived": false,
+    "license": "MIT",
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 1060069,
+    "watchers": 489
+  },
+  {
+    "org": "OWASP",
+    "repo": "Agentic-Evidence",
+    "full_name": "OWASP/Agentic-Evidence",
+    "url": "https://github.com/OWASP/Agentic-Evidence",
+    "description": "Agentic Evidence is an OWASP open-source project advancing security evidence and observability for agentic AI. It enables security practitioners to correlate agent execution, identity, tool calls, authorization decisions, and data flows to investigate incidents, assess evidence integrity, and identify security gaps.",
+    "language": "Python",
+    "stars": 7,
+    "forks": 11,
+    "open_issues": 28,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-29T22:22:57Z",
+    "created_at": "2026-10-18T20:24:25Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 237,
+    "watchers": 7
+  },
+  {
+    "org": "OWASP",
+    "repo": "www-project-ai-security-and-privacy-guide",
+    "full_name": "OWASP/www-project-ai-security-and-privacy-guide",
+    "url": "https://github.com/OWASP/www-project-ai-security-and-privacy-guide",
+    "description": "OWASP Foundation Web Respository",
+    "language": "HTML",
+    "stars": 444,
+    "forks": 149,
+    "open_issues": 71,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-29T22:13:03Z",
+    "created_at": "2023-01-25T16:58:18Z",
+    "archived": false,
+    "license": null,
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 76562,
+    "watchers": 444
+  },
+  {
+    "org": "OWASP",
+    "repo": "www-event-appsecil",
+    "full_name": "OWASP/www-event-appsecil",
+    "url": "https://github.com/OWASP/www-event-appsecil",
+    "description": null,
+    "language": "HTML",
+    "stars": 1,
+    "forks": 13,
+    "open_issues": 0,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-29T19:34:03Z",
+    "created_at": "2020-08-20T13:05:24Z",
+    "archived": false,
+    "license": null,
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 540682,
+    "watchers": 1
+  },
+  {
+    "org": "OWASP",
+    "repo": "openshield",
+    "full_name": "OWASP/openshield",
+    "url": "https://github.com/OWASP/openshield",
+    "description": "Open source CSPM for Azure - scan for misconfigurations and quantum-unsafe cryptography, map findings to CIS/NIST/ISO27001/SOC2, and fix them with one command",
+    "language": "Python",
+    "stars": 69,
+    "forks": 72,
+    "open_issues": 22,
+    "topics": [
+      "azure-devops",
+      "azure-security",
+      "cloud-security",
+      "compliance",
+      "cspm",
+      "devsecops-pipeline",
+      "misconfiguration",
+      "open-source",
+      "owasp",
+      "post-quantum-cryptography",
+      "python",
+      "security-scanner",
+      "security-tools"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-29T18:53:59Z",
+    "created_at": "2026-04-25T13:49:11Z",
+    "archived": false,
+    "license": "MIT",
+    "default_branch": "dev",
+    "has_discussions": true,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 2573,
+    "watchers": 69
+  },
+  {
+    "org": "OWASP",
+    "repo": "www-project-it-grc",
+    "full_name": "OWASP/www-project-it-grc",
+    "url": "https://github.com/OWASP/www-project-it-grc",
+    "description": "OWASP Foundation Web Respository",
+    "language": "Python",
+    "stars": 95,
+    "forks": 28,
+    "open_issues": 0,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-29T15:34:14Z",
+    "created_at": "2021-07-28T18:55:03Z",
+    "archived": false,
+    "license": "NOASSERTION",
+    "default_branch": "master",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 2371,
+    "watchers": 95
+  },
+  {
+    "org": "OWASP",
+    "repo": "www-project-threat-model-library",
+    "full_name": "OWASP/www-project-threat-model-library",
+    "url": "https://github.com/OWASP/www-project-threat-model-library",
+    "description": "OWASP Foundation web repository",
+    "language": "Python",
+    "stars": 53,
+    "forks": 17,
+    "open_issues": 10,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-29T12:53:38Z",
+    "created_at": "2025-02-05T14:46:00Z",
+    "archived": false,
+    "license": "MIT",
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 2212,
+    "watchers": 53
+  },
+  {
+    "org": "OWASP",
+    "repo": "OpenCRE",
+    "full_name": "OWASP/OpenCRE",
+    "url": "https://github.com/OWASP/OpenCRE",
+    "description": null,
+    "language": "Python",
+    "stars": 223,
+    "forks": 184,
+    "open_issues": 213,
+    "topics": [
+      "security",
+      "security-audit",
+      "standards"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-29T12:35:33Z",
+    "created_at": "2021-08-26T20:28:49Z",
+    "archived": false,
+    "license": "CC0-1.0",
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 58090,
+    "watchers": 223
   },
   {
     "org": "OWASP",
@@ -264,50 +665,14 @@
   },
   {
     "org": "OWASP",
-    "repo": "Nest",
-    "full_name": "OWASP/Nest",
-    "url": "https://github.com/OWASP/Nest",
-    "description": "Your gateway to OWASP. Discover, engage, and help shape the future!",
-    "language": "Python",
-    "stars": 489,
-    "forks": 790,
-    "open_issues": 490,
-    "topics": [
-      "django",
-      "graphql",
-      "gsoc",
-      "gsoc-2027",
-      "gsoc2027",
-      "heroui",
-      "nextjs",
-      "python",
-      "react",
-      "rest",
-      "tailwindcss",
-      "typescript"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-29T00:16:55Z",
-    "created_at": "2024-08-27T21:47:35Z",
-    "archived": false,
-    "license": "MIT",
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 1059710,
-    "watchers": 489
-  },
-  {
-    "org": "OWASP",
     "repo": "CheatSheetSeries",
     "full_name": "OWASP/CheatSheetSeries",
     "url": "https://github.com/OWASP/CheatSheetSeries",
     "description": "The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.",
     "language": "JavaScript",
-    "stars": 34231,
-    "forks": 4798,
-    "open_issues": 27,
+    "stars": 34251,
+    "forks": 4804,
+    "open_issues": 34,
     "topics": [
       "application-security",
       "appsec",
@@ -327,7 +692,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 2954310,
-    "watchers": 34231
+    "watchers": 34251
   },
   {
     "org": "OWASP",
@@ -336,7 +701,7 @@
     "url": "https://github.com/OWASP/www-community",
     "description": "OWASP Community Pages are a place where OWASP can accept community contributions for security-related content.",
     "language": "HTML",
-    "stars": 1431,
+    "stars": 1432,
     "forks": 899,
     "open_issues": 18,
     "topics": [
@@ -354,51 +719,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 226453,
-    "watchers": 1431
-  },
-  {
-    "org": "OWASP",
-    "repo": "legacy2mcp",
-    "full_name": "OWASP/legacy2mcp",
-    "url": "https://github.com/OWASP/legacy2mcp",
-    "description": "OWASP legacy2mcp: understand any Python or JS/TS codebase, label every business flow by risk, and turn the flows you approve into a safe, audit-logged MCP server.",
-    "language": "Python",
-    "stars": 15,
-    "forks": 12,
-    "open_issues": 9,
-    "topics": [
-      "ai-agents",
-      "anthropic",
-      "api-integration",
-      "claude",
-      "claude-ai",
-      "codebase-analysis",
-      "enterprise-automation",
-      "javascript",
-      "legacy-code",
-      "legacy-modernization",
-      "llm-tools",
-      "mcp",
-      "mcp-server",
-      "model-context-protocol",
-      "python",
-      "rest-api",
-      "soap",
-      "typescript",
-      "wsdl",
-      "zeep"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-28T22:59:55Z",
-    "created_at": "2026-09-07T03:12:22Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 4234,
-    "watchers": 15
+    "watchers": 1432
   },
   {
     "org": "OWASP",
@@ -432,9 +753,9 @@
     "url": "https://github.com/OWASP/Nettacker",
     "description": "Automated Penetration Testing Framework - Open-Source Vulnerability Scanner - Vulnerability Management",
     "language": "Python",
-    "stars": 5769,
-    "forks": 1264,
-    "open_issues": 348,
+    "stars": 5771,
+    "forks": 1266,
+    "open_issues": 349,
     "topics": [
       "automation",
       "bruteforce",
@@ -467,30 +788,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 10196,
-    "watchers": 5769
-  },
-  {
-    "org": "OWASP",
-    "repo": "www-project-ai-security-and-privacy-guide",
-    "full_name": "OWASP/www-project-ai-security-and-privacy-guide",
-    "url": "https://github.com/OWASP/www-project-ai-security-and-privacy-guide",
-    "description": "OWASP Foundation Web Respository",
-    "language": "HTML",
-    "stars": 444,
-    "forks": 147,
-    "open_issues": 69,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-28T20:59:13Z",
-    "created_at": "2023-01-25T16:58:18Z",
-    "archived": false,
-    "license": null,
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 76896,
-    "watchers": 444
+    "watchers": 5771
   },
   {
     "org": "OWASP",
@@ -499,8 +797,8 @@
     "url": "https://github.com/OWASP/SecurityShepherd",
     "description": "Web and mobile application security training platform",
     "language": "Java",
-    "stars": 1471,
-    "forks": 535,
+    "stars": 1472,
+    "forks": 536,
     "open_issues": 157,
     "topics": [],
     "maturity": "flagship",
@@ -513,7 +811,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 197092,
-    "watchers": 1471
+    "watchers": 1472
   },
   {
     "org": "OWASP",
@@ -524,7 +822,7 @@
     "language": "Java",
     "stars": 162,
     "forks": 51,
-    "open_issues": 25,
+    "open_issues": 26,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-11-28T07:25:08Z",
@@ -537,29 +835,6 @@
     "has_projects": true,
     "size_kb": 1132,
     "watchers": 162
-  },
-  {
-    "org": "OWASP",
-    "repo": "www-project-it-grc",
-    "full_name": "OWASP/www-project-it-grc",
-    "url": "https://github.com/OWASP/www-project-it-grc",
-    "description": "OWASP Foundation Web Respository",
-    "language": "Python",
-    "stars": 95,
-    "forks": 28,
-    "open_issues": 0,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-28T03:27:42Z",
-    "created_at": "2021-07-28T18:55:03Z",
-    "archived": false,
-    "license": "NOASSERTION",
-    "default_branch": "master",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 2357,
-    "watchers": 95
   },
   {
     "org": "OWASP",
@@ -586,49 +861,14 @@
   },
   {
     "org": "OWASP",
-    "repo": "wstg",
-    "full_name": "OWASP/wstg",
-    "url": "https://github.com/OWASP/wstg",
-    "description": "The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.",
-    "language": "CSS",
-    "stars": 10493,
-    "forks": 1763,
-    "open_issues": 10,
-    "topics": [
-      "application-security",
-      "appsec",
-      "best-practices",
-      "bugbounty",
-      "guide",
-      "hacking",
-      "hacktoberfest",
-      "owasp",
-      "penetration-testing",
-      "pentesting",
-      "security"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-27T20:50:35Z",
-    "created_at": "2017-05-14T23:20:40Z",
-    "archived": false,
-    "license": "CC-BY-SA-4.0",
-    "default_branch": "master",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 30283,
-    "watchers": 10493
-  },
-  {
-    "org": "OWASP",
     "repo": "OWASP-Hunting",
     "full_name": "OWASP/OWASP-Hunting",
     "url": "https://github.com/OWASP/OWASP-Hunting",
     "description": "OWASP Hunting: Curated Payloads for Ethical Security Testing and Bug Bounty",
     "language": "JavaScript",
-    "stars": 45,
+    "stars": 46,
     "forks": 30,
-    "open_issues": 0,
+    "open_issues": 5,
     "topics": [
       "bb",
       "bugbounty",
@@ -660,30 +900,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 4180,
-    "watchers": 45
-  },
-  {
-    "org": "OWASP",
-    "repo": "www-event-appsecil",
-    "full_name": "OWASP/www-event-appsecil",
-    "url": "https://github.com/OWASP/www-event-appsecil",
-    "description": null,
-    "language": "HTML",
-    "stars": 1,
-    "forks": 13,
-    "open_issues": 1,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-27T14:12:58Z",
-    "created_at": "2020-08-20T13:05:24Z",
-    "archived": false,
-    "license": null,
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 540678,
-    "watchers": 1
+    "watchers": 46
   },
   {
     "org": "OWASP",
@@ -710,35 +927,12 @@
   },
   {
     "org": "OWASP",
-    "repo": "ASVS",
-    "full_name": "OWASP/ASVS",
-    "url": "https://github.com/OWASP/ASVS",
-    "description": "Application Security Verification Standard",
-    "language": "HTML",
-    "stars": 3827,
-    "forks": 859,
-    "open_issues": 120,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-27T08:48:55Z",
-    "created_at": "2014-10-30T21:39:07Z",
-    "archived": false,
-    "license": "CC-BY-SA-4.0",
-    "default_branch": "master",
-    "has_discussions": true,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 161934,
-    "watchers": 3827
-  },
-  {
-    "org": "OWASP",
     "repo": "threat-dragon",
     "full_name": "OWASP/threat-dragon",
     "url": "https://github.com/OWASP/threat-dragon",
     "description": "An open source threat modeling tool from OWASP",
     "language": "JavaScript",
-    "stars": 1703,
+    "stars": 1704,
     "forks": 414,
     "open_issues": 95,
     "topics": [
@@ -758,7 +952,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 161751,
-    "watchers": 1703
+    "watchers": 1704
   },
   {
     "org": "OWASP",
@@ -800,7 +994,7 @@
     "url": "https://github.com/OWASP/DevGuide",
     "description": "The OWASP Developer Guide",
     "language": null,
-    "stars": 2195,
+    "stars": 2196,
     "forks": 411,
     "open_issues": 10,
     "topics": [
@@ -817,7 +1011,7 @@
     "has_wiki": true,
     "has_projects": false,
     "size_kb": 52543,
-    "watchers": 2195
+    "watchers": 2196
   },
   {
     "org": "OWASP",
@@ -826,7 +1020,7 @@
     "url": "https://github.com/OWASP/mas-website",
     "description": "The OWASP Mobile Application Security Project website is the central hub for industry-leading standards, guides, and resources—helping developers and security professionals build, test, and secure mobile applications.",
     "language": "TypeScript",
-    "stars": 12,
+    "stars": 13,
     "forks": 15,
     "open_issues": 19,
     "topics": [],
@@ -840,7 +1034,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 136282,
-    "watchers": 12
+    "watchers": 13
   },
   {
     "org": "OWASP",
@@ -849,7 +1043,7 @@
     "url": "https://github.com/OWASP/maswe",
     "description": "The Mobile Application Security Weakness Enumeration (MASWE) is a list of common security and privacy weaknesses in mobile apps. It is intended to be used as a reference for developers, security researchers, and security professionals. It acts as the bridge between the OWASP MASVS and the MASTG.",
     "language": "Python",
-    "stars": 51,
+    "stars": 52,
     "forks": 34,
     "open_issues": 32,
     "topics": [
@@ -871,36 +1065,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 894,
-    "watchers": 51
-  },
-  {
-    "org": "OWASP",
-    "repo": "OWASP-CRT",
-    "full_name": "OWASP/OWASP-CRT",
-    "url": "https://github.com/OWASP/OWASP-CRT",
-    "description": "An automated tool to verify contributions and generate verifiable credentials for OWASP community members.",
-    "language": "JavaScript",
-    "stars": 5,
-    "forks": 11,
-    "open_issues": 1,
-    "topics": [
-      "automation",
-      "certificates",
-      "community-recognition",
-      "credentials",
-      "owasp"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-26T03:30:00Z",
-    "created_at": "2026-04-24T18:04:34Z",
-    "archived": false,
-    "license": "MIT",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 7445,
-    "watchers": 5
+    "watchers": 52
   },
   {
     "org": "OWASP",
@@ -1079,9 +1244,9 @@
     "url": "https://github.com/OWASP/mastg",
     "description": "The OWASP Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile app security testing and reverse engineering. It describes technical processes for verifying the OWASP Mobile Security Weakness Enumeration (MASWE) weaknesses, which are in alignment with the OWASP MASVS.",
     "language": "Python",
-    "stars": 13379,
-    "forks": 2863,
-    "open_issues": 260,
+    "stars": 13383,
+    "forks": 2862,
+    "open_issues": 261,
     "topics": [
       "android",
       "android-application",
@@ -1113,34 +1278,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 446052,
-    "watchers": 13379
-  },
-  {
-    "org": "OWASP",
-    "repo": "OpenCRE",
-    "full_name": "OWASP/OpenCRE",
-    "url": "https://github.com/OWASP/OpenCRE",
-    "description": null,
-    "language": "Python",
-    "stars": 222,
-    "forks": 181,
-    "open_issues": 213,
-    "topics": [
-      "security",
-      "security-audit",
-      "standards"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-24T09:10:44Z",
-    "created_at": "2021-08-26T20:28:49Z",
-    "archived": false,
-    "license": "CC0-1.0",
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 58081,
-    "watchers": 222
+    "watchers": 13383
   },
   {
     "org": "OWASP",
@@ -1151,7 +1289,7 @@
     "language": null,
     "stars": 124,
     "forks": 38,
-    "open_issues": 24,
+    "open_issues": 26,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-11-24T08:26:37Z",
@@ -1187,64 +1325,6 @@
     "has_projects": true,
     "size_kb": 30453,
     "watchers": 957
-  },
-  {
-    "org": "OWASP",
-    "repo": "cornucopia",
-    "full_name": "OWASP/cornucopia",
-    "url": "https://github.com/OWASP/cornucopia",
-    "description": "The source files and tools needed to build the OWASP Cornucopia decks in various languages",
-    "language": "Python",
-    "stars": 160,
-    "forks": 110,
-    "open_issues": 49,
-    "topics": [
-      "appsec",
-      "card-games",
-      "cardgame",
-      "games",
-      "gameserver",
-      "gamification",
-      "owasp",
-      "requirements-analysis",
-      "threat-modeling"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-24T06:55:11Z",
-    "created_at": "2020-12-15T14:22:02Z",
-    "archived": false,
-    "license": "CC-BY-SA-4.0",
-    "default_branch": "master",
-    "has_discussions": true,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 965469,
-    "watchers": 160
-  },
-  {
-    "org": "OWASP",
-    "repo": "wrongsecrets-binaries",
-    "full_name": "OWASP/wrongsecrets-binaries",
-    "url": "https://github.com/OWASP/wrongsecrets-binaries",
-    "description": "Source code for the Binaries of OWASP WrongSecrets",
-    "language": "Shell",
-    "stars": 13,
-    "forks": 7,
-    "open_issues": 3,
-    "topics": [
-      "hacktoberfest"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-24T06:08:06Z",
-    "created_at": "2022-06-09T04:51:07Z",
-    "archived": false,
-    "license": "AGPL-3.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 17556,
-    "watchers": 13
   },
   {
     "org": "OWASP",
@@ -1309,7 +1389,7 @@
     "language": "PHP",
     "stars": 615,
     "forks": 162,
-    "open_issues": 14,
+    "open_issues": 13,
     "topics": [
       "owasp",
       "secure-coding",
@@ -1440,48 +1520,14 @@
   },
   {
     "org": "OWASP",
-    "repo": "owasp-java-encoder",
-    "full_name": "OWASP/owasp-java-encoder",
-    "url": "https://github.com/OWASP/owasp-java-encoder",
-    "description": "Contextual output encoding for Java 8+: HTML, JavaScript, CSS, XML and URI components. Zero-dependency core with optional JSP and Jakarta adapters.",
-    "language": "Java",
-    "stars": 551,
-    "forks": 133,
-    "open_issues": 1,
-    "topics": [
-      "css",
-      "html",
-      "jakarta",
-      "java",
-      "javascript",
-      "jsp",
-      "output-encoding",
-      "owasp",
-      "xml",
-      "xss"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-23T12:56:34Z",
-    "created_at": "2015-03-30T00:16:37Z",
-    "archived": false,
-    "license": "BSD-3-Clause",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 2579,
-    "watchers": 551
-  },
-  {
-    "org": "OWASP",
     "repo": "AISVS",
     "full_name": "OWASP/AISVS",
     "url": "https://github.com/OWASP/AISVS",
     "description": "The AI Security Verification Standard (AISVS) focuses on providing developers, architects, and security professionals with a structured checklist to verify the security of AI-driven applications.",
     "language": null,
-    "stars": 608,
-    "forks": 166,
-    "open_issues": 5,
+    "stars": 627,
+    "forks": 168,
+    "open_issues": 6,
     "topics": [
       "aisecurity"
     ],
@@ -1495,30 +1541,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 33842,
-    "watchers": 608
-  },
-  {
-    "org": "OWASP",
-    "repo": "www-project-dungeons-and-daemons",
-    "full_name": "OWASP/www-project-dungeons-and-daemons",
-    "url": "https://github.com/OWASP/www-project-dungeons-and-daemons",
-    "description": "This repository contains OWASP Dungeons & Daemons a collection of security games. It's purpose is to promote security awareness and practices.",
-    "language": "Svelte",
-    "stars": 9,
-    "forks": 4,
-    "open_issues": 3,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-23T10:19:08Z",
-    "created_at": "2024-10-21T13:33:45Z",
-    "archived": false,
-    "license": "CC-BY-SA-4.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 23782,
-    "watchers": 9
+    "watchers": 627
   },
   {
     "org": "OWASP",
@@ -1542,29 +1565,6 @@
     "has_projects": true,
     "size_kb": 160740,
     "watchers": 2
-  },
-  {
-    "org": "OWASP",
-    "repo": "www-project-threat-model-library",
-    "full_name": "OWASP/www-project-threat-model-library",
-    "url": "https://github.com/OWASP/www-project-threat-model-library",
-    "description": "OWASP Foundation web repository",
-    "language": "Python",
-    "stars": 53,
-    "forks": 17,
-    "open_issues": 12,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-23T00:47:16Z",
-    "created_at": "2025-02-05T14:46:00Z",
-    "archived": false,
-    "license": "MIT",
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 1963,
-    "watchers": 53
   },
   {
     "org": "OWASP",
@@ -1856,7 +1856,7 @@
     "url": "https://github.com/OWASP/www-project-web-security-testing-guide",
     "description": "The Web Security Testing Guide (WSTG) Project produces the premier cybersecurity testing resource for web application developers and security professionals.",
     "language": "HTML",
-    "stars": 637,
+    "stars": 638,
     "forks": 256,
     "open_issues": 1,
     "topics": [
@@ -1874,7 +1874,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 39395,
-    "watchers": 637
+    "watchers": 638
   },
   {
     "org": "OWASP",
@@ -1930,7 +1930,7 @@
     "description": "OWASP MCP Security Testing Guide",
     "language": null,
     "stars": 65,
-    "forks": 29,
+    "forks": 30,
     "open_issues": 18,
     "topics": [
       "mcp",
@@ -2278,7 +2278,7 @@
     "description": "Given JSON-like content, The JSON Sanitizer converts it to valid JSON.",
     "language": "Java",
     "stars": 221,
-    "forks": 55,
+    "forks": 56,
     "open_issues": 0,
     "topics": [],
     "maturity": "flagship",
@@ -2323,8 +2323,8 @@
     "url": "https://github.com/OWASP/AI-Vulnerabilities-Playground",
     "description": null,
     "language": "TypeScript",
-    "stars": 49,
-    "forks": 14,
+    "stars": 50,
+    "forks": 15,
     "open_issues": 6,
     "topics": [],
     "maturity": "flagship",
@@ -2337,7 +2337,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 2726,
-    "watchers": 49
+    "watchers": 50
   },
   {
     "org": "OWASP",
@@ -2480,7 +2480,7 @@
     "url": "https://github.com/OWASP/PwnzzAI",
     "description": null,
     "language": "HTML",
-    "stars": 82,
+    "stars": 83,
     "forks": 27,
     "open_issues": 9,
     "topics": [],
@@ -2494,7 +2494,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 31225,
-    "watchers": 82
+    "watchers": 83
   },
   {
     "org": "OWASP",
@@ -2503,8 +2503,8 @@
     "url": "https://github.com/OWASP/crAPI",
     "description": "completely ridiculous API (crAPI)",
     "language": "Java",
-    "stars": 1649,
-    "forks": 691,
+    "stars": 1652,
+    "forks": 694,
     "open_issues": 37,
     "topics": [
       "api",
@@ -2522,7 +2522,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 9527,
-    "watchers": 1649
+    "watchers": 1652
   },
   {
     "org": "OWASP",
@@ -2623,8 +2623,8 @@
     "url": "https://github.com/OWASP/OWASP-Agentic-AI-Goat",
     "description": null,
     "language": "JavaScript",
-    "stars": 14,
-    "forks": 3,
+    "stars": 15,
+    "forks": 4,
     "open_issues": 3,
     "topics": [],
     "maturity": "flagship",
@@ -2637,7 +2637,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 75226,
-    "watchers": 14
+    "watchers": 15
   },
   {
     "org": "OWASP",
@@ -2646,7 +2646,7 @@
     "url": "https://github.com/OWASP/DevSecOpsGuideline",
     "description": "The OWASP DevSecOps Guideline can help us to embedding security as a part of the development pipeline.",
     "language": "Python",
-    "stars": 1171,
+    "stars": 1173,
     "forks": 291,
     "open_issues": 18,
     "topics": [
@@ -2665,7 +2665,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 11059,
-    "watchers": 1171
+    "watchers": 1173
   },
   {
     "org": "OWASP",
@@ -2743,7 +2743,7 @@
     "url": "https://github.com/OWASP/DockSec",
     "description": "AI-powered Docker security scanner that explains vulnerabilities in plain English. An OWASP Lab Project.",
     "language": "Python",
-    "stars": 512,
+    "stars": 511,
     "forks": 104,
     "open_issues": 24,
     "topics": [
@@ -2767,7 +2767,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 33259,
-    "watchers": 512
+    "watchers": 511
   },
   {
     "org": "OWASP",
@@ -2933,7 +2933,7 @@
     "url": "https://github.com/OWASP/VulnReach",
     "description": "Runtime-aware SCA — proves which CVEs are actually reachable, not just installed.",
     "language": "Python",
-    "stars": 21,
+    "stars": 23,
     "forks": 3,
     "open_issues": 0,
     "topics": [
@@ -2957,7 +2957,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 23330,
-    "watchers": 21
+    "watchers": 23
   },
   {
     "org": "OWASP",
@@ -3527,8 +3527,8 @@
     "url": "https://github.com/OWASP/www-project-artificial-intelligence-vulnerability-scoring-system",
     "description": "OWASP Foundation web repository",
     "language": "JavaScript",
-    "stars": 83,
-    "forks": 36,
+    "stars": 84,
+    "forks": 37,
     "open_issues": 21,
     "topics": [],
     "maturity": "flagship",
@@ -3541,7 +3541,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 39453,
-    "watchers": 83
+    "watchers": 84
   },
   {
     "org": "OWASP",
@@ -3935,9 +3935,9 @@
     "url": "https://github.com/OWASP/secure-agent-playbook",
     "description": "OWASP Secure Agent Playbook Project",
     "language": "Python",
-    "stars": 245,
+    "stars": 248,
     "forks": 30,
-    "open_issues": 5,
+    "open_issues": 6,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-10-15T14:58:28Z",
@@ -3949,7 +3949,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1002,
-    "watchers": 245
+    "watchers": 248
   },
   {
     "org": "OWASP",
@@ -4381,7 +4381,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 116538,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -4407,7 +4409,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 51241,
-    "watchers": 120
+    "watchers": 120,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -4434,7 +4438,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 9822,
-    "watchers": 95
+    "watchers": 95,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -4499,7 +4505,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 373,
-    "watchers": 6
+    "watchers": 6,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -4660,8 +4668,8 @@
     "url": "https://github.com/OWASP/Top10",
     "description": "Official OWASP Top 10 Document Repository",
     "language": "HTML",
-    "stars": 6625,
-    "forks": 1192,
+    "stars": 6634,
+    "forks": 1193,
     "open_issues": 74,
     "topics": [],
     "maturity": "flagship",
@@ -4674,7 +4682,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 287357,
-    "watchers": 6625
+    "watchers": 6634
   },
   {
     "org": "OWASP",
@@ -4833,7 +4841,7 @@
     "url": "https://github.com/OWASP/API-Security",
     "description": "OWASP API Security Project",
     "language": "Dockerfile",
-    "stars": 2411,
+    "stars": 2415,
     "forks": 431,
     "open_issues": 21,
     "topics": [
@@ -4853,7 +4861,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 48227,
-    "watchers": 2411
+    "watchers": 2415
   },
   {
     "org": "OWASP",
@@ -4931,7 +4939,7 @@
     "url": "https://github.com/OWASP/masvs",
     "description": "The OWASP MASVS (Mobile Application Security Verification Standard) is the industry standard for mobile app security.",
     "language": "Python",
-    "stars": 2488,
+    "stars": 2491,
     "forks": 762,
     "open_issues": 4,
     "topics": [
@@ -4962,7 +4970,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 114948,
-    "watchers": 2488
+    "watchers": 2491
   },
   {
     "org": "OWASP",
@@ -5271,7 +5279,7 @@
     "description": "PromptMe is an educational project that showcases security vulnerabilities in large language models (LLMs) and their web integrations. It includes 10 hands-on challenges inspired by the OWASP LLM Top 10, demonstrating how these vulnerabilities can be discovered and exploited in real-world scenarios.",
     "language": "Python",
     "stars": 46,
-    "forks": 19,
+    "forks": 20,
     "open_issues": 7,
     "topics": [
       "ai-security",
@@ -5430,7 +5438,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 184,
-    "watchers": 5
+    "watchers": 5,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -6854,8 +6864,8 @@
     "url": "https://github.com/OWASP/www-project-agentic-skills-top-10",
     "description": "OWASP Foundation web repository",
     "language": "HTML",
-    "stars": 465,
-    "forks": 114,
+    "stars": 470,
+    "forks": 117,
     "open_issues": 53,
     "topics": [],
     "maturity": "flagship",
@@ -6868,7 +6878,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 61186,
-    "watchers": 465
+    "watchers": 470
   },
   {
     "org": "OWASP",
@@ -7227,7 +7237,7 @@
     "url": "https://github.com/OWASP/owasp-istg",
     "description": "The IoT Security Testing Guide (ISTG) provides a comprehensive methodology for penetration tests in the IoT field, offering flexibility to adapt innovations, and developments in the IoT market while still ensuring comparability of test results.",
     "language": "Python",
-    "stars": 146,
+    "stars": 148,
     "forks": 35,
     "open_issues": 21,
     "topics": [
@@ -7254,7 +7264,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1988,
-    "watchers": 146
+    "watchers": 148
   },
   {
     "org": "OWASP",
@@ -7286,7 +7296,7 @@
     "url": "https://github.com/OWASP/www-project-devsecops-verification-standard",
     "description": "OWASP Foundation Web Respository",
     "language": "JavaScript",
-    "stars": 61,
+    "stars": 62,
     "forks": 19,
     "open_issues": 5,
     "topics": [],
@@ -7300,7 +7310,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 718,
-    "watchers": 61
+    "watchers": 62
   },
   {
     "org": "OWASP",
@@ -7332,8 +7342,8 @@
     "url": "https://github.com/OWASP/www-project-mcp-top-10",
     "description": "OWASP MCP Top10",
     "language": "HTML",
-    "stars": 142,
-    "forks": 54,
+    "stars": 143,
+    "forks": 55,
     "open_issues": 47,
     "topics": [
       "mcp-security",
@@ -7350,7 +7360,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 258,
-    "watchers": 142
+    "watchers": 143
   },
   {
     "org": "OWASP",
@@ -7486,7 +7496,7 @@
     "language": null,
     "stars": 20,
     "forks": 7,
-    "open_issues": 9,
+    "open_issues": 8,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-07-26T18:35:01Z",
@@ -7803,7 +7813,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 33,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -8866,7 +8878,7 @@
     "url": "https://github.com/OWASP/www-project-ai-testing-guide",
     "description": "OWASP Foundation web repository",
     "language": "Python",
-    "stars": 867,
+    "stars": 866,
     "forks": 167,
     "open_issues": 22,
     "topics": [],
@@ -8880,7 +8892,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 16228,
-    "watchers": 867
+    "watchers": 866
   },
   {
     "org": "OWASP",
@@ -10838,7 +10850,7 @@
     "url": "https://github.com/OWASP/www-project-top-ten",
     "description": "OWASP Foundation Web Respository",
     "language": "HTML",
-    "stars": 1457,
+    "stars": 1458,
     "forks": 280,
     "open_issues": 43,
     "topics": [],
@@ -10852,7 +10864,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1339,
-    "watchers": 1457
+    "watchers": 1458
   },
   {
     "org": "OWASP",
@@ -12500,7 +12512,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 186,
-    "watchers": 5
+    "watchers": 5,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -12670,7 +12684,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 695,
-    "watchers": 5
+    "watchers": 5,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -15243,7 +15259,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 9,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -16529,7 +16547,7 @@
     "description": "OWASP Foundation web repository",
     "language": "TeX",
     "stars": 6,
-    "forks": 7,
+    "forks": 8,
     "open_issues": 0,
     "topics": [],
     "maturity": "flagship",
@@ -16645,7 +16663,7 @@
     "language": "HTML",
     "stars": 23,
     "forks": 8,
-    "open_issues": 2,
+    "open_issues": 1,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2025-10-09T18:28:05Z",
@@ -17820,7 +17838,7 @@
     "url": "https://github.com/OWASP/IoTGoat",
     "description": " IoTGoat is a deliberately insecure firmware created to educate software developers and security professionals with testing commonly found vulnerabilities in IoT devices.",
     "language": "C",
-    "stars": 973,
+    "stars": 972,
     "forks": 155,
     "open_issues": 3,
     "topics": [
@@ -17843,7 +17861,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 213353,
-    "watchers": 973
+    "watchers": 972
   },
   {
     "org": "OWASP",
@@ -18234,7 +18252,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1091,
-    "watchers": 36
+    "watchers": 36,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -18652,7 +18672,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 670,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -18776,7 +18798,7 @@
     "url": "https://github.com/OWASP/QRLJacking",
     "description": " QRLJacking or Quick Response Code Login Jacking is a simple-but-nasty attack vector affecting all the applications that relays on “Login with QR code” feature as a secure way to login into accounts which aims for hijacking users session by attackers.",
     "language": "Python",
-    "stars": 1590,
+    "stars": 1589,
     "forks": 665,
     "open_issues": 70,
     "topics": [],
@@ -18790,7 +18812,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 2939,
-    "watchers": 1590
+    "watchers": 1589
   },
   {
     "org": "OWASP",
@@ -19173,7 +19195,7 @@
     "url": "https://github.com/OWASP/OWASPWebGoatPHP",
     "description": "A deliberately vulnerable web application for learning web application security.",
     "language": "PHP",
-    "stars": 167,
+    "stars": 168,
     "forks": 250,
     "open_issues": 6,
     "topics": [],
@@ -19187,7 +19209,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 5840,
-    "watchers": 167
+    "watchers": 168
   },
   {
     "org": "OWASP",
@@ -19497,7 +19519,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 8,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -19639,7 +19663,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 9,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -19750,7 +19776,7 @@
     "description": "OWASP Joomla Vulnerability Scanner Project https://www.secologist.com/",
     "language": "Raku",
     "stars": 1200,
-    "forks": 249,
+    "forks": 250,
     "open_issues": 24,
     "topics": [
       "0day",
@@ -19796,7 +19822,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 7,
-    "watchers": 5
+    "watchers": 5,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -19819,7 +19847,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 66,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -20470,7 +20500,7 @@
     "description": "The OWASP NodeGoat project provides an environment to learn how OWASP Top 10 security risks apply to web applications developed using Node.js and how to effectively address them.",
     "language": "HTML",
     "stars": 2092,
-    "forks": 3252,
+    "forks": 3260,
     "open_issues": 120,
     "topics": [
       "docker",
@@ -20524,7 +20554,7 @@
     "url": "https://github.com/OWASP/Go-SCP",
     "description": "Golang Secure Coding Practices guide",
     "language": "Go",
-    "stars": 5305,
+    "stars": 5303,
     "forks": 408,
     "open_issues": 29,
     "topics": [
@@ -20541,7 +20571,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 16506,
-    "watchers": 5305
+    "watchers": 5303
   },
   {
     "org": "OWASP",
@@ -20591,7 +20621,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 535,
-    "watchers": 78
+    "watchers": 78,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -20922,7 +20954,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 8,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -20945,7 +20979,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 8,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -21250,7 +21286,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 8,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -21273,7 +21311,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 8,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -21296,7 +21336,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 8,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -21365,7 +21407,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 8,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -21388,7 +21432,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 8,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -21411,7 +21457,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 8,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -22377,7 +22425,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 8,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -23005,7 +23055,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 8,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -23028,7 +23080,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 5,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -23171,7 +23225,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 8,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -23194,7 +23250,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 41,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -23217,7 +23275,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 7,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -23501,7 +23561,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 14,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -23565,7 +23627,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 7,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -23611,7 +23675,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 5,
-    "watchers": 6
+    "watchers": 6,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -23634,7 +23700,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 5,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -23657,7 +23725,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 5,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -23680,7 +23750,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 6,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -23703,7 +23775,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 9,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -23726,7 +23800,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 6,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -23749,7 +23825,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 29,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -23772,7 +23850,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 7,
-    "watchers": 5
+    "watchers": 5,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -23795,7 +23875,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 14,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24357,7 +24439,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 7,
-    "watchers": 3
+    "watchers": 3,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24380,7 +24464,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 7,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24403,7 +24489,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 7,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24426,7 +24514,9 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 7,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24449,7 +24539,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 14,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24472,7 +24564,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 12,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24495,7 +24589,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 13,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24518,7 +24614,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 14,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24541,7 +24639,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 627,
-    "watchers": 10
+    "watchers": 10,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24564,7 +24664,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 16,
-    "watchers": 4
+    "watchers": 4,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24587,7 +24689,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 305,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24610,7 +24714,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1308,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24633,7 +24739,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 34,
-    "watchers": 7
+    "watchers": 7,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24656,7 +24764,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 26,
-    "watchers": 6
+    "watchers": 6,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24682,7 +24792,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 66,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24705,7 +24817,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 13,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24728,7 +24842,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 12,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24751,7 +24867,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 13,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24774,7 +24892,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 11,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24797,7 +24917,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 10,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24820,7 +24942,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 12,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24843,7 +24967,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 12,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24866,7 +24992,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 12,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24889,7 +25017,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 12,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24912,7 +25042,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 13,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24935,7 +25067,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 10,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -24958,7 +25092,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 12,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25004,7 +25140,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 14,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25027,7 +25165,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 13,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25050,7 +25190,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 14,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25073,7 +25215,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 7,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25096,7 +25240,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 18,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25119,7 +25265,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 12,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25142,7 +25290,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 18,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25165,7 +25315,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 12,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25188,7 +25340,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 12,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25211,7 +25365,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 11,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25234,7 +25390,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 11,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25257,7 +25415,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 11,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25280,7 +25440,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 11,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25303,7 +25465,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 14,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25326,7 +25490,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 11,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25349,7 +25515,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 11,
-    "watchers": 4
+    "watchers": 4,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25372,7 +25540,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 19,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25395,7 +25565,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 11,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25418,7 +25590,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 11,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25441,7 +25615,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 9,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25464,7 +25640,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 11,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25487,7 +25665,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 19,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25510,7 +25690,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 12,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25533,7 +25715,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 13,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25556,7 +25740,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 10,
-    "watchers": 12
+    "watchers": 12,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25579,7 +25765,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 10,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25602,7 +25790,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 8,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25625,7 +25815,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 8,
-    "watchers": 3
+    "watchers": 3,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25648,7 +25840,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 15,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25671,7 +25865,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 10,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25694,7 +25890,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 14,
-    "watchers": 8
+    "watchers": 8,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25717,7 +25915,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 6,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25740,7 +25940,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 7,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25763,7 +25965,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 7,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25809,7 +26013,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 14,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25832,7 +26038,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 65,
-    "watchers": 27
+    "watchers": 27,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25855,7 +26063,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 17,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25953,7 +26163,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 57,
-    "watchers": 6
+    "watchers": 6,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -25976,7 +26188,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 12,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -26022,7 +26236,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 13,
-    "watchers": 7
+    "watchers": 7,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -26091,7 +26307,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 27276,
-    "watchers": 11
+    "watchers": 11,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -26114,7 +26332,9 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 13468,
-    "watchers": 5
+    "watchers": 5,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -26137,7 +26357,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 13571,
-    "watchers": 62
+    "watchers": 62,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -26206,7 +26428,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 5,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -26574,7 +26798,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 6,
-    "watchers": 4
+    "watchers": 4,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -26666,7 +26892,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 5,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -27116,7 +27344,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 14,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -27254,7 +27484,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 118,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -27277,7 +27509,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 10,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -27438,7 +27672,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 5,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -27560,7 +27796,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 2085,
-    "watchers": 156
+    "watchers": 156,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -27675,7 +27913,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 11885,
-    "watchers": 17
+    "watchers": 17,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -27817,7 +28057,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 489344,
-    "watchers": 399
+    "watchers": 399,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -27840,7 +28082,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1252,
-    "watchers": 5
+    "watchers": 5,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -27955,7 +28199,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 6,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -28024,7 +28270,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 5,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -28070,7 +28318,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 5,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -28185,7 +28435,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 5,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -28208,7 +28460,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 4054,
-    "watchers": 79
+    "watchers": 79,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -28392,7 +28646,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 27,
-    "watchers": 19
+    "watchers": 19,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -28415,7 +28671,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 10,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -28438,7 +28696,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 33,
-    "watchers": 7
+    "watchers": 7,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -28622,7 +28882,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 76,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -28691,7 +28953,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 74,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -28720,7 +28984,9 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 6416,
-    "watchers": 434
+    "watchers": 434,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -28881,7 +29147,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 51897,
-    "watchers": 47
+    "watchers": 47,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -28936,7 +29204,7 @@
     "url": "https://github.com/OWASP/Benchmark",
     "description": "The OWASP Benchmark GitHub repo has moved to: https://github.com/OWASP-Benchmark/BenchmarkJava",
     "language": null,
-    "stars": 5,
+    "stars": 6,
     "forks": 18,
     "open_issues": 0,
     "topics": [],
@@ -28950,7 +29218,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 1,
-    "watchers": 5
+    "watchers": 6
   },
   {
     "org": "OWASP",
@@ -28996,7 +29264,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 54,
-    "watchers": 36
+    "watchers": 36,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -29065,7 +29335,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 26,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -29111,7 +29383,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 19037,
-    "watchers": 614
+    "watchers": 614,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -29301,7 +29575,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 8449,
-    "watchers": 75
+    "watchers": 75,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -29347,7 +29623,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 4559,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -29767,7 +30045,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 610,
-    "watchers": 29
+    "watchers": 29,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -29813,7 +30093,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 2153,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -29836,7 +30118,9 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 3179,
-    "watchers": 3
+    "watchers": 3,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -30647,7 +30931,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 40,
-    "watchers": 25
+    "watchers": 25,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -30670,7 +30956,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 259,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -30693,7 +30981,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 35,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -30716,7 +31006,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 15,
-    "watchers": 7
+    "watchers": 7,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -30762,7 +31054,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 6,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -30785,7 +31079,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 6,
-    "watchers": 3
+    "watchers": 3,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -30854,7 +31150,9 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 5864,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -30900,7 +31198,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 5,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -30969,7 +31269,9 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 237097,
-    "watchers": 180
+    "watchers": 180,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -30992,7 +31294,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 26,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -31061,7 +31365,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 0,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -31176,7 +31482,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 10,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -31199,7 +31507,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 54866,
-    "watchers": 129
+    "watchers": 129,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -31268,7 +31578,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 28366,
-    "watchers": 21
+    "watchers": 21,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -31360,7 +31672,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -31406,7 +31720,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 503,
-    "watchers": 10
+    "watchers": 10,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -31618,7 +31934,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 21841,
-    "watchers": 274
+    "watchers": 274,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -31641,7 +31959,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 65798,
-    "watchers": 14
+    "watchers": 14,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -31664,7 +31984,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 2006,
-    "watchers": 23
+    "watchers": 23,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -31825,7 +32147,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1030,
-    "watchers": 4
+    "watchers": 4,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -31848,7 +32172,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 23231,
-    "watchers": 5
+    "watchers": 5,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -31871,7 +32197,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 63,
-    "watchers": 96
+    "watchers": 96,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -31917,7 +32245,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 73806,
-    "watchers": 4
+    "watchers": 4,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -31986,7 +32316,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 13,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32009,7 +32341,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 22,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32032,7 +32366,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 47,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32055,7 +32391,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 22,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32078,7 +32416,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 206,
-    "watchers": 25
+    "watchers": 25,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32101,7 +32441,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 0,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32147,7 +32489,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 3,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32193,7 +32537,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 467086,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32220,7 +32566,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 67,
-    "watchers": 7
+    "watchers": 7,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32266,7 +32614,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32289,7 +32639,9 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 749,
-    "watchers": 59
+    "watchers": 59,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32312,7 +32664,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 44297,
-    "watchers": 4
+    "watchers": 4,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32335,7 +32689,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 14,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32358,7 +32714,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 4,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32381,7 +32739,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 53,
-    "watchers": 111
+    "watchers": 111,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32404,7 +32764,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 36522,
-    "watchers": 3
+    "watchers": 3,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32450,7 +32812,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 25,
-    "watchers": 7
+    "watchers": 7,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32473,7 +32837,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 9666,
-    "watchers": 77
+    "watchers": 77,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32496,7 +32862,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 0,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32519,7 +32887,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 0,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32549,7 +32919,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 100,
-    "watchers": 326
+    "watchers": 326,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32779,7 +33151,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 2,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32802,7 +33176,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 0,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32825,7 +33201,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 0,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32848,7 +33226,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 0,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32871,7 +33251,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 223,
-    "watchers": 20
+    "watchers": 20,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32894,7 +33276,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 0,
-    "watchers": 9
+    "watchers": 9,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32917,7 +33301,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 0,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32940,7 +33326,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32963,7 +33351,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 4,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -32986,7 +33376,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33009,7 +33401,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 10608,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33032,7 +33426,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 4,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33078,7 +33474,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 4,
-    "watchers": 3
+    "watchers": 3,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33101,7 +33499,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1,
-    "watchers": 5
+    "watchers": 5,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33124,7 +33524,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 11,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33147,7 +33549,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 10,
-    "watchers": 22
+    "watchers": 22,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33170,7 +33574,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 392,
-    "watchers": 193
+    "watchers": 193,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33193,7 +33599,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 45843,
-    "watchers": 19
+    "watchers": 19,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33216,7 +33624,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 0,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33239,7 +33649,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 6,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33266,7 +33678,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 2441,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33289,7 +33703,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 7114,
-    "watchers": 30
+    "watchers": 30,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33312,7 +33728,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 0,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33341,7 +33759,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 88,
-    "watchers": 26
+    "watchers": 26,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33364,7 +33784,9 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 3342,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33387,7 +33809,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 0,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33410,7 +33834,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1111,
-    "watchers": 11
+    "watchers": 11,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33433,7 +33859,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 0,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33456,7 +33884,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 13,
-    "watchers": 7
+    "watchers": 7,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33479,7 +33909,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 0,
-    "watchers": 4
+    "watchers": 4,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33502,7 +33934,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 4,
-    "watchers": 3
+    "watchers": 3,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33525,7 +33959,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 475,
-    "watchers": 7
+    "watchers": 7,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33548,7 +33984,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1,
-    "watchers": 4
+    "watchers": 4,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33571,7 +34009,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 85,
-    "watchers": 3
+    "watchers": 3,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33594,7 +34034,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 11,
-    "watchers": 4
+    "watchers": 4,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33617,7 +34059,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 0,
-    "watchers": 4
+    "watchers": 4,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33640,7 +34084,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 0,
-    "watchers": 4
+    "watchers": 4,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33663,7 +34109,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 0,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33686,7 +34134,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 0,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33732,7 +34182,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 4220,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33755,7 +34207,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 89607,
-    "watchers": 13
+    "watchers": 13,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33778,7 +34232,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 148,
-    "watchers": 4
+    "watchers": 4,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33824,7 +34280,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 152,
-    "watchers": 3
+    "watchers": 3,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33847,7 +34305,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 121,
-    "watchers": 3
+    "watchers": 3,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33870,7 +34330,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 748,
-    "watchers": 30
+    "watchers": 30,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33916,7 +34378,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 7,
-    "watchers": 6
+    "watchers": 6,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33939,7 +34403,9 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 870,
-    "watchers": 114
+    "watchers": 114,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33962,7 +34428,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 108,
-    "watchers": 9
+    "watchers": 9,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -33985,7 +34453,9 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 1596,
-    "watchers": 199
+    "watchers": 199,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -34054,7 +34524,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 123,
-    "watchers": 4
+    "watchers": 4,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -34077,7 +34549,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 6449,
-    "watchers": 15
+    "watchers": 15,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -34100,7 +34574,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1615,
-    "watchers": 15
+    "watchers": 15,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -34123,7 +34599,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 948,
-    "watchers": 3
+    "watchers": 3,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -34146,7 +34624,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 258745,
-    "watchers": 4
+    "watchers": 4,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -34169,7 +34649,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 144,
-    "watchers": 14
+    "watchers": 14,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -34192,7 +34674,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1556,
-    "watchers": 11
+    "watchers": 11,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -34215,7 +34699,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 336,
-    "watchers": 6
+    "watchers": 6,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -34238,7 +34724,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 104,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -34261,7 +34749,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 146,
-    "watchers": 17
+    "watchers": 17,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -34284,7 +34774,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 160,
-    "watchers": 8
+    "watchers": 8,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -34307,7 +34799,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 80484,
-    "watchers": 98
+    "watchers": 98,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -34330,7 +34824,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 736,
-    "watchers": 6
+    "watchers": 6,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -34353,7 +34849,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 445,
-    "watchers": 4
+    "watchers": 4,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -34376,7 +34874,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 6636,
-    "watchers": 6
+    "watchers": 6,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP",
@@ -34422,7 +34922,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 278,
-    "watchers": 8
+    "watchers": 8,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "OWASP-Foundation",
@@ -34932,6 +35434,41 @@
   },
   {
     "org": "CycloneDX",
+    "repo": "cyclonedx-go",
+    "full_name": "CycloneDX/cyclonedx-go",
+    "url": "https://github.com/CycloneDX/cyclonedx-go",
+    "description": "Go library to consume and produce CycloneDX Software Bill of Materials (SBOM)",
+    "language": "Go",
+    "stars": 122,
+    "forks": 53,
+    "open_issues": 45,
+    "topics": [
+      "bill-of-materials",
+      "bom",
+      "golang",
+      "library",
+      "mbom",
+      "obom",
+      "owasp",
+      "saasbom",
+      "sbom",
+      "software-bill-of-materials",
+      "vex"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T09:56:10Z",
+    "created_at": "2021-03-02T11:20:02Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "master",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 1073,
+    "watchers": 122
+  },
+  {
+    "org": "CycloneDX",
     "repo": "cyclonedx-node-yarn",
     "full_name": "CycloneDX/cyclonedx-node-yarn",
     "url": "https://github.com/CycloneDX/cyclonedx-node-yarn",
@@ -34939,7 +35476,7 @@
     "language": "JavaScript",
     "stars": 28,
     "forks": 10,
-    "open_issues": 30,
+    "open_issues": 32,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -34955,7 +35492,7 @@
       "yarn-plugin"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-11-29T00:54:33Z",
+    "pushed_at": "2026-11-30T08:48:28Z",
     "created_at": "2022-06-25T06:08:00Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -34963,8 +35500,90 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 9385,
+    "size_kb": 9390,
     "watchers": 28
+  },
+  {
+    "org": "CycloneDX",
+    "repo": "cyclonedx-core-java",
+    "full_name": "CycloneDX/cyclonedx-core-java",
+    "url": "https://github.com/CycloneDX/cyclonedx-core-java",
+    "description": "CycloneDX SBOM Model and Utils for Creating and Validating BOMs",
+    "language": "Java",
+    "stars": 124,
+    "forks": 98,
+    "open_issues": 43,
+    "topics": [
+      "bill-of-materials",
+      "bom",
+      "cyclonedx",
+      "library",
+      "mbom",
+      "obom",
+      "owasp",
+      "package-url",
+      "purl",
+      "saasbom",
+      "sbom",
+      "software-bill-of-materials",
+      "spdx",
+      "vex"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T07:36:13Z",
+    "created_at": "2018-05-30T22:50:46Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "master",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 32220,
+    "watchers": 124
+  },
+  {
+    "org": "CycloneDX",
+    "repo": "specification",
+    "full_name": "CycloneDX/specification",
+    "url": "https://github.com/CycloneDX/specification",
+    "description": "OWASP CycloneDX is a full-stack Bill of Materials (BOM) standard that provides advanced supply chain capabilities for cyber risk reduction. SBOM, SaaSBOM, HBOM, AI/ML-BOM, CBOM, OBOM, MBOM, VDR, and VEX",
+    "language": "XSLT",
+    "stars": 588,
+    "forks": 101,
+    "open_issues": 251,
+    "topics": [
+      "bill-of-materials",
+      "bom",
+      "cbom",
+      "cpe",
+      "cyclonedx",
+      "license",
+      "machine-learning",
+      "mbom",
+      "owasp",
+      "saasbom",
+      "sbom",
+      "software",
+      "software-bill-of-materials",
+      "spdx",
+      "specification",
+      "standard",
+      "supply-chain",
+      "swid",
+      "tc54",
+      "vex"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T03:51:10Z",
+    "created_at": "2017-05-29T02:22:06Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "master",
+    "has_discussions": true,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 17704,
+    "watchers": 588
   },
   {
     "org": "CycloneDX",
@@ -34973,9 +35592,9 @@
     "url": "https://github.com/CycloneDX/cyclonedx-python-lib",
     "description": "Functionality and DataModels of OWASP CycloneDX for Python",
     "language": "Python",
-    "stars": 121,
-    "forks": 76,
-    "open_issues": 67,
+    "stars": 122,
+    "forks": 78,
+    "open_issues": 68,
     "topics": [
       "attestation",
       "bill-of-materials",
@@ -35007,7 +35626,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 4282,
-    "watchers": 121
+    "watchers": 122
   },
   {
     "org": "CycloneDX",
@@ -35137,8 +35756,8 @@
     "description": "A taxonomy of all official CycloneDX property namespaces and names",
     "language": "Ruby",
     "stars": 28,
-    "forks": 55,
-    "open_issues": 34,
+    "forks": 56,
+    "open_issues": 35,
     "topics": [
       "cyclonedx",
       "registry",
@@ -35163,7 +35782,7 @@
     "url": "https://github.com/CycloneDX/cyclonedx-python",
     "description": "CycloneDX Software Bill of Materials (SBOM) generator for Python projects and environments",
     "language": "Python",
-    "stars": 408,
+    "stars": 409,
     "forks": 114,
     "open_issues": 44,
     "topics": [
@@ -35197,7 +35816,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 5239,
-    "watchers": 408
+    "watchers": 409
   },
   {
     "org": "CycloneDX",
@@ -35240,50 +35859,6 @@
     "has_projects": false,
     "size_kb": 616,
     "watchers": 6
-  },
-  {
-    "org": "CycloneDX",
-    "repo": "specification",
-    "full_name": "CycloneDX/specification",
-    "url": "https://github.com/CycloneDX/specification",
-    "description": "OWASP CycloneDX is a full-stack Bill of Materials (BOM) standard that provides advanced supply chain capabilities for cyber risk reduction. SBOM, SaaSBOM, HBOM, AI/ML-BOM, CBOM, OBOM, MBOM, VDR, and VEX",
-    "language": "XSLT",
-    "stars": 588,
-    "forks": 101,
-    "open_issues": 247,
-    "topics": [
-      "bill-of-materials",
-      "bom",
-      "cbom",
-      "cpe",
-      "cyclonedx",
-      "license",
-      "machine-learning",
-      "mbom",
-      "owasp",
-      "saasbom",
-      "sbom",
-      "software",
-      "software-bill-of-materials",
-      "spdx",
-      "specification",
-      "standard",
-      "supply-chain",
-      "swid",
-      "tc54",
-      "vex"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-27T09:11:43Z",
-    "created_at": "2017-05-29T02:22:06Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "master",
-    "has_discussions": true,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 17496,
-    "watchers": 588
   },
   {
     "org": "CycloneDX",
@@ -35366,41 +35941,6 @@
   },
   {
     "org": "CycloneDX",
-    "repo": "cyclonedx-go",
-    "full_name": "CycloneDX/cyclonedx-go",
-    "url": "https://github.com/CycloneDX/cyclonedx-go",
-    "description": "Go library to consume and produce CycloneDX Software Bill of Materials (SBOM)",
-    "language": "Go",
-    "stars": 122,
-    "forks": 53,
-    "open_issues": 45,
-    "topics": [
-      "bill-of-materials",
-      "bom",
-      "golang",
-      "library",
-      "mbom",
-      "obom",
-      "owasp",
-      "saasbom",
-      "sbom",
-      "software-bill-of-materials",
-      "vex"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-24T09:52:31Z",
-    "created_at": "2021-03-02T11:20:02Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "master",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 1073,
-    "watchers": 122
-  },
-  {
-    "org": "CycloneDX",
     "repo": "cyclonedx-gradle-plugin",
     "full_name": "CycloneDX/cyclonedx-gradle-plugin",
     "url": "https://github.com/CycloneDX/cyclonedx-gradle-plugin",
@@ -35408,7 +35948,7 @@
     "language": "Java",
     "stars": 243,
     "forks": 106,
-    "open_issues": 97,
+    "open_issues": 98,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -35443,8 +35983,8 @@
     "description": "Creates CycloneDX Software Bill of Materials (SBOM) from Go modules",
     "language": "Go",
     "stars": 196,
-    "forks": 42,
-    "open_issues": 54,
+    "forks": 43,
+    "open_issues": 55,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -35473,52 +36013,14 @@
   },
   {
     "org": "CycloneDX",
-    "repo": "cyclonedx-core-java",
-    "full_name": "CycloneDX/cyclonedx-core-java",
-    "url": "https://github.com/CycloneDX/cyclonedx-core-java",
-    "description": "CycloneDX SBOM Model and Utils for Creating and Validating BOMs",
-    "language": "Java",
-    "stars": 124,
-    "forks": 98,
-    "open_issues": 41,
-    "topics": [
-      "bill-of-materials",
-      "bom",
-      "cyclonedx",
-      "library",
-      "mbom",
-      "obom",
-      "owasp",
-      "package-url",
-      "purl",
-      "saasbom",
-      "sbom",
-      "software-bill-of-materials",
-      "spdx",
-      "vex"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-23T07:31:57Z",
-    "created_at": "2018-05-30T22:50:46Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "master",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 32212,
-    "watchers": 124
-  },
-  {
-    "org": "CycloneDX",
     "repo": "tool-center",
     "full_name": "CycloneDX/tool-center",
     "url": "https://github.com/CycloneDX/tool-center",
     "description": "Data and schema powering the worlds largest collection of SBOM/xBOM products, projects, and services",
     "language": "HTML",
     "stars": 29,
-    "forks": 125,
-    "open_issues": 28,
+    "forks": 128,
+    "open_issues": 32,
     "topics": [
       "aibom",
       "cbom",
@@ -35626,8 +36128,8 @@
     "description": "Creates CycloneDX Software Bill of Materials (SBOM) from Rust (Cargo) projects",
     "language": "Rust",
     "stars": 187,
-    "forks": 72,
-    "open_issues": 49,
+    "forks": 73,
+    "open_issues": 50,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -35758,8 +36260,8 @@
     "description": "Utility that provides an API platform for validating, querying and managing BOM data",
     "language": "Go",
     "stars": 172,
-    "forks": 29,
-    "open_issues": 36,
+    "forks": 30,
+    "open_issues": 37,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -36002,7 +36504,7 @@
     "description": "creates CycloneDX Software-Bill-of-Materials (SBOM) from Node.js-based projects",
     "language": null,
     "stars": 147,
-    "forks": 40,
+    "forks": 39,
     "open_issues": 5,
     "topics": [
       "bom",
@@ -36409,7 +36911,9 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 834,
-    "watchers": 25
+    "watchers": 25,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "CycloneDX",
@@ -36565,7 +37069,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 625,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "CycloneDX",
@@ -36843,7 +37349,9 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 29566,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "CycloneDX",
@@ -36869,7 +37377,9 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 40722,
-    "watchers": 13
+    "watchers": 13,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "CycloneDX",
@@ -36892,7 +37402,9 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 1307,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "CycloneDX",
@@ -36962,7 +37474,9 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 111,
-    "watchers": 31
+    "watchers": 31,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "CycloneDX",
@@ -36992,7 +37506,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 146,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "CycloneDX",
@@ -37050,7 +37566,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 34,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "CycloneDX",
@@ -37078,7 +37596,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 153335,
-    "watchers": 11
+    "watchers": 11,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "CycloneDX",
@@ -37108,7 +37628,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1157,
-    "watchers": 14
+    "watchers": 14,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "CycloneDX",
@@ -37138,7 +37660,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1078,
-    "watchers": 19
+    "watchers": 19,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "CycloneDX",
@@ -37161,7 +37685,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 21,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "CycloneDX",
@@ -37193,7 +37719,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 77,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "DependencyTrack",
@@ -37202,9 +37730,9 @@
     "url": "https://github.com/DependencyTrack/dependency-track",
     "description": "Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.",
     "language": "Java",
-    "stars": 4544,
+    "stars": 4551,
     "forks": 885,
-    "open_issues": 910,
+    "open_issues": 923,
     "topics": [
       "appsec",
       "bill-of-materials",
@@ -37227,7 +37755,7 @@
       "vulnerability-detection"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-11-28T18:01:08Z",
+    "pushed_at": "2026-11-30T08:17:59Z",
     "created_at": "2013-07-16T19:16:43Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -37235,8 +37763,8 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 144035,
-    "watchers": 4544
+    "size_kb": 144152,
+    "watchers": 4551
   },
   {
     "org": "DependencyTrack",
@@ -37247,14 +37775,14 @@
     "language": "Vue",
     "stars": 187,
     "forks": 283,
-    "open_issues": 207,
+    "open_issues": 213,
     "topics": [
       "front-end",
       "vue",
       "vuejs"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-11-28T16:40:30Z",
+    "pushed_at": "2026-11-30T01:26:00Z",
     "created_at": "2019-10-23T19:50:03Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -37262,8 +37790,62 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 33841,
+    "size_kb": 33393,
     "watchers": 187
+  },
+  {
+    "org": "DependencyTrack",
+    "repo": "client-go",
+    "full_name": "DependencyTrack/client-go",
+    "url": "https://github.com/DependencyTrack/client-go",
+    "description": "Go client library for OWASP Dependency-Track",
+    "language": "Go",
+    "stars": 40,
+    "forks": 33,
+    "open_issues": 12,
+    "topics": [
+      "bom",
+      "client",
+      "dependency-track",
+      "go",
+      "golang",
+      "owasp",
+      "sbom"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-29T17:01:26Z",
+    "created_at": "2022-12-02T20:10:01Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 269,
+    "watchers": 40
+  },
+  {
+    "org": "DependencyTrack",
+    "repo": "community",
+    "full_name": "DependencyTrack/community",
+    "url": "https://github.com/DependencyTrack/community",
+    "description": "Community resources for OWASP Dependency-Track",
+    "language": null,
+    "stars": 18,
+    "forks": 1,
+    "open_issues": 0,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-29T14:10:55Z",
+    "created_at": "2024-05-10T15:12:57Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 30139,
+    "watchers": 18
   },
   {
     "org": "DependencyTrack",
@@ -37287,37 +37869,6 @@
     "has_projects": false,
     "size_kb": 31428,
     "watchers": 1
-  },
-  {
-    "org": "DependencyTrack",
-    "repo": "client-go",
-    "full_name": "DependencyTrack/client-go",
-    "url": "https://github.com/DependencyTrack/client-go",
-    "description": "Go client library for OWASP Dependency-Track",
-    "language": "Go",
-    "stars": 40,
-    "forks": 33,
-    "open_issues": 12,
-    "topics": [
-      "bom",
-      "client",
-      "dependency-track",
-      "go",
-      "golang",
-      "owasp",
-      "sbom"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-26T12:03:59Z",
-    "created_at": "2022-12-02T20:10:01Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 266,
-    "watchers": 40
   },
   {
     "org": "DependencyTrack",
@@ -37390,29 +37941,6 @@
   },
   {
     "org": "DependencyTrack",
-    "repo": "community",
-    "full_name": "DependencyTrack/community",
-    "url": "https://github.com/DependencyTrack/community",
-    "description": "Community resources for OWASP Dependency-Track",
-    "language": null,
-    "stars": 18,
-    "forks": 1,
-    "open_issues": 0,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-04T18:38:05Z",
-    "created_at": "2024-05-10T15:12:57Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 30137,
-    "watchers": 18
-  },
-  {
-    "org": "DependencyTrack",
     "repo": "hyades-e2e",
     "full_name": "DependencyTrack/hyades-e2e",
     "url": "https://github.com/DependencyTrack/hyades-e2e",
@@ -37432,7 +37960,9 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 3361747,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "DependencyTrack",
@@ -37455,7 +37985,9 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 109239,
-    "watchers": 24
+    "watchers": 24,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "DependencyTrack",
@@ -37478,7 +38010,9 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 11965,
-    "watchers": 9
+    "watchers": 9,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "DependencyTrack",
@@ -37501,7 +38035,9 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 42930,
-    "watchers": 103
+    "watchers": 103,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "DependencyTrack",
@@ -37665,7 +38201,9 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 77,
-    "watchers": 6
+    "watchers": 6,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "DependencyTrack",
@@ -37688,7 +38226,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 35,
-    "watchers": 4
+    "watchers": 4,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "DependencyTrack",
@@ -37716,7 +38256,9 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 447,
-    "watchers": 4
+    "watchers": 4,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "DependencyTrack",
@@ -37739,7 +38281,48 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 155,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
+  },
+  {
+    "org": "DefectDojo",
+    "repo": "django-DefectDojo",
+    "full_name": "DefectDojo/django-DefectDojo",
+    "url": "https://github.com/DefectDojo/django-DefectDojo",
+    "description": "Open-Source Unified Vulnerability Management, DevSecOps & ASPM",
+    "language": "Python",
+    "stars": 5300,
+    "forks": 2042,
+    "open_issues": 303,
+    "topics": [
+      "analytics",
+      "appsec",
+      "automation",
+      "devsecops",
+      "django",
+      "hacktoberfest",
+      "kubernetes",
+      "owasp",
+      "python",
+      "security",
+      "security-automation",
+      "security-orchestration",
+      "vulnerability-correlation",
+      "vulnerability-databases",
+      "vulnerability-management"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T05:10:24Z",
+    "created_at": "2015-02-19T17:53:47Z",
+    "archived": false,
+    "license": "BSD-3-Clause",
+    "default_branch": "master",
+    "has_discussions": true,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 1081300,
+    "watchers": 5300
   },
   {
     "org": "DefectDojo",
@@ -37786,45 +38369,6 @@
     "has_projects": true,
     "size_kb": 545,
     "watchers": 3
-  },
-  {
-    "org": "DefectDojo",
-    "repo": "django-DefectDojo",
-    "full_name": "DefectDojo/django-DefectDojo",
-    "url": "https://github.com/DefectDojo/django-DefectDojo",
-    "description": "Open-Source Unified Vulnerability Management, DevSecOps & ASPM",
-    "language": "Python",
-    "stars": 5294,
-    "forks": 2041,
-    "open_issues": 303,
-    "topics": [
-      "analytics",
-      "appsec",
-      "automation",
-      "devsecops",
-      "django",
-      "hacktoberfest",
-      "kubernetes",
-      "owasp",
-      "python",
-      "security",
-      "security-automation",
-      "security-orchestration",
-      "vulnerability-correlation",
-      "vulnerability-databases",
-      "vulnerability-management"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-28T21:23:38Z",
-    "created_at": "2015-02-19T17:53:47Z",
-    "archived": false,
-    "license": "BSD-3-Clause",
-    "default_branch": "master",
-    "has_discussions": true,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 1081359,
-    "watchers": 5294
   },
   {
     "org": "DefectDojo",
@@ -37996,7 +38540,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 38457,
-    "watchers": 86
+    "watchers": 86,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "DefectDojo",
@@ -38019,7 +38565,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 10021,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "DefectDojo",
@@ -38069,7 +38617,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 3875,
-    "watchers": 32
+    "watchers": 32,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "DefectDojo",
@@ -38232,7 +38782,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 16149,
-    "watchers": 17
+    "watchers": 17,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "DefectDojo",
@@ -38370,7 +38922,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 223,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "DefectDojo",
@@ -38393,7 +38947,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 349,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "DefectDojo",
@@ -38489,6 +39045,31 @@
   },
   {
     "org": "juice-shop",
+    "repo": "juicy-statistics",
+    "full_name": "juice-shop/juicy-statistics",
+    "url": "https://github.com/juice-shop/juicy-statistics",
+    "description": "Scripts to collect statistics about OWASP Juice Shop",
+    "language": "TypeScript",
+    "stars": 4,
+    "forks": 17,
+    "open_issues": 0,
+    "topics": [
+      "hacktoberfest"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-29T12:14:28Z",
+    "created_at": "2021-04-29T16:02:21Z",
+    "archived": false,
+    "license": "MIT",
+    "default_branch": "master",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 12044,
+    "watchers": 4
+  },
+  {
+    "org": "juice-shop",
     "repo": "juice-shop.github.io",
     "full_name": "juice-shop/juice-shop.github.io",
     "url": "https://github.com/juice-shop/juice-shop.github.io",
@@ -38517,9 +39098,9 @@
     "url": "https://github.com/juice-shop/juice-shop",
     "description": "OWASP Juice Shop: Probably the most modern and sophisticated insecure web application",
     "language": "TypeScript",
-    "stars": 14577,
-    "forks": 21155,
-    "open_issues": 4,
+    "stars": 14584,
+    "forks": 21174,
+    "open_issues": 3,
     "topics": [
       "24pullrequests",
       "application-security",
@@ -38546,32 +39127,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 322689,
-    "watchers": 14577
-  },
-  {
-    "org": "juice-shop",
-    "repo": "juicy-statistics",
-    "full_name": "juice-shop/juicy-statistics",
-    "url": "https://github.com/juice-shop/juicy-statistics",
-    "description": "Scripts to collect statistics about OWASP Juice Shop",
-    "language": "TypeScript",
-    "stars": 4,
-    "forks": 17,
-    "open_issues": 0,
-    "topics": [
-      "hacktoberfest"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-28T12:14:27Z",
-    "created_at": "2021-04-29T16:02:21Z",
-    "archived": false,
-    "license": "MIT",
-    "default_branch": "master",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 11876,
-    "watchers": 4
+    "watchers": 14584
   },
   {
     "org": "juice-shop",
@@ -38749,7 +39305,9 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 149,
-    "watchers": 12
+    "watchers": 12,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "juice-shop",
@@ -38829,8 +39387,8 @@
     "url": "https://github.com/owasp-amass/amass",
     "description": "In-depth attack surface mapping and asset discovery",
     "language": "Go",
-    "stars": 15573,
-    "forks": 2219,
+    "stars": 15576,
+    "forks": 2222,
     "open_issues": 255,
     "topics": [
       "attack-surfaces",
@@ -38848,7 +39406,7 @@
       "subdomain"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-11-29T04:31:38Z",
+    "pushed_at": "2026-11-30T06:28:06Z",
     "created_at": "2018-07-10T16:05:08Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -38856,42 +39414,8 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 395373,
-    "watchers": 15573
-  },
-  {
-    "org": "owasp-amass",
-    "repo": "amass-docker-compose",
-    "full_name": "owasp-amass/amass-docker-compose",
-    "url": "https://github.com/owasp-amass/amass-docker-compose",
-    "description": "OWASP Amass Docker Compose for setting up a full instance of the infrastructure",
-    "language": null,
-    "stars": 55,
-    "forks": 17,
-    "open_issues": 8,
-    "topics": [
-      "asm",
-      "attack-surface",
-      "attack-surface-management",
-      "discovery",
-      "docker-compose",
-      "internet-security",
-      "owasp",
-      "recon",
-      "scouting",
-      "visibility"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-29T04:31:03Z",
-    "created_at": "2024-02-20T17:20:36Z",
-    "archived": false,
-    "license": "NOASSERTION",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 7596,
-    "watchers": 55
+    "size_kb": 396345,
+    "watchers": 15576
   },
   {
     "org": "owasp-amass",
@@ -38920,7 +39444,7 @@
       "vulnerability-management"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-11-29T04:09:40Z",
+    "pushed_at": "2026-11-30T06:26:35Z",
     "created_at": "2024-10-15T00:19:12Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -38928,31 +39452,8 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 44657,
+    "size_kb": 44716,
     "watchers": 5
-  },
-  {
-    "org": "owasp-amass",
-    "repo": "open-asset-model",
-    "full_name": "owasp-amass/open-asset-model",
-    "url": "https://github.com/owasp-amass/open-asset-model",
-    "description": "Asset definitions for an organization's external attack surface",
-    "language": "Go",
-    "stars": 70,
-    "forks": 18,
-    "open_issues": 1,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-29T01:32:31Z",
-    "created_at": "2023-05-09T13:44:31Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 702,
-    "watchers": 70
   },
   {
     "org": "owasp-amass",
@@ -38973,7 +39474,7 @@
       "vulnerability-management"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-11-28T06:04:32Z",
+    "pushed_at": "2026-11-30T05:59:28Z",
     "created_at": "2023-05-09T13:49:01Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -38981,8 +39482,65 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 1592,
+    "size_kb": 1621,
     "watchers": 30
+  },
+  {
+    "org": "owasp-amass",
+    "repo": "amass-docker-compose",
+    "full_name": "owasp-amass/amass-docker-compose",
+    "url": "https://github.com/owasp-amass/amass-docker-compose",
+    "description": "OWASP Amass Docker Compose for setting up a full instance of the infrastructure",
+    "language": null,
+    "stars": 55,
+    "forks": 17,
+    "open_issues": 8,
+    "topics": [
+      "asm",
+      "attack-surface",
+      "attack-surface-management",
+      "discovery",
+      "docker-compose",
+      "internet-security",
+      "owasp",
+      "recon",
+      "scouting",
+      "visibility"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T01:37:48Z",
+    "created_at": "2024-02-20T17:20:36Z",
+    "archived": false,
+    "license": "NOASSERTION",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 7614,
+    "watchers": 55
+  },
+  {
+    "org": "owasp-amass",
+    "repo": "open-asset-model",
+    "full_name": "owasp-amass/open-asset-model",
+    "url": "https://github.com/owasp-amass/open-asset-model",
+    "description": "Asset definitions for an organization's external attack surface",
+    "language": "Go",
+    "stars": 70,
+    "forks": 18,
+    "open_issues": 1,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T00:45:20Z",
+    "created_at": "2023-05-09T13:44:31Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 720,
+    "watchers": 70
   },
   {
     "org": "owasp-amass",
@@ -39117,6 +39675,58 @@
   },
   {
     "org": "owasp-modsecurity",
+    "repo": "website",
+    "full_name": "owasp-modsecurity/website",
+    "url": "https://github.com/owasp-modsecurity/website",
+    "description": "www.modsecurity.org website",
+    "language": "SCSS",
+    "stars": 3,
+    "forks": 8,
+    "open_issues": 0,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T08:17:56Z",
+    "created_at": "2024-04-19T07:01:15Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 14392,
+    "watchers": 3
+  },
+  {
+    "org": "owasp-modsecurity",
+    "repo": "ModSecurity",
+    "full_name": "owasp-modsecurity/ModSecurity",
+    "url": "https://github.com/owasp-modsecurity/ModSecurity",
+    "description": "ModSecurity is an open source, cross platform web application firewall (WAF) engine for Apache, IIS and Nginx. It has a robust event-based programming language which provides protection from a range of attacks against web applications and allows for HTTP traffic monitoring, logging and real-time analysis.",
+    "language": "C++",
+    "stars": 9896,
+    "forks": 1772,
+    "open_issues": 409,
+    "topics": [
+      "apache",
+      "apache2",
+      "modsecurity",
+      "nginx",
+      "waf"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-29T20:16:00Z",
+    "created_at": "2011-02-02T14:57:01Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "v3/master",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 78894,
+    "watchers": 9896
+  },
+  {
+    "org": "owasp-modsecurity",
     "repo": "ModSecurity-nginx",
     "full_name": "owasp-modsecurity/ModSecurity-nginx",
     "url": "https://github.com/owasp-modsecurity/ModSecurity-nginx",
@@ -39144,58 +39754,6 @@
     "has_projects": true,
     "size_kb": 1450,
     "watchers": 1865
-  },
-  {
-    "org": "owasp-modsecurity",
-    "repo": "website",
-    "full_name": "owasp-modsecurity/website",
-    "url": "https://github.com/owasp-modsecurity/website",
-    "description": "www.modsecurity.org website",
-    "language": "SCSS",
-    "stars": 3,
-    "forks": 8,
-    "open_issues": 0,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-24T21:44:07Z",
-    "created_at": "2024-04-19T07:01:15Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 14343,
-    "watchers": 3
-  },
-  {
-    "org": "owasp-modsecurity",
-    "repo": "ModSecurity",
-    "full_name": "owasp-modsecurity/ModSecurity",
-    "url": "https://github.com/owasp-modsecurity/ModSecurity",
-    "description": "ModSecurity is an open source, cross platform web application firewall (WAF) engine for Apache, IIS and Nginx. It has a robust event-based programming language which provides protection from a range of attacks against web applications and allows for HTTP traffic monitoring, logging and real-time analysis.",
-    "language": "C++",
-    "stars": 9896,
-    "forks": 1773,
-    "open_issues": 408,
-    "topics": [
-      "apache",
-      "apache2",
-      "modsecurity",
-      "nginx",
-      "waf"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-18T16:59:25Z",
-    "created_at": "2011-02-02T14:57:01Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "v3/master",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 78853,
-    "watchers": 9896
   },
   {
     "org": "owasp-modsecurity",
@@ -39348,7 +39906,7 @@
     "url": "https://github.com/coreruleset/coreruleset",
     "description": "OWASP CRS (Official Repository)",
     "language": "Python",
-    "stars": 3377,
+    "stars": 3383,
     "forks": 481,
     "open_issues": 143,
     "topics": [
@@ -39359,7 +39917,7 @@
       "waf"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-11-29T04:04:42Z",
+    "pushed_at": "2026-11-30T10:03:50Z",
     "created_at": "2020-05-13T11:28:52Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -39367,8 +39925,242 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 17244,
-    "watchers": 3377
+    "size_kb": 17204,
+    "watchers": 3383
+  },
+  {
+    "org": "coreruleset",
+    "repo": "seclang_parser",
+    "full_name": "coreruleset/seclang_parser",
+    "url": "https://github.com/coreruleset/seclang_parser",
+    "description": "ANTLR based SecLang parser",
+    "language": "Python",
+    "stars": 4,
+    "forks": 5,
+    "open_issues": 2,
+    "topics": [
+      "antlr4",
+      "antlr4-grammar",
+      "seclang"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T02:18:32Z",
+    "created_at": "2023-08-22T18:45:45Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 3804,
+    "watchers": 4
+  },
+  {
+    "org": "coreruleset",
+    "repo": "ftw-tests-schema",
+    "full_name": "coreruleset/ftw-tests-schema",
+    "url": "https://github.com/coreruleset/ftw-tests-schema",
+    "description": "FTW Testing YAML Schema Definition",
+    "language": "Go",
+    "stars": 1,
+    "forks": 3,
+    "open_issues": 9,
+    "topics": [
+      "coreruleset",
+      "ftw",
+      "schema",
+      "tests",
+      "yaml"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T02:10:15Z",
+    "created_at": "2022-11-09T12:58:52Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 262,
+    "watchers": 1
+  },
+  {
+    "org": "coreruleset",
+    "repo": "project-seaweed",
+    "full_name": "coreruleset/project-seaweed",
+    "url": "https://github.com/coreruleset/project-seaweed",
+    "description": "Testing CVEs against CRS",
+    "language": "Go",
+    "stars": 9,
+    "forks": 2,
+    "open_issues": 2,
+    "topics": [
+      "core-rule-set",
+      "cve-scanning",
+      "owasp",
+      "waf"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T01:31:13Z",
+    "created_at": "2022-08-29T17:39:27Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 1256,
+    "watchers": 9
+  },
+  {
+    "org": "coreruleset",
+    "repo": "crs-toolchain",
+    "full_name": "coreruleset/crs-toolchain",
+    "url": "https://github.com/coreruleset/crs-toolchain",
+    "description": "The Swiss army knife for CRS developers",
+    "language": "Go",
+    "stars": 15,
+    "forks": 5,
+    "open_issues": 10,
+    "topics": [
+      "crs",
+      "tools"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T01:27:33Z",
+    "created_at": "2022-10-17T19:32:46Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 1076,
+    "watchers": 15
+  },
+  {
+    "org": "coreruleset",
+    "repo": "albedo",
+    "full_name": "coreruleset/albedo",
+    "url": "https://github.com/coreruleset/albedo",
+    "description": "HTTP reflector and black hole",
+    "language": "Go",
+    "stars": 8,
+    "forks": 3,
+    "open_issues": 2,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T01:09:42Z",
+    "created_at": "2024-05-18T07:54:35Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 273,
+    "watchers": 8
+  },
+  {
+    "org": "coreruleset",
+    "repo": "crslang",
+    "full_name": "coreruleset/crslang",
+    "url": "https://github.com/coreruleset/crslang",
+    "description": "The next generation CRS language",
+    "language": "Go",
+    "stars": 12,
+    "forks": 2,
+    "open_issues": 10,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T01:02:15Z",
+    "created_at": "2025-07-10T13:28:58Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 887,
+    "watchers": 12
+  },
+  {
+    "org": "coreruleset",
+    "repo": "go-ftw",
+    "full_name": "coreruleset/go-ftw",
+    "url": "https://github.com/coreruleset/go-ftw",
+    "description": "Web Application Firewall Testing Framework - Go version",
+    "language": "Go",
+    "stars": 192,
+    "forks": 40,
+    "open_issues": 19,
+    "topics": [
+      "testing",
+      "testing-tools",
+      "waf"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T00:41:44Z",
+    "created_at": "2020-12-31T23:09:12Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 1726,
+    "watchers": 192
+  },
+  {
+    "org": "coreruleset",
+    "repo": "crs-linter",
+    "full_name": "coreruleset/crs-linter",
+    "url": "https://github.com/coreruleset/crs-linter",
+    "description": "Rules checker and linter for the CRS project",
+    "language": "Python",
+    "stars": 4,
+    "forks": 4,
+    "open_issues": 10,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T00:27:28Z",
+    "created_at": "2024-10-19T15:27:38Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 902,
+    "watchers": 4
+  },
+  {
+    "org": "coreruleset",
+    "repo": "modsecurity-crs-docker",
+    "full_name": "coreruleset/modsecurity-crs-docker",
+    "url": "https://github.com/coreruleset/modsecurity-crs-docker",
+    "description": "Official ModSecurity Docker + Core Rule Set (CRS) images",
+    "language": "Shell",
+    "stars": 463,
+    "forks": 93,
+    "open_issues": 8,
+    "topics": [
+      "core-rule-set",
+      "docker",
+      "modsecurity",
+      "modsecurity-core-rule-set"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-29T17:31:51Z",
+    "created_at": "2019-08-09T18:21:00Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 1093,
+    "watchers": 463
   },
   {
     "org": "coreruleset",
@@ -39392,62 +40184,6 @@
     "has_projects": false,
     "size_kb": 326,
     "watchers": 24
-  },
-  {
-    "org": "coreruleset",
-    "repo": "modsecurity-crs-docker",
-    "full_name": "coreruleset/modsecurity-crs-docker",
-    "url": "https://github.com/coreruleset/modsecurity-crs-docker",
-    "description": "Official ModSecurity Docker + Core Rule Set (CRS) images",
-    "language": "Shell",
-    "stars": 463,
-    "forks": 93,
-    "open_issues": 10,
-    "topics": [
-      "core-rule-set",
-      "docker",
-      "modsecurity",
-      "modsecurity-core-rule-set"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-28T21:30:22Z",
-    "created_at": "2019-08-09T18:21:00Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 1034,
-    "watchers": 463
-  },
-  {
-    "org": "coreruleset",
-    "repo": "project-seaweed",
-    "full_name": "coreruleset/project-seaweed",
-    "url": "https://github.com/coreruleset/project-seaweed",
-    "description": "Testing CVEs against CRS",
-    "language": "Go",
-    "stars": 9,
-    "forks": 2,
-    "open_issues": 2,
-    "topics": [
-      "core-rule-set",
-      "cve-scanning",
-      "owasp",
-      "waf"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-28T01:49:44Z",
-    "created_at": "2022-08-29T17:39:27Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 1252,
-    "watchers": 9
   },
   {
     "org": "coreruleset",
@@ -39534,33 +40270,6 @@
   },
   {
     "org": "coreruleset",
-    "repo": "go-ftw",
-    "full_name": "coreruleset/go-ftw",
-    "url": "https://github.com/coreruleset/go-ftw",
-    "description": "Web Application Firewall Testing Framework - Go version",
-    "language": "Go",
-    "stars": 192,
-    "forks": 40,
-    "open_issues": 19,
-    "topics": [
-      "testing",
-      "testing-tools",
-      "waf"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-24T12:33:02Z",
-    "created_at": "2020-12-31T23:09:12Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 1733,
-    "watchers": 192
-  },
-  {
-    "org": "coreruleset",
     "repo": "homebrew-tap",
     "full_name": "coreruleset/homebrew-tap",
     "url": "https://github.com/coreruleset/homebrew-tap",
@@ -39591,7 +40300,7 @@
     "language": null,
     "stars": 46,
     "forks": 12,
-    "open_issues": 6,
+    "open_issues": 9,
     "topics": [
       "crs",
       "crs-plugin",
@@ -39635,105 +40344,6 @@
     "has_projects": true,
     "size_kb": 261,
     "watchers": 35
-  },
-  {
-    "org": "coreruleset",
-    "repo": "crs-linter",
-    "full_name": "coreruleset/crs-linter",
-    "url": "https://github.com/coreruleset/crs-linter",
-    "description": "Rules checker and linter for the CRS project",
-    "language": "Python",
-    "stars": 4,
-    "forks": 4,
-    "open_issues": 10,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-23T02:25:41Z",
-    "created_at": "2024-10-19T15:27:38Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 903,
-    "watchers": 4
-  },
-  {
-    "org": "coreruleset",
-    "repo": "crslang",
-    "full_name": "coreruleset/crslang",
-    "url": "https://github.com/coreruleset/crslang",
-    "description": "The next generation CRS language",
-    "language": "Go",
-    "stars": 12,
-    "forks": 2,
-    "open_issues": 10,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-23T01:58:09Z",
-    "created_at": "2025-07-10T13:28:58Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 887,
-    "watchers": 12
-  },
-  {
-    "org": "coreruleset",
-    "repo": "crs-toolchain",
-    "full_name": "coreruleset/crs-toolchain",
-    "url": "https://github.com/coreruleset/crs-toolchain",
-    "description": "The Swiss army knife for CRS developers",
-    "language": "Go",
-    "stars": 15,
-    "forks": 5,
-    "open_issues": 10,
-    "topics": [
-      "crs",
-      "tools"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-23T01:44:55Z",
-    "created_at": "2022-10-17T19:32:46Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 1076,
-    "watchers": 15
-  },
-  {
-    "org": "coreruleset",
-    "repo": "seclang_parser",
-    "full_name": "coreruleset/seclang_parser",
-    "url": "https://github.com/coreruleset/seclang_parser",
-    "description": "ANTLR based SecLang parser",
-    "language": "Python",
-    "stars": 4,
-    "forks": 5,
-    "open_issues": 2,
-    "topics": [
-      "antlr4",
-      "antlr4-grammar",
-      "seclang"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-23T00:46:03Z",
-    "created_at": "2023-08-22T18:45:45Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 3804,
-    "watchers": 4
   },
   {
     "org": "coreruleset",
@@ -39812,7 +40422,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 440,
-    "watchers": 143
+    "watchers": 143,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "coreruleset",
@@ -40309,7 +40921,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 52,
-    "watchers": 8
+    "watchers": 8,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "coreruleset",
@@ -40336,29 +40950,6 @@
   },
   {
     "org": "coreruleset",
-    "repo": "albedo",
-    "full_name": "coreruleset/albedo",
-    "url": "https://github.com/coreruleset/albedo",
-    "description": "HTTP reflector and black hole",
-    "language": "Go",
-    "stars": 8,
-    "forks": 3,
-    "open_issues": 2,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-08-24T00:31:04Z",
-    "created_at": "2024-05-18T07:54:35Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 274,
-    "watchers": 8
-  },
-  {
-    "org": "coreruleset",
     "repo": "actions",
     "full_name": "coreruleset/actions",
     "url": "https://github.com/coreruleset/actions",
@@ -40379,35 +40970,6 @@
     "has_projects": true,
     "size_kb": 53,
     "watchers": 0
-  },
-  {
-    "org": "coreruleset",
-    "repo": "ftw-tests-schema",
-    "full_name": "coreruleset/ftw-tests-schema",
-    "url": "https://github.com/coreruleset/ftw-tests-schema",
-    "description": "FTW Testing YAML Schema Definition",
-    "language": "Go",
-    "stars": 1,
-    "forks": 3,
-    "open_issues": 9,
-    "topics": [
-      "coreruleset",
-      "ftw",
-      "schema",
-      "tests",
-      "yaml"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-08-03T01:00:32Z",
-    "created_at": "2022-11-09T12:58:52Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 262,
-    "watchers": 1
   },
   {
     "org": "coreruleset",
@@ -40549,7 +41111,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 34,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "coreruleset",
@@ -40598,7 +41162,9 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 284,
-    "watchers": 133
+    "watchers": 133,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "coreruleset",
@@ -40621,7 +41187,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 175,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "coreruleset",
@@ -40644,7 +41212,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 972,
-    "watchers": 3
+    "watchers": 3,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "coreruleset",
@@ -40667,7 +41237,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 20,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owtf",
@@ -40678,7 +41250,7 @@
     "language": "Python",
     "stars": 1972,
     "forks": 496,
-    "open_issues": 127,
+    "open_issues": 144,
     "topics": [
       "framework",
       "kali-linux",
@@ -40779,7 +41351,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 62,
-    "watchers": 34
+    "watchers": 34,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owtf",
@@ -40802,7 +41376,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 590,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owtf",
@@ -40855,7 +41431,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 9,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owtf",
@@ -40883,7 +41461,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 32,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owtf",
@@ -40911,7 +41491,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 9,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owtf",
@@ -40940,7 +41522,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 11,
-    "watchers": 8
+    "watchers": 8,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owtf",
@@ -40970,7 +41554,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 748,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owtf",
@@ -41000,7 +41586,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 139,
-    "watchers": 12
+    "watchers": 12,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owtf",
@@ -41028,7 +41616,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1308,
-    "watchers": 4
+    "watchers": 4,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owtf",
@@ -41086,7 +41676,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 82,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owtf",
@@ -41109,7 +41701,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 5,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owtf",
@@ -41137,7 +41731,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 3607,
-    "watchers": 4
+    "watchers": 4,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owtf",
@@ -41167,7 +41763,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 40714,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owtf",
@@ -41196,7 +41794,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 21728,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owtf",
@@ -41226,7 +41826,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 572,
-    "watchers": 3
+    "watchers": 3,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owtf",
@@ -41249,7 +41851,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 0,
-    "watchers": 4
+    "watchers": 4,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owtf",
@@ -41280,7 +41884,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 3319,
-    "watchers": 6
+    "watchers": 6,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owtf",
@@ -41308,7 +41914,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 13900,
-    "watchers": 7
+    "watchers": 7,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owtf",
@@ -41338,7 +41946,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 200,
-    "watchers": 81
+    "watchers": 81,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owtf",
@@ -41368,7 +41978,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 6312,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owtf",
@@ -41391,7 +42003,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 112,
-    "watchers": 3
+    "watchers": 3,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owaspsamm",
@@ -41402,7 +42016,7 @@
     "language": "HTML",
     "stars": 15,
     "forks": 14,
-    "open_issues": 16,
+    "open_issues": 12,
     "topics": [
       "maturity-models",
       "owasp",
@@ -41410,7 +42024,7 @@
       "security"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-11-25T19:07:46Z",
+    "pushed_at": "2026-11-29T07:44:40Z",
     "created_at": "2021-05-04T12:46:15Z",
     "archived": false,
     "license": null,
@@ -41418,7 +42032,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 179834,
+    "size_kb": 179865,
     "watchers": 15
   },
   {
@@ -41787,7 +42401,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 295,
-    "watchers": 81
+    "watchers": 81,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owaspsamm",
@@ -41833,7 +42449,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 23768,
-    "watchers": 22
+    "watchers": 22,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owaspsamm",
@@ -41856,7 +42474,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 15,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owaspsamm",
@@ -41879,40 +42499,32 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 6,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "zaproxy",
-    "repo": "zaproxy",
-    "full_name": "zaproxy/zaproxy",
-    "url": "https://github.com/zaproxy/zaproxy",
-    "description": "The ZAP by Checkmarx Core project",
-    "language": "Java",
-    "stars": 16316,
-    "forks": 2734,
-    "open_issues": 890,
-    "topics": [
-      "appsec",
-      "dast",
-      "hacktoberfest",
-      "opensource",
-      "security",
-      "security-scanner",
-      "zap",
-      "zap-development",
-      "zaproxy"
-    ],
+    "repo": "zap-api-nodejs",
+    "full_name": "zaproxy/zap-api-nodejs",
+    "url": "https://github.com/zaproxy/zap-api-nodejs",
+    "description": null,
+    "language": "JavaScript",
+    "stars": 60,
+    "forks": 18,
+    "open_issues": 5,
+    "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-11-27T15:23:51Z",
-    "created_at": "2015-06-03T16:55:01Z",
+    "pushed_at": "2026-11-30T10:32:39Z",
+    "created_at": "2016-05-23T13:13:46Z",
     "archived": false,
     "license": "Apache-2.0",
     "default_branch": "main",
     "has_discussions": false,
-    "has_wiki": true,
+    "has_wiki": false,
     "has_projects": false,
-    "size_kb": 202600,
-    "watchers": 16316
+    "size_kb": 878,
+    "watchers": 60
   },
   {
     "org": "zaproxy",
@@ -41935,7 +42547,7 @@
       "zaproxy"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-11-27T13:22:08Z",
+    "pushed_at": "2026-11-30T09:21:25Z",
     "created_at": "2015-05-07T09:17:13Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -41943,8 +42555,74 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": false,
-    "size_kb": 1046530,
+    "size_kb": 1046645,
     "watchers": 957
+  },
+  {
+    "org": "zaproxy",
+    "repo": "zaproxy",
+    "full_name": "zaproxy/zaproxy",
+    "url": "https://github.com/zaproxy/zaproxy",
+    "description": "The ZAP by Checkmarx Core project",
+    "language": "Java",
+    "stars": 16329,
+    "forks": 2738,
+    "open_issues": 894,
+    "topics": [
+      "appsec",
+      "dast",
+      "hacktoberfest",
+      "opensource",
+      "security",
+      "security-scanner",
+      "zap",
+      "zap-development",
+      "zaproxy"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T09:20:08Z",
+    "created_at": "2015-06-03T16:55:01Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": false,
+    "size_kb": 202607,
+    "watchers": 16329
+  },
+  {
+    "org": "zaproxy",
+    "repo": "zaproxy-website",
+    "full_name": "zaproxy/zaproxy-website",
+    "url": "https://github.com/zaproxy/zaproxy-website",
+    "description": "The source of ZAP website",
+    "language": "HTML",
+    "stars": 83,
+    "forks": 138,
+    "open_issues": 39,
+    "topics": [
+      "appsec",
+      "dast",
+      "hacktoberfest",
+      "opensource",
+      "security",
+      "security-scanner",
+      "webappsec",
+      "website",
+      "zaproxy"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T08:22:27Z",
+    "created_at": "2020-01-27T10:06:19Z",
+    "archived": false,
+    "license": "MIT",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 104856,
+    "watchers": 83
   },
   {
     "org": "zaproxy",
@@ -41958,7 +42636,7 @@
     "open_issues": 0,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-11-27T09:03:36Z",
+    "pushed_at": "2026-11-29T16:41:36Z",
     "created_at": "2015-12-16T16:43:52Z",
     "archived": false,
     "license": null,
@@ -41966,41 +42644,31 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 381547,
+    "size_kb": 385747,
     "watchers": 20
   },
   {
     "org": "zaproxy",
-    "repo": "zaproxy-website",
-    "full_name": "zaproxy/zaproxy-website",
-    "url": "https://github.com/zaproxy/zaproxy-website",
-    "description": "The source of ZAP website",
-    "language": "HTML",
-    "stars": 83,
-    "forks": 138,
-    "open_issues": 40,
-    "topics": [
-      "appsec",
-      "dast",
-      "hacktoberfest",
-      "opensource",
-      "security",
-      "security-scanner",
-      "webappsec",
-      "website",
-      "zaproxy"
-    ],
+    "repo": "zap-admin",
+    "full_name": "zaproxy/zap-admin",
+    "url": "https://github.com/zaproxy/zap-admin",
+    "description": "ZAP Admin",
+    "language": "Java",
+    "stars": 35,
+    "forks": 25,
+    "open_issues": 1,
+    "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-11-27T08:26:29Z",
-    "created_at": "2020-01-27T10:06:19Z",
+    "pushed_at": "2026-11-29T16:18:55Z",
+    "created_at": "2015-02-02T12:10:09Z",
     "archived": false,
-    "license": "MIT",
-    "default_branch": "main",
+    "license": null,
+    "default_branch": "master",
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 104619,
-    "watchers": 83
+    "size_kb": 14436,
+    "watchers": 35
   },
   {
     "org": "zaproxy",
@@ -42024,29 +42692,6 @@
     "has_projects": false,
     "size_kb": 97,
     "watchers": 2
-  },
-  {
-    "org": "zaproxy",
-    "repo": "zap-admin",
-    "full_name": "zaproxy/zap-admin",
-    "url": "https://github.com/zaproxy/zap-admin",
-    "description": "ZAP Admin",
-    "language": "Java",
-    "stars": 35,
-    "forks": 25,
-    "open_issues": 1,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-26T17:49:11Z",
-    "created_at": "2015-02-02T12:10:09Z",
-    "archived": false,
-    "license": null,
-    "default_branch": "master",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 14987,
-    "watchers": 35
   },
   {
     "org": "zaproxy",
@@ -42102,7 +42747,7 @@
     "description": "A GitHub Action for running the ZAP Full scan ",
     "language": "JavaScript",
     "stars": 389,
-    "forks": 71,
+    "forks": 72,
     "open_issues": 9,
     "topics": [
       "actions",
@@ -42131,7 +42776,7 @@
     "description": "A GitHub Action for running the ZAP Baseline scan",
     "language": "JavaScript",
     "stars": 376,
-    "forks": 65,
+    "forks": 67,
     "open_issues": 11,
     "topics": [
       "actions",
@@ -42249,29 +42894,6 @@
     "has_projects": false,
     "size_kb": 7326,
     "watchers": 37
-  },
-  {
-    "org": "zaproxy",
-    "repo": "zap-api-nodejs",
-    "full_name": "zaproxy/zap-api-nodejs",
-    "url": "https://github.com/zaproxy/zap-api-nodejs",
-    "description": null,
-    "language": "JavaScript",
-    "stars": 60,
-    "forks": 18,
-    "open_issues": 5,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-23T10:32:56Z",
-    "created_at": "2016-05-23T13:13:46Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 878,
-    "watchers": 60
   },
   {
     "org": "zaproxy",
@@ -42857,7 +43479,9 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 6,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "zaproxy",
@@ -42880,7 +43504,9 @@
     "has_wiki": true,
     "has_projects": false,
     "size_kb": 682,
-    "watchers": 14
+    "watchers": 14,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "zaproxy",
@@ -42926,7 +43552,9 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 1913216,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "zaproxy",
@@ -42949,7 +43577,9 @@
     "has_wiki": true,
     "has_projects": false,
     "size_kb": 5,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "zaproxy",
@@ -42972,7 +43602,9 @@
     "has_wiki": true,
     "has_projects": false,
     "size_kb": 5,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "zaproxy",
@@ -42995,7 +43627,9 @@
     "has_wiki": true,
     "has_projects": false,
     "size_kb": 5,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "zaproxy",
@@ -43018,7 +43652,9 @@
     "has_wiki": true,
     "has_projects": false,
     "size_kb": 5,
-    "watchers": 1
+    "watchers": 1,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "zaproxy",
@@ -43041,7 +43677,9 @@
     "has_wiki": true,
     "has_projects": false,
     "size_kb": 5,
-    "watchers": 0
+    "watchers": 0,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "zaproxy",
@@ -43068,6 +43706,122 @@
   },
   {
     "org": "corazawaf",
+    "repo": "libcoraza",
+    "full_name": "corazawaf/libcoraza",
+    "url": "https://github.com/corazawaf/libcoraza",
+    "description": "OWASP Coraza C connector",
+    "language": "Go",
+    "stars": 34,
+    "forks": 13,
+    "open_issues": 5,
+    "topics": [
+      "c",
+      "cgo",
+      "coraza",
+      "owasp",
+      "waf"
+    ],
+    "maturity": "production",
+    "pushed_at": "2026-11-30T02:41:03Z",
+    "created_at": "2021-10-29T07:11:36Z",
+    "archived": false,
+    "license": "NOASSERTION",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 428,
+    "watchers": 34
+  },
+  {
+    "org": "corazawaf",
+    "repo": "coraza",
+    "full_name": "corazawaf/coraza",
+    "url": "https://github.com/corazawaf/coraza",
+    "description": "OWASP Coraza WAF is a golang modsecurity compatible web application firewall library",
+    "language": "Go",
+    "stars": 4068,
+    "forks": 398,
+    "open_issues": 159,
+    "topics": [
+      "coraza",
+      "coraza-waf",
+      "coreruleset",
+      "go",
+      "golang",
+      "hacktoberfest",
+      "http",
+      "modsecurity",
+      "owasp",
+      "owasp-crs",
+      "waf",
+      "web-application-firewall"
+    ],
+    "maturity": "production",
+    "pushed_at": "2026-11-30T01:18:52Z",
+    "created_at": "2020-05-27T17:06:51Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 31787,
+    "watchers": 4068
+  },
+  {
+    "org": "corazawaf",
+    "repo": "coraza-playground",
+    "full_name": "corazawaf/coraza-playground",
+    "url": "https://github.com/corazawaf/coraza-playground",
+    "description": "Playground for coraza engine",
+    "language": "TypeScript",
+    "stars": 3,
+    "forks": 6,
+    "open_issues": 3,
+    "topics": [],
+    "maturity": "production",
+    "pushed_at": "2026-11-30T00:49:31Z",
+    "created_at": "2021-08-25T02:36:26Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 5226,
+    "watchers": 3
+  },
+  {
+    "org": "corazawaf",
+    "repo": "coraza.io",
+    "full_name": "corazawaf/coraza.io",
+    "url": "https://github.com/corazawaf/coraza.io",
+    "description": null,
+    "language": "Go",
+    "stars": 10,
+    "forks": 31,
+    "open_issues": 9,
+    "topics": [
+      "coraza-waf",
+      "documentation",
+      "hugo-site",
+      "website"
+    ],
+    "maturity": "production",
+    "pushed_at": "2026-11-30T00:24:21Z",
+    "created_at": "2021-08-23T19:22:58Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 11976,
+    "watchers": 10
+  },
+  {
+    "org": "corazawaf",
     "repo": "charts",
     "full_name": "corazawaf/charts",
     "url": "https://github.com/corazawaf/charts",
@@ -43088,65 +43842,6 @@
     "has_projects": true,
     "size_kb": 141,
     "watchers": 4
-  },
-  {
-    "org": "corazawaf",
-    "repo": "coraza-playground",
-    "full_name": "corazawaf/coraza-playground",
-    "url": "https://github.com/corazawaf/coraza-playground",
-    "description": "Playground for coraza engine",
-    "language": "TypeScript",
-    "stars": 3,
-    "forks": 6,
-    "open_issues": 3,
-    "topics": [],
-    "maturity": "production",
-    "pushed_at": "2026-11-29T00:37:29Z",
-    "created_at": "2021-08-25T02:36:26Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 5226,
-    "watchers": 3
-  },
-  {
-    "org": "corazawaf",
-    "repo": "coraza",
-    "full_name": "corazawaf/coraza",
-    "url": "https://github.com/corazawaf/coraza",
-    "description": "OWASP Coraza WAF is a golang modsecurity compatible web application firewall library",
-    "language": "Go",
-    "stars": 4065,
-    "forks": 398,
-    "open_issues": 159,
-    "topics": [
-      "coraza",
-      "coraza-waf",
-      "coreruleset",
-      "go",
-      "golang",
-      "hacktoberfest",
-      "http",
-      "modsecurity",
-      "owasp",
-      "owasp-crs",
-      "waf",
-      "web-application-firewall"
-    ],
-    "maturity": "production",
-    "pushed_at": "2026-11-28T00:53:41Z",
-    "created_at": "2020-05-27T17:06:51Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 31787,
-    "watchers": 4065
   },
   {
     "org": "corazawaf",
@@ -43196,34 +43891,6 @@
     "has_projects": true,
     "size_kb": 648,
     "watchers": 6
-  },
-  {
-    "org": "corazawaf",
-    "repo": "coraza.io",
-    "full_name": "corazawaf/coraza.io",
-    "url": "https://github.com/corazawaf/coraza.io",
-    "description": null,
-    "language": "Go",
-    "stars": 10,
-    "forks": 31,
-    "open_issues": 9,
-    "topics": [
-      "coraza-waf",
-      "documentation",
-      "hugo-site",
-      "website"
-    ],
-    "maturity": "production",
-    "pushed_at": "2026-11-25T19:09:10Z",
-    "created_at": "2021-08-23T19:22:58Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 11976,
-    "watchers": 10
   },
   {
     "org": "corazawaf",
@@ -43312,35 +43979,6 @@
     "has_projects": false,
     "size_kb": 516,
     "watchers": 53
-  },
-  {
-    "org": "corazawaf",
-    "repo": "libcoraza",
-    "full_name": "corazawaf/libcoraza",
-    "url": "https://github.com/corazawaf/libcoraza",
-    "description": "OWASP Coraza C connector",
-    "language": "Go",
-    "stars": 34,
-    "forks": 13,
-    "open_issues": 5,
-    "topics": [
-      "c",
-      "cgo",
-      "coraza",
-      "owasp",
-      "waf"
-    ],
-    "maturity": "production",
-    "pushed_at": "2026-11-22T01:15:14Z",
-    "created_at": "2021-10-29T07:11:36Z",
-    "archived": false,
-    "license": "NOASSERTION",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 426,
-    "watchers": 34
   },
   {
     "org": "corazawaf",
@@ -43524,7 +44162,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 49,
-    "watchers": 4
+    "watchers": 4,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "corazawaf",
@@ -43596,7 +44236,51 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 25,
-    "watchers": 11
+    "watchers": 11,
+    "good_first_issues": 0,
+    "help_wanted": 0
+  },
+  {
+    "org": "SasanLabs",
+    "repo": "VulnerableApp",
+    "full_name": "SasanLabs/VulnerableApp",
+    "url": "https://github.com/SasanLabs/VulnerableApp",
+    "description": "OWASP VulnerableApp Project: Break it. Scan it. Reproduce it. Benchmark against it. Improve it.",
+    "language": "Java",
+    "stars": 485,
+    "forks": 829,
+    "open_issues": 109,
+    "topics": [
+      "appsec",
+      "benchmark",
+      "burpsuite",
+      "css",
+      "hacktoberfest",
+      "java",
+      "javascript",
+      "learn-security",
+      "owasp",
+      "owasp-zap",
+      "payload-testing",
+      "practice-hacking",
+      "spring-boot",
+      "test-vulnerability-scanning-tools",
+      "vulnerability",
+      "vulnerability-scanning",
+      "vulnerable-application",
+      "zaproxy"
+    ],
+    "maturity": "production",
+    "pushed_at": "2026-11-30T09:34:38Z",
+    "created_at": "2019-09-07T06:49:05Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "master",
+    "has_discussions": true,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 161982,
+    "watchers": 485
   },
   {
     "org": "SasanLabs",
@@ -43635,50 +44319,8 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 6792,
+    "size_kb": 6795,
     "watchers": 58
-  },
-  {
-    "org": "SasanLabs",
-    "repo": "VulnerableApp",
-    "full_name": "SasanLabs/VulnerableApp",
-    "url": "https://github.com/SasanLabs/VulnerableApp",
-    "description": "OWASP VulnerableApp Project: Break it. Scan it. Reproduce it. Benchmark against it. Improve it.",
-    "language": "Java",
-    "stars": 485,
-    "forks": 829,
-    "open_issues": 104,
-    "topics": [
-      "appsec",
-      "benchmark",
-      "burpsuite",
-      "css",
-      "hacktoberfest",
-      "java",
-      "javascript",
-      "learn-security",
-      "owasp",
-      "owasp-zap",
-      "payload-testing",
-      "practice-hacking",
-      "spring-boot",
-      "test-vulnerability-scanning-tools",
-      "vulnerability",
-      "vulnerability-scanning",
-      "vulnerable-application",
-      "zaproxy"
-    ],
-    "maturity": "production",
-    "pushed_at": "2026-11-29T01:47:34Z",
-    "created_at": "2019-09-07T06:49:05Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "master",
-    "has_discussions": true,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 161535,
-    "watchers": 485
   },
   {
     "org": "SasanLabs",
@@ -43836,7 +44478,7 @@
     "description": "Vulnerable Application written in PHP",
     "language": "PHP",
     "stars": 11,
-    "forks": 34,
+    "forks": 35,
     "open_issues": 15,
     "topics": [
       "apache",
@@ -44038,9 +44680,9 @@
     "url": "https://github.com/owasp-noir/noir",
     "description": "Hunt every Endpoint in your code, expose Shadow APIs, map the Attack Surface.",
     "language": "Crystal",
-    "stars": 1517,
+    "stars": 1521,
     "forks": 201,
-    "open_issues": 56,
+    "open_issues": 54,
     "topics": [
       "api-security",
       "attack-surfaces",
@@ -44055,7 +44697,7 @@
       "shadow-api"
     ],
     "maturity": "incubator",
-    "pushed_at": "2026-11-29T02:20:03Z",
+    "pushed_at": "2026-11-29T13:42:15Z",
     "created_at": "2022-03-05T14:19:30Z",
     "archived": false,
     "license": "MIT",
@@ -44063,8 +44705,8 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": false,
-    "size_kb": 187164,
-    "watchers": 1517
+    "size_kb": 190243,
+    "watchers": 1521
   },
   {
     "org": "owasp-noir",
@@ -44254,7 +44896,9 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 4,
-    "watchers": 5
+    "watchers": 5,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "owasp-noir",
@@ -44302,30 +44946,46 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 704,
-    "watchers": 2
+    "watchers": 2,
+    "good_first_issues": 0,
+    "help_wanted": 0
   },
   {
     "org": "GenAI-Security-Project",
-    "repo": "GenAI-Red-Team-Lab",
-    "full_name": "GenAI-Security-Project/GenAI-Red-Team-Lab",
-    "url": "https://github.com/GenAI-Security-Project/GenAI-Red-Team-Lab",
-    "description": "Provides a collection of sandboxes, exploitation code, and tutorials that exemplifies GenAI Red Teaming exercises. It aims to help security researchers and developers test, probe, and evaluate the safety and security of GenAI-based applications.",
+    "repo": "GenAI-Data-Security-Initiative",
+    "full_name": "GenAI-Security-Project/GenAI-Data-Security-Initiative",
+    "url": "https://github.com/GenAI-Security-Project/GenAI-Data-Security-Initiative",
+    "description": "OWASP GenAI Data Security Initiative — taxonomies, crosswalks, datasets, and tooling for securing data in generative AI systems",
     "language": "Python",
-    "stars": 79,
-    "forks": 51,
-    "open_issues": 10,
-    "topics": [],
+    "stars": 32,
+    "forks": 23,
+    "open_issues": 12,
+    "topics": [
+      "agentic-ai",
+      "ai-security",
+      "data-security",
+      "dsgai",
+      "genai",
+      "genai-security",
+      "llm-security",
+      "mitre-atlas",
+      "owasp",
+      "prompt-injection",
+      "risk-taxonomy",
+      "security-datasets",
+      "security-scanner"
+    ],
     "maturity": "incubator",
-    "pushed_at": "2026-11-29T03:06:15Z",
-    "created_at": "2026-01-02T15:34:04Z",
+    "pushed_at": "2026-11-30T06:26:53Z",
+    "created_at": "2026-01-02T15:29:26Z",
     "archived": false,
-    "license": "Apache-2.0",
+    "license": "NOASSERTION",
     "default_branch": "main",
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 6446,
-    "watchers": 79
+    "size_kb": 13909,
+    "watchers": 32
   },
   {
     "org": "GenAI-Security-Project",
@@ -44334,9 +44994,9 @@
     "url": "https://github.com/GenAI-Security-Project/agent-control-standard",
     "description": "The open standard for runtime agent control — declarative hooks, policy enforcement, and observability across AI agent frameworks.",
     "language": "Python",
-    "stars": 279,
+    "stars": 280,
     "forks": 95,
-    "open_issues": 287,
+    "open_issues": 291,
     "topics": [
       "agent-safety",
       "ai-agents",
@@ -44350,7 +45010,7 @@
       "runtime-control"
     ],
     "maturity": "incubator",
-    "pushed_at": "2026-11-28T22:43:58Z",
+    "pushed_at": "2026-11-30T03:54:10Z",
     "created_at": "2026-04-10T22:30:37Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -44358,8 +45018,31 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 58650,
-    "watchers": 279
+    "size_kb": 69268,
+    "watchers": 280
+  },
+  {
+    "org": "GenAI-Security-Project",
+    "repo": "GenAI-Red-Team-Lab",
+    "full_name": "GenAI-Security-Project/GenAI-Red-Team-Lab",
+    "url": "https://github.com/GenAI-Security-Project/GenAI-Red-Team-Lab",
+    "description": "Provides a collection of sandboxes, exploitation code, and tutorials that exemplifies GenAI Red Teaming exercises. It aims to help security researchers and developers test, probe, and evaluate the safety and security of GenAI-based applications.",
+    "language": "Python",
+    "stars": 81,
+    "forks": 52,
+    "open_issues": 10,
+    "topics": [],
+    "maturity": "incubator",
+    "pushed_at": "2026-11-29T03:06:15Z",
+    "created_at": "2026-01-02T15:34:04Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 6446,
+    "watchers": 81
   },
   {
     "org": "GenAI-Security-Project",
@@ -44368,9 +45051,9 @@
     "url": "https://github.com/GenAI-Security-Project/finbot-ctf",
     "description": null,
     "language": "Python",
-    "stars": 126,
-    "forks": 81,
-    "open_issues": 406,
+    "stars": 128,
+    "forks": 82,
+    "open_issues": 414,
     "topics": [],
     "maturity": "incubator",
     "pushed_at": "2026-11-26T23:36:46Z",
@@ -44382,7 +45065,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 11262,
-    "watchers": 126
+    "watchers": 128
   },
   {
     "org": "GenAI-Security-Project",
@@ -44392,8 +45075,8 @@
     "description": null,
     "language": "JavaScript",
     "stars": 39,
-    "forks": 19,
-    "open_issues": 13,
+    "forks": 20,
+    "open_issues": 17,
     "topics": [
       "agentic-ai",
       "framework",
@@ -44418,43 +45101,6 @@
     "has_projects": false,
     "size_kb": 8590,
     "watchers": 39
-  },
-  {
-    "org": "GenAI-Security-Project",
-    "repo": "GenAI-Data-Security-Initiative",
-    "full_name": "GenAI-Security-Project/GenAI-Data-Security-Initiative",
-    "url": "https://github.com/GenAI-Security-Project/GenAI-Data-Security-Initiative",
-    "description": "OWASP GenAI Data Security Initiative — taxonomies, crosswalks, datasets, and tooling for securing data in generative AI systems",
-    "language": "Python",
-    "stars": 32,
-    "forks": 23,
-    "open_issues": 11,
-    "topics": [
-      "agentic-ai",
-      "ai-security",
-      "data-security",
-      "dsgai",
-      "genai",
-      "genai-security",
-      "llm-security",
-      "mitre-atlas",
-      "owasp",
-      "prompt-injection",
-      "risk-taxonomy",
-      "security-datasets",
-      "security-scanner"
-    ],
-    "maturity": "incubator",
-    "pushed_at": "2026-11-26T01:47:09Z",
-    "created_at": "2026-01-02T15:29:26Z",
-    "archived": false,
-    "license": "NOASSERTION",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 13918,
-    "watchers": 32
   },
   {
     "org": "GenAI-Security-Project",
@@ -44603,7 +45249,7 @@
     "url": "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10",
     "description": "OWASP Top 10 for Large Language Model Applications",
     "language": "JavaScript",
-    "stars": 183,
+    "stars": 185,
     "forks": 57,
     "open_issues": 65,
     "topics": [],
@@ -44617,7 +45263,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 12052,
-    "watchers": 183
+    "watchers": 185
   },
   {
     "org": "GenAI-Security-Project",
@@ -45386,7 +46032,7 @@
     "description": "The library for web and native user interfaces.",
     "language": "JavaScript",
     "stars": 0,
-    "forks": 0,
+    "forks": 1,
     "open_issues": 71,
     "topics": [],
     "maturity": "incubator",
@@ -45409,7 +46055,7 @@
     "description": null,
     "language": "Python",
     "stars": 0,
-    "forks": 0,
+    "forks": 1,
     "open_issues": 5,
     "topics": [],
     "maturity": "incubator",

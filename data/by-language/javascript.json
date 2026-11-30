@@ -1,14 +1,43 @@
 [
   {
     "org": "OWASP",
+    "repo": "OWASP-CRT",
+    "full_name": "OWASP/OWASP-CRT",
+    "url": "https://github.com/OWASP/OWASP-CRT",
+    "description": "An automated tool to verify contributions and generate verifiable credentials for OWASP community members.",
+    "language": "JavaScript",
+    "stars": 5,
+    "forks": 11,
+    "open_issues": 1,
+    "topics": [
+      "automation",
+      "certificates",
+      "community-recognition",
+      "credentials",
+      "owasp"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T04:45:44Z",
+    "created_at": "2026-04-24T18:04:34Z",
+    "archived": false,
+    "license": "MIT",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 6658,
+    "watchers": 5
+  },
+  {
+    "org": "OWASP",
     "repo": "CheatSheetSeries",
     "full_name": "OWASP/CheatSheetSeries",
     "url": "https://github.com/OWASP/CheatSheetSeries",
     "description": "The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.",
     "language": "JavaScript",
-    "stars": 34231,
-    "forks": 4798,
-    "open_issues": 27,
+    "stars": 34251,
+    "forks": 4804,
+    "open_issues": 34,
     "topics": [
       "application-security",
       "appsec",
@@ -28,7 +57,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 2954310,
-    "watchers": 34231
+    "watchers": 34251
   },
   {
     "org": "OWASP",
@@ -37,9 +66,9 @@
     "url": "https://github.com/OWASP/OWASP-Hunting",
     "description": "OWASP Hunting: Curated Payloads for Ethical Security Testing and Bug Bounty",
     "language": "JavaScript",
-    "stars": 45,
+    "stars": 46,
     "forks": 30,
-    "open_issues": 0,
+    "open_issues": 5,
     "topics": [
       "bb",
       "bugbounty",
@@ -71,7 +100,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 4180,
-    "watchers": 45
+    "watchers": 46
   },
   {
     "org": "OWASP",
@@ -80,7 +109,7 @@
     "url": "https://github.com/OWASP/threat-dragon",
     "description": "An open source threat modeling tool from OWASP",
     "language": "JavaScript",
-    "stars": 1703,
+    "stars": 1704,
     "forks": 414,
     "open_issues": 95,
     "topics": [
@@ -100,36 +129,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 161751,
-    "watchers": 1703
-  },
-  {
-    "org": "OWASP",
-    "repo": "OWASP-CRT",
-    "full_name": "OWASP/OWASP-CRT",
-    "url": "https://github.com/OWASP/OWASP-CRT",
-    "description": "An automated tool to verify contributions and generate verifiable credentials for OWASP community members.",
-    "language": "JavaScript",
-    "stars": 5,
-    "forks": 11,
-    "open_issues": 1,
-    "topics": [
-      "automation",
-      "certificates",
-      "community-recognition",
-      "credentials",
-      "owasp"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-26T03:30:00Z",
-    "created_at": "2026-04-24T18:04:34Z",
-    "archived": false,
-    "license": "MIT",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 7445,
-    "watchers": 5
+    "watchers": 1704
   },
   {
     "org": "OWASP",
@@ -263,8 +263,8 @@
     "url": "https://github.com/OWASP/OWASP-Agentic-AI-Goat",
     "description": null,
     "language": "JavaScript",
-    "stars": 14,
-    "forks": 3,
+    "stars": 15,
+    "forks": 4,
     "open_issues": 3,
     "topics": [],
     "maturity": "flagship",
@@ -277,7 +277,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 75226,
-    "watchers": 14
+    "watchers": 15
   },
   {
     "org": "OWASP",
@@ -309,8 +309,8 @@
     "url": "https://github.com/OWASP/www-project-artificial-intelligence-vulnerability-scoring-system",
     "description": "OWASP Foundation web repository",
     "language": "JavaScript",
-    "stars": 83,
-    "forks": 36,
+    "stars": 84,
+    "forks": 37,
     "open_issues": 21,
     "topics": [],
     "maturity": "flagship",
@@ -323,7 +323,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 39453,
-    "watchers": 83
+    "watchers": 84
   },
   {
     "org": "OWASP",
@@ -332,7 +332,7 @@
     "url": "https://github.com/OWASP/www-project-devsecops-verification-standard",
     "description": "OWASP Foundation Web Respository",
     "language": "JavaScript",
-    "stars": 61,
+    "stars": 62,
     "forks": 19,
     "open_issues": 5,
     "topics": [],
@@ -346,7 +346,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 718,
-    "watchers": 61
+    "watchers": 62
   },
   {
     "org": "OWASP",
@@ -809,7 +809,7 @@
     "language": "JavaScript",
     "stars": 28,
     "forks": 10,
-    "open_issues": 30,
+    "open_issues": 32,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -825,7 +825,7 @@
       "yarn-plugin"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-11-29T00:54:33Z",
+    "pushed_at": "2026-11-30T08:48:28Z",
     "created_at": "2022-06-25T06:08:00Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -833,7 +833,7 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 9385,
+    "size_kb": 9390,
     "watchers": 28
   },
   {
@@ -1316,13 +1316,36 @@
   },
   {
     "org": "zaproxy",
+    "repo": "zap-api-nodejs",
+    "full_name": "zaproxy/zap-api-nodejs",
+    "url": "https://github.com/zaproxy/zap-api-nodejs",
+    "description": null,
+    "language": "JavaScript",
+    "stars": 60,
+    "forks": 18,
+    "open_issues": 5,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T10:32:39Z",
+    "created_at": "2016-05-23T13:13:46Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 878,
+    "watchers": 60
+  },
+  {
+    "org": "zaproxy",
     "repo": "action-full-scan",
     "full_name": "zaproxy/action-full-scan",
     "url": "https://github.com/zaproxy/action-full-scan",
     "description": "A GitHub Action for running the ZAP Full scan ",
     "language": "JavaScript",
     "stars": 389,
-    "forks": 71,
+    "forks": 72,
     "open_issues": 9,
     "topics": [
       "actions",
@@ -1351,7 +1374,7 @@
     "description": "A GitHub Action for running the ZAP Baseline scan",
     "language": "JavaScript",
     "stars": 376,
-    "forks": 65,
+    "forks": 67,
     "open_issues": 11,
     "topics": [
       "actions",
@@ -1400,29 +1423,6 @@
     "has_projects": false,
     "size_kb": 3735,
     "watchers": 78
-  },
-  {
-    "org": "zaproxy",
-    "repo": "zap-api-nodejs",
-    "full_name": "zaproxy/zap-api-nodejs",
-    "url": "https://github.com/zaproxy/zap-api-nodejs",
-    "description": null,
-    "language": "JavaScript",
-    "stars": 60,
-    "forks": 18,
-    "open_issues": 5,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-23T10:32:56Z",
-    "created_at": "2016-05-23T13:13:46Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 878,
-    "watchers": 60
   },
   {
     "org": "zaproxy",
@@ -1606,8 +1606,8 @@
     "description": null,
     "language": "JavaScript",
     "stars": 39,
-    "forks": 19,
-    "open_issues": 13,
+    "forks": 20,
+    "open_issues": 17,
     "topics": [
       "agentic-ai",
       "framework",
@@ -1665,7 +1665,7 @@
     "url": "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10",
     "description": "OWASP Top 10 for Large Language Model Applications",
     "language": "JavaScript",
-    "stars": 183,
+    "stars": 185,
     "forks": 57,
     "open_issues": 65,
     "topics": [],
@@ -1679,7 +1679,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 12052,
-    "watchers": 183
+    "watchers": 185
   },
   {
     "org": "owasp-oasis",
@@ -1712,7 +1712,7 @@
     "description": "The library for web and native user interfaces.",
     "language": "JavaScript",
     "stars": 0,
-    "forks": 0,
+    "forks": 1,
     "open_issues": 71,
     "topics": [],
     "maturity": "incubator",

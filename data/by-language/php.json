@@ -8,7 +8,7 @@
     "language": "PHP",
     "stars": 615,
     "forks": 162,
-    "open_issues": 14,
+    "open_issues": 13,
     "topics": [
       "owasp",
       "secure-coding",
@@ -79,7 +79,7 @@
     "url": "https://github.com/OWASP/OWASPWebGoatPHP",
     "description": "A deliberately vulnerable web application for learning web application security.",
     "language": "PHP",
-    "stars": 167,
+    "stars": 168,
     "forks": 250,
     "open_issues": 6,
     "topics": [],
@@ -93,7 +93,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 5840,
-    "watchers": 167
+    "watchers": 168
   },
   {
     "org": "OWASP",
@@ -403,7 +403,7 @@
     "description": "Vulnerable Application written in PHP",
     "language": "PHP",
     "stars": 11,
-    "forks": 34,
+    "forks": 35,
     "open_issues": 15,
     "topics": [
       "apache",
