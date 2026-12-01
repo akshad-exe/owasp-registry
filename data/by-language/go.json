@@ -6,7 +6,7 @@
     "url": "https://github.com/OWASP/Xpsd",
     "description": "Reachability triage for vulnerability scans. Feeds scanner findings to an LLM agent that reads your source and decides which CVEs are actually reachable.",
     "language": "Go",
-    "stars": 76,
+    "stars": 77,
     "forks": 8,
     "open_issues": 3,
     "topics": [],
@@ -20,7 +20,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 735,
-    "watchers": 76
+    "watchers": 77
   },
   {
     "org": "OWASP",
@@ -52,7 +52,7 @@
     "url": "https://github.com/OWASP/Go-SCP",
     "description": "Golang Secure Coding Practices guide",
     "language": "Go",
-    "stars": 5303,
+    "stars": 5304,
     "forks": 408,
     "open_issues": 29,
     "topics": [
@@ -69,7 +69,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 16506,
-    "watchers": 5303
+    "watchers": 5304
   },
   {
     "org": "CycloneDX",
@@ -78,9 +78,9 @@
     "url": "https://github.com/CycloneDX/cyclonedx-go",
     "description": "Go library to consume and produce CycloneDX Software Bill of Materials (SBOM)",
     "language": "Go",
-    "stars": 122,
+    "stars": 123,
     "forks": 53,
-    "open_issues": 45,
+    "open_issues": 46,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -103,8 +103,8 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 1073,
-    "watchers": 122
+    "size_kb": 1075,
+    "watchers": 123
   },
   {
     "org": "CycloneDX",
@@ -216,8 +216,8 @@
     "description": "Go client library for OWASP Dependency-Track",
     "language": "Go",
     "stars": 40,
-    "forks": 33,
-    "open_issues": 12,
+    "forks": 32,
+    "open_issues": 11,
     "topics": [
       "bom",
       "client",
@@ -228,7 +228,7 @@
       "sbom"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-11-29T17:01:26Z",
+    "pushed_at": "2026-11-30T20:59:01Z",
     "created_at": "2022-12-02T20:10:01Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -236,7 +236,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 269,
+    "size_kb": 284,
     "watchers": 40
   },
   {
@@ -322,9 +322,9 @@
     "url": "https://github.com/owasp-amass/amass",
     "description": "In-depth attack surface mapping and asset discovery",
     "language": "Go",
-    "stars": 15576,
-    "forks": 2222,
-    "open_issues": 255,
+    "stars": 15583,
+    "forks": 2223,
+    "open_issues": 265,
     "topics": [
       "attack-surfaces",
       "dns",
@@ -341,7 +341,7 @@
       "subdomain"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-11-30T06:28:06Z",
+    "pushed_at": "2026-12-01T14:05:53Z",
     "created_at": "2018-07-10T16:05:08Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -349,8 +349,8 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 396345,
-    "watchers": 15576
+    "size_kb": 396215,
+    "watchers": 15583
   },
   {
     "org": "owasp-amass",
@@ -371,7 +371,7 @@
       "vulnerability-management"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-11-30T05:59:28Z",
+    "pushed_at": "2026-12-01T03:24:32Z",
     "created_at": "2023-05-09T13:49:01Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -379,7 +379,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 1621,
+    "size_kb": 1636,
     "watchers": 30
   },
   {
@@ -394,7 +394,7 @@
     "open_issues": 1,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-11-30T00:45:20Z",
+    "pushed_at": "2026-12-01T03:20:55Z",
     "created_at": "2023-05-09T13:44:31Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -402,7 +402,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 720,
+    "size_kb": 723,
     "watchers": 70
   },
   {
@@ -708,7 +708,7 @@
       "waf"
     ],
     "maturity": "production",
-    "pushed_at": "2026-11-30T02:41:03Z",
+    "pushed_at": "2026-12-01T01:53:17Z",
     "created_at": "2021-10-29T07:11:36Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -721,14 +721,42 @@
   },
   {
     "org": "corazawaf",
+    "repo": "coraza.io",
+    "full_name": "corazawaf/coraza.io",
+    "url": "https://github.com/corazawaf/coraza.io",
+    "description": null,
+    "language": "Go",
+    "stars": 10,
+    "forks": 31,
+    "open_issues": 9,
+    "topics": [
+      "coraza-waf",
+      "documentation",
+      "hugo-site",
+      "website"
+    ],
+    "maturity": "production",
+    "pushed_at": "2026-11-30T21:42:37Z",
+    "created_at": "2021-08-23T19:22:58Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 11977,
+    "watchers": 10
+  },
+  {
+    "org": "corazawaf",
     "repo": "coraza",
     "full_name": "corazawaf/coraza",
     "url": "https://github.com/corazawaf/coraza",
     "description": "OWASP Coraza WAF is a golang modsecurity compatible web application firewall library",
     "language": "Go",
-    "stars": 4068,
+    "stars": 4072,
     "forks": 398,
-    "open_issues": 159,
+    "open_issues": 160,
     "topics": [
       "coraza",
       "coraza-waf",
@@ -753,35 +781,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 31787,
-    "watchers": 4068
-  },
-  {
-    "org": "corazawaf",
-    "repo": "coraza.io",
-    "full_name": "corazawaf/coraza.io",
-    "url": "https://github.com/corazawaf/coraza.io",
-    "description": null,
-    "language": "Go",
-    "stars": 10,
-    "forks": 31,
-    "open_issues": 9,
-    "topics": [
-      "coraza-waf",
-      "documentation",
-      "hugo-site",
-      "website"
-    ],
-    "maturity": "production",
-    "pushed_at": "2026-11-30T00:24:21Z",
-    "created_at": "2021-08-23T19:22:58Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 11976,
-    "watchers": 10
+    "watchers": 4072
   },
   {
     "org": "corazawaf",
@@ -837,8 +837,8 @@
     "description": "OWASP Coraza middleware for Caddy. It provides Web Application Firewall capabilities",
     "language": "Go",
     "stars": 706,
-    "forks": 76,
-    "open_issues": 10,
+    "forks": 77,
+    "open_issues": 12,
     "topics": [
       "caddy",
       "caddyserver",
@@ -869,7 +869,7 @@
     "url": "https://github.com/corazawaf/coraza-coreruleset",
     "description": "Wrapper library to consume CRS in coraza without including files",
     "language": "Go",
-    "stars": 63,
+    "stars": 64,
     "forks": 9,
     "open_issues": 4,
     "topics": [],
@@ -883,7 +883,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 2430,
-    "watchers": 63
+    "watchers": 64
   },
   {
     "org": "corazawaf",
@@ -924,7 +924,7 @@
     "url": "https://github.com/corazawaf/coraza-spoa",
     "description": "A wrapper for integrating the OWASP Coraza WAF with HAProxy's SPOE filters.",
     "language": "Go",
-    "stars": 203,
+    "stars": 204,
     "forks": 39,
     "open_issues": 11,
     "topics": [
@@ -944,7 +944,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 548,
-    "watchers": 203
+    "watchers": 204
   },
   {
     "org": "corazawaf",

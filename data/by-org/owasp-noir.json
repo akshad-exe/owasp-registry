@@ -6,9 +6,9 @@
     "url": "https://github.com/owasp-noir/noir",
     "description": "Hunt every Endpoint in your code, expose Shadow APIs, map the Attack Surface.",
     "language": "Crystal",
-    "stars": 1521,
-    "forks": 201,
-    "open_issues": 54,
+    "stars": 1522,
+    "forks": 202,
+    "open_issues": 50,
     "topics": [
       "api-security",
       "attack-surfaces",
@@ -23,7 +23,7 @@
       "shadow-api"
     ],
     "maturity": "incubator",
-    "pushed_at": "2026-11-29T13:42:15Z",
+    "pushed_at": "2026-12-01T14:19:28Z",
     "created_at": "2022-03-05T14:19:30Z",
     "archived": false,
     "license": "MIT",
@@ -31,8 +31,31 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": false,
-    "size_kb": 190243,
-    "watchers": 1521
+    "size_kb": 190867,
+    "watchers": 1522
+  },
+  {
+    "org": "owasp-noir",
+    "repo": "alibi",
+    "full_name": "owasp-noir/alibi",
+    "url": "https://github.com/owasp-noir/alibi",
+    "description": "Cross-check the views of your attack surface and find the endpoints that cannot corroborate each other.",
+    "language": "Python",
+    "stars": 11,
+    "forks": 0,
+    "open_issues": 1,
+    "topics": [],
+    "maturity": "incubator",
+    "pushed_at": "2026-12-01T13:38:00Z",
+    "created_at": "2026-08-30T03:22:27Z",
+    "archived": false,
+    "license": "MIT",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 516,
+    "watchers": 11
   },
   {
     "org": "owasp-noir",
@@ -52,7 +75,7 @@
       "sast"
     ],
     "maturity": "incubator",
-    "pushed_at": "2026-11-28T09:43:20Z",
+    "pushed_at": "2026-11-30T13:24:56Z",
     "created_at": "2024-10-24T14:54:58Z",
     "archived": false,
     "license": "MIT",
@@ -60,7 +83,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 322,
+    "size_kb": 428,
     "watchers": 6
   },
   {
@@ -131,29 +154,6 @@
     "has_projects": true,
     "size_kb": 1113,
     "watchers": 3
-  },
-  {
-    "org": "owasp-noir",
-    "repo": "alibi",
-    "full_name": "owasp-noir/alibi",
-    "url": "https://github.com/owasp-noir/alibi",
-    "description": "Cross-check the views of your attack surface and find the endpoints that cannot corroborate each other.",
-    "language": "Python",
-    "stars": 11,
-    "forks": 0,
-    "open_issues": 0,
-    "topics": [],
-    "maturity": "incubator",
-    "pushed_at": "2026-11-25T11:35:51Z",
-    "created_at": "2026-08-30T03:22:27Z",
-    "archived": false,
-    "license": "MIT",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 547,
-    "watchers": 11
   },
   {
     "org": "owasp-noir",

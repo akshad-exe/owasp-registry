@@ -65,7 +65,7 @@
     "url": "https://github.com/owasp-modsecurity/ModSecurity-nginx",
     "description": "ModSecurity v3 Nginx Connector",
     "language": "Perl",
-    "stars": 1865,
+    "stars": 1866,
     "forks": 311,
     "open_issues": 86,
     "topics": [
@@ -86,7 +86,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1450,
-    "watchers": 1865
+    "watchers": 1866
   },
   {
     "org": "owasp-modsecurity",

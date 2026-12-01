@@ -66,7 +66,7 @@
     "url": "https://github.com/OWASP/www-project-eks-goat",
     "description": "OWASP EKS Goat is a deliberately vulnerable EKS cluster environment to explore AWS cloud-native security through hands-on attack and defense labs with walkthrough.",
     "language": "Shell",
-    "stars": 53,
+    "stars": 54,
     "forks": 69,
     "open_issues": 2,
     "topics": [
@@ -99,7 +99,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 422,
-    "watchers": 53
+    "watchers": 54
   },
   {
     "org": "OWASP",
@@ -131,7 +131,7 @@
     "url": "https://github.com/OWASP/www-project-proactive-controls",
     "description": "OWASP Foundation Web Respository",
     "language": "Shell",
-    "stars": 184,
+    "stars": 185,
     "forks": 79,
     "open_issues": 12,
     "topics": [],
@@ -145,7 +145,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 29357,
-    "watchers": 184
+    "watchers": 185
   },
   {
     "org": "OWASP",
@@ -348,34 +348,6 @@
   },
   {
     "org": "coreruleset",
-    "repo": "modsecurity-crs-docker",
-    "full_name": "coreruleset/modsecurity-crs-docker",
-    "url": "https://github.com/coreruleset/modsecurity-crs-docker",
-    "description": "Official ModSecurity Docker + Core Rule Set (CRS) images",
-    "language": "Shell",
-    "stars": 463,
-    "forks": 93,
-    "open_issues": 8,
-    "topics": [
-      "core-rule-set",
-      "docker",
-      "modsecurity",
-      "modsecurity-core-rule-set"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-29T17:31:51Z",
-    "created_at": "2019-08-09T18:21:00Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 1093,
-    "watchers": 463
-  },
-  {
-    "org": "coreruleset",
     "repo": "coraza-crs-docker",
     "full_name": "coreruleset/coraza-crs-docker",
     "url": "https://github.com/coreruleset/coraza-crs-docker",
@@ -383,7 +355,7 @@
     "language": "Shell",
     "stars": 16,
     "forks": 8,
-    "open_issues": 1,
+    "open_issues": 2,
     "topics": [
       "apache",
       "coraza-waf",
@@ -392,7 +364,7 @@
       "owasp-crs"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-11-27T01:24:43Z",
+    "pushed_at": "2026-12-01T12:53:47Z",
     "created_at": "2024-05-29T13:38:09Z",
     "archived": false,
     "license": null,
@@ -400,8 +372,36 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": false,
-    "size_kb": 332,
+    "size_kb": 350,
     "watchers": 16
+  },
+  {
+    "org": "coreruleset",
+    "repo": "modsecurity-crs-docker",
+    "full_name": "coreruleset/modsecurity-crs-docker",
+    "url": "https://github.com/coreruleset/modsecurity-crs-docker",
+    "description": "Official ModSecurity Docker + Core Rule Set (CRS) images",
+    "language": "Shell",
+    "stars": 463,
+    "forks": 93,
+    "open_issues": 6,
+    "topics": [
+      "core-rule-set",
+      "docker",
+      "modsecurity",
+      "modsecurity-core-rule-set"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T15:50:58Z",
+    "created_at": "2019-08-09T18:21:00Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 1089,
+    "watchers": 463
   },
   {
     "org": "coreruleset",

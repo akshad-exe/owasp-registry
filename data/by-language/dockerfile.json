@@ -6,7 +6,7 @@
     "url": "https://github.com/OWASP/API-Security",
     "description": "OWASP API Security Project",
     "language": "Dockerfile",
-    "stars": 2415,
+    "stars": 2416,
     "forks": 431,
     "open_issues": 21,
     "topics": [
@@ -26,7 +26,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 48227,
-    "watchers": 2415
+    "watchers": 2416
   },
   {
     "org": "OWASP",

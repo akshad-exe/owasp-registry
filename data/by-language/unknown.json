@@ -8,13 +8,13 @@
     "language": null,
     "stars": 2196,
     "forks": 411,
-    "open_issues": 10,
+    "open_issues": 12,
     "topics": [
       "owasp",
       "owasp-developer-guide"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-11-26T17:20:31Z",
+    "pushed_at": "2026-12-01T01:43:11Z",
     "created_at": "2013-11-22T15:42:22Z",
     "archived": false,
     "license": "CC-BY-SA-4.0",
@@ -22,7 +22,7 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": false,
-    "size_kb": 52543,
+    "size_kb": 52554,
     "watchers": 2196
   },
   {
@@ -34,7 +34,7 @@
     "language": null,
     "stars": 124,
     "forks": 38,
-    "open_issues": 26,
+    "open_issues": 27,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-11-24T08:26:37Z",
@@ -55,8 +55,8 @@
     "url": "https://github.com/OWASP/AISVS",
     "description": "The AI Security Verification Standard (AISVS) focuses on providing developers, architects, and security professionals with a structured checklist to verify the security of AI-driven applications.",
     "language": null,
-    "stars": 627,
-    "forks": 168,
+    "stars": 647,
+    "forks": 172,
     "open_issues": 6,
     "topics": [
       "aisecurity"
@@ -71,7 +71,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 33842,
-    "watchers": 627
+    "watchers": 647
   },
   {
     "org": "OWASP",
@@ -172,9 +172,9 @@
     "url": "https://github.com/OWASP/MCP-Security-Testing-Guide",
     "description": "OWASP MCP Security Testing Guide",
     "language": null,
-    "stars": 65,
-    "forks": 30,
-    "open_issues": 18,
+    "stars": 67,
+    "forks": 31,
+    "open_issues": 19,
     "topics": [
       "mcp",
       "mcp-apps",
@@ -202,7 +202,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1133,
-    "watchers": 65
+    "watchers": 67
   },
   {
     "org": "OWASP",
@@ -260,7 +260,7 @@
     "url": "https://github.com/OWASP/oasis",
     "description": null,
     "language": null,
-    "stars": 17,
+    "stars": 18,
     "forks": 1,
     "open_issues": 0,
     "topics": [],
@@ -274,7 +274,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 299,
-    "watchers": 17
+    "watchers": 18
   },
   {
     "org": "OWASP",
@@ -1190,7 +1190,7 @@
     "url": "https://github.com/OWASP/secure-coding-practices-quick-reference-guide",
     "description": "The Secure Coding Practices Quick-reference Guide from OWASP",
     "language": null,
-    "stars": 52,
+    "stars": 53,
     "forks": 13,
     "open_issues": 0,
     "topics": [
@@ -1208,7 +1208,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 713,
-    "watchers": 52
+    "watchers": 53
   },
   {
     "org": "OWASP",
@@ -4028,7 +4028,7 @@
     "url": "https://github.com/CycloneDX/skills",
     "description": "Repository of AI skills specific to CycloneDX",
     "language": null,
-    "stars": 32,
+    "stars": 33,
     "forks": 2,
     "open_issues": 1,
     "topics": [],
@@ -4042,7 +4042,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 9045,
-    "watchers": 32
+    "watchers": 33
   },
   {
     "org": "CycloneDX",
@@ -5656,7 +5656,7 @@
     "open_issues": 0,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-11-27T03:39:55Z",
+    "pushed_at": "2026-12-01T13:05:34Z",
     "created_at": "2024-01-22T12:25:40Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -5664,7 +5664,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 97,
+    "size_kb": 105,
     "watchers": 2
   },
   {
@@ -6225,6 +6225,29 @@
   },
   {
     "org": "owasp-oasis",
+    "repo": "spring-ai",
+    "full_name": "owasp-oasis/spring-ai",
+    "url": "https://github.com/owasp-oasis/spring-ai",
+    "description": "An Application Framework for AI Engineering",
+    "language": null,
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 29,
+    "topics": [],
+    "maturity": "incubator",
+    "pushed_at": "2026-12-01T05:45:11Z",
+    "created_at": "2026-11-18T19:22:19Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 105343,
+    "watchers": 0
+  },
+  {
+    "org": "owasp-oasis",
     "repo": "yamcs",
     "full_name": "owasp-oasis/yamcs",
     "url": "https://github.com/owasp-oasis/yamcs",
@@ -6616,35 +6639,12 @@
   },
   {
     "org": "owasp-oasis",
-    "repo": "spring-ai",
-    "full_name": "owasp-oasis/spring-ai",
-    "url": "https://github.com/owasp-oasis/spring-ai",
-    "description": "An Application Framework for AI Engineering",
-    "language": null,
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "topics": [],
-    "maturity": "incubator",
-    "pushed_at": "2026-11-15T02:35:51Z",
-    "created_at": "2026-11-18T19:22:19Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 110268,
-    "watchers": 0
-  },
-  {
-    "org": "owasp-oasis",
     "repo": "project-overview",
     "full_name": "owasp-oasis/project-overview",
     "url": "https://github.com/owasp-oasis/project-overview",
     "description": "General project information.",
     "language": null,
-    "stars": 30,
+    "stars": 31,
     "forks": 4,
     "open_issues": 1,
     "topics": [],
@@ -6658,6 +6658,6 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 394,
-    "watchers": 30
+    "watchers": 31
   }
 ]

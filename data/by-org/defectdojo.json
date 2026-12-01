@@ -6,9 +6,9 @@
     "url": "https://github.com/DefectDojo/django-DefectDojo",
     "description": "Open-Source Unified Vulnerability Management, DevSecOps & ASPM",
     "language": "Python",
-    "stars": 5300,
-    "forks": 2042,
-    "open_issues": 303,
+    "stars": 5308,
+    "forks": 2043,
+    "open_issues": 317,
     "topics": [
       "analytics",
       "appsec",
@@ -27,7 +27,7 @@
       "vulnerability-management"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-11-30T05:10:24Z",
+    "pushed_at": "2026-12-01T16:50:20Z",
     "created_at": "2015-02-19T17:53:47Z",
     "archived": false,
     "license": "BSD-3-Clause",
@@ -35,8 +35,8 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 1081300,
-    "watchers": 5300
+    "size_kb": 1081526,
+    "watchers": 5308
   },
   {
     "org": "DefectDojo",
@@ -68,7 +68,7 @@
     "url": "https://github.com/DefectDojo/defectdojo-mcp",
     "description": "Official MCP server for DefectDojo open source: connect Claude, Cursor and other AI agents to your findings through the DefectDojo API",
     "language": "Python",
-    "stars": 3,
+    "stars": 4,
     "forks": 0,
     "open_issues": 4,
     "topics": [],
@@ -82,7 +82,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 545,
-    "watchers": 3
+    "watchers": 4
   },
   {
     "org": "DefectDojo",
@@ -167,7 +167,7 @@
     "url": "https://github.com/DefectDojo/kimi-code",
     "description": "DefectDojo's hardened fork of MoonshotAI/kimi-code (baseline v0.34.0).",
     "language": "TypeScript",
-    "stars": 3,
+    "stars": 4,
     "forks": 1,
     "open_issues": 0,
     "topics": [],
@@ -181,7 +181,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 79793,
-    "watchers": 3
+    "watchers": 4
   },
   {
     "org": "DefectDojo",

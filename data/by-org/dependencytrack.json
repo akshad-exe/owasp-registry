@@ -6,9 +6,9 @@
     "url": "https://github.com/DependencyTrack/dependency-track",
     "description": "Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.",
     "language": "Java",
-    "stars": 4551,
-    "forks": 885,
-    "open_issues": 923,
+    "stars": 4563,
+    "forks": 887,
+    "open_issues": 911,
     "topics": [
       "appsec",
       "bill-of-materials",
@@ -31,7 +31,7 @@
       "vulnerability-detection"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-11-30T08:17:59Z",
+    "pushed_at": "2026-12-01T16:01:47Z",
     "created_at": "2013-07-16T19:16:43Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -39,8 +39,8 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 144152,
-    "watchers": 4551
+    "size_kb": 144210,
+    "watchers": 4563
   },
   {
     "org": "DependencyTrack",
@@ -50,15 +50,15 @@
     "description": "Frontend UI for Dependency-Track",
     "language": "Vue",
     "stars": 187,
-    "forks": 283,
-    "open_issues": 213,
+    "forks": 284,
+    "open_issues": 209,
     "topics": [
       "front-end",
       "vue",
       "vuejs"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-11-30T01:26:00Z",
+    "pushed_at": "2026-12-01T01:31:11Z",
     "created_at": "2019-10-23T19:50:03Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -66,8 +66,31 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 33393,
+    "size_kb": 33379,
     "watchers": 187
+  },
+  {
+    "org": "DependencyTrack",
+    "repo": "docs",
+    "full_name": "DependencyTrack/docs",
+    "url": "https://github.com/DependencyTrack/docs",
+    "description": "Documentation of OWASP Dependency-Track",
+    "language": "Python",
+    "stars": 1,
+    "forks": 24,
+    "open_issues": 12,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-11-30T21:07:55Z",
+    "created_at": "2026-04-24T10:21:26Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 31881,
+    "watchers": 1
   },
   {
     "org": "DependencyTrack",
@@ -77,8 +100,8 @@
     "description": "Go client library for OWASP Dependency-Track",
     "language": "Go",
     "stars": 40,
-    "forks": 33,
-    "open_issues": 12,
+    "forks": 32,
+    "open_issues": 11,
     "topics": [
       "bom",
       "client",
@@ -89,7 +112,7 @@
       "sbom"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-11-29T17:01:26Z",
+    "pushed_at": "2026-11-30T20:59:01Z",
     "created_at": "2022-12-02T20:10:01Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -97,7 +120,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 269,
+    "size_kb": 284,
     "watchers": 40
   },
   {
@@ -122,29 +145,6 @@
     "has_projects": false,
     "size_kb": 30139,
     "watchers": 18
-  },
-  {
-    "org": "DependencyTrack",
-    "repo": "docs",
-    "full_name": "DependencyTrack/docs",
-    "url": "https://github.com/DependencyTrack/docs",
-    "description": "Documentation of OWASP Dependency-Track",
-    "language": "Python",
-    "stars": 1,
-    "forks": 24,
-    "open_issues": 15,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-27T16:34:02Z",
-    "created_at": "2026-04-24T10:21:26Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 31428,
-    "watchers": 1
   },
   {
     "org": "DependencyTrack",
