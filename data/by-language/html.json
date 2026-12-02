@@ -1,26 +1,26 @@
 [
   {
     "org": "OWASP",
-    "repo": "www-project-hactu8",
-    "full_name": "OWASP/www-project-hactu8",
-    "url": "https://github.com/OWASP/www-project-hactu8",
-    "description": "OWASP Foundation web repository",
+    "repo": "ASVS",
+    "full_name": "OWASP/ASVS",
+    "url": "https://github.com/OWASP/ASVS",
+    "description": "Application Security Verification Standard",
     "language": "HTML",
-    "stars": 1,
-    "forks": 2,
-    "open_issues": 3,
+    "stars": 3849,
+    "forks": 863,
+    "open_issues": 109,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-01T18:19:37Z",
-    "created_at": "2025-03-02T22:06:04Z",
+    "pushed_at": "2026-12-02T15:36:41Z",
+    "created_at": "2014-10-30T21:39:07Z",
     "archived": false,
-    "license": "NOASSERTION",
-    "default_branch": "main",
-    "has_discussions": false,
+    "license": "CC-BY-SA-4.0",
+    "default_branch": "master",
+    "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 16942,
-    "watchers": 1
+    "size_kb": 163881,
+    "watchers": 3849
   },
   {
     "org": "OWASP",
@@ -31,7 +31,7 @@
     "language": "HTML",
     "stars": 1482,
     "forks": 674,
-    "open_issues": 29,
+    "open_issues": 23,
     "topics": [
       "agents",
       "ai",
@@ -55,7 +55,7 @@
       "vulnerable-web-app"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-01T18:04:57Z",
+    "pushed_at": "2026-12-02T13:51:10Z",
     "created_at": "2020-08-19T05:59:51Z",
     "archived": false,
     "license": "AGPL-3.0",
@@ -63,31 +63,8 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 192288,
+    "size_kb": 192524,
     "watchers": 1482
-  },
-  {
-    "org": "OWASP",
-    "repo": "ASVS",
-    "full_name": "OWASP/ASVS",
-    "url": "https://github.com/OWASP/ASVS",
-    "description": "Application Security Verification Standard",
-    "language": "HTML",
-    "stars": 3845,
-    "forks": 861,
-    "open_issues": 113,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-01T10:42:05Z",
-    "created_at": "2014-10-30T21:39:07Z",
-    "archived": false,
-    "license": "CC-BY-SA-4.0",
-    "default_branch": "master",
-    "has_discussions": true,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 162360,
-    "watchers": 3845
   },
   {
     "org": "OWASP",
@@ -101,7 +78,7 @@
     "open_issues": 19,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-01T05:16:36Z",
+    "pushed_at": "2026-12-02T05:16:52Z",
     "created_at": "2019-07-01T15:50:57Z",
     "archived": false,
     "license": "CC-BY-SA-4.0",
@@ -109,8 +86,31 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 222220,
+    "size_kb": 221840,
     "watchers": 670
+  },
+  {
+    "org": "OWASP",
+    "repo": "www-project-hactu8",
+    "full_name": "OWASP/www-project-hactu8",
+    "url": "https://github.com/OWASP/www-project-hactu8",
+    "description": "OWASP Foundation web repository",
+    "language": "HTML",
+    "stars": 1,
+    "forks": 2,
+    "open_issues": 6,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-02T01:16:40Z",
+    "created_at": "2025-03-02T22:06:04Z",
+    "archived": false,
+    "license": "NOASSERTION",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 17970,
+    "watchers": 1
   },
   {
     "org": "OWASP",
@@ -119,7 +119,7 @@
     "url": "https://github.com/OWASP/www-project-spvs",
     "description": "The Secure Pipeline Verification Standard (SPVS) is a comprehensive, security-focused framework designed to assess, enhance, and standardize the security maturity of software delivery pipelines across the full lifecycle: Plan, Develop, Integrate, Release, and Operate.",
     "language": "HTML",
-    "stars": 84,
+    "stars": 85,
     "forks": 19,
     "open_issues": 10,
     "topics": [
@@ -152,7 +152,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1963,
-    "watchers": 84
+    "watchers": 85
   },
   {
     "org": "OWASP",
@@ -162,8 +162,8 @@
     "description": "OWASP Foundation Web Respository",
     "language": "HTML",
     "stars": 444,
-    "forks": 149,
-    "open_issues": 71,
+    "forks": 150,
+    "open_issues": 72,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-11-29T22:13:03Z",
@@ -207,7 +207,7 @@
     "url": "https://github.com/OWASP/www-community",
     "description": "OWASP Community Pages are a place where OWASP can accept community contributions for security-related content.",
     "language": "HTML",
-    "stars": 1433,
+    "stars": 1435,
     "forks": 899,
     "open_issues": 18,
     "topics": [
@@ -225,7 +225,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 226453,
-    "watchers": 1433
+    "watchers": 1435
   },
   {
     "org": "OWASP",
@@ -1785,8 +1785,8 @@
     "url": "https://github.com/OWASP/Top10",
     "description": "Official OWASP Top 10 Document Repository",
     "language": "HTML",
-    "stars": 6642,
-    "forks": 1194,
+    "stars": 6653,
+    "forks": 1196,
     "open_issues": 74,
     "topics": [],
     "maturity": "flagship",
@@ -1799,7 +1799,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 287357,
-    "watchers": 6642
+    "watchers": 6653
   },
   {
     "org": "OWASP",
@@ -2269,7 +2269,7 @@
     "description": "A vulnerable version of Rails that follows the OWASP Top 10",
     "language": "HTML",
     "stars": 930,
-    "forks": 851,
+    "forks": 850,
     "open_issues": 5,
     "topics": [
       "appsec",
@@ -3087,8 +3087,8 @@
     "url": "https://github.com/OWASP/www-project-agentic-skills-top-10",
     "description": "OWASP Foundation web repository",
     "language": "HTML",
-    "stars": 471,
-    "forks": 117,
+    "stars": 476,
+    "forks": 118,
     "open_issues": 54,
     "topics": [],
     "maturity": "flagship",
@@ -3101,7 +3101,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 61186,
-    "watchers": 471
+    "watchers": 476
   },
   {
     "org": "OWASP",
@@ -3386,8 +3386,8 @@
     "url": "https://github.com/OWASP/www-project-mcp-top-10",
     "description": "OWASP MCP Top10",
     "language": "HTML",
-    "stars": 143,
-    "forks": 55,
+    "stars": 144,
+    "forks": 56,
     "open_issues": 47,
     "topics": [
       "mcp-security",
@@ -3404,7 +3404,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 258,
-    "watchers": 143
+    "watchers": 144
   },
   {
     "org": "OWASP",
@@ -4836,7 +4836,7 @@
     "url": "https://github.com/OWASP/www-project-gamesec-framework",
     "description": "The Game Security Framework (GSF) is being developed to serve as a comprehensive guide to secure games.",
     "language": "HTML",
-    "stars": 9,
+    "stars": 10,
     "forks": 4,
     "open_issues": 3,
     "topics": [
@@ -4854,7 +4854,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 75,
-    "watchers": 9
+    "watchers": 10
   },
   {
     "org": "OWASP",
@@ -14086,8 +14086,8 @@
     "url": "https://github.com/OWASP/NodeGoat",
     "description": "The OWASP NodeGoat project provides an environment to learn how OWASP Top 10 security risks apply to web applications developed using Node.js and how to effectively address them.",
     "language": "HTML",
-    "stars": 2092,
-    "forks": 3269,
+    "stars": 2093,
+    "forks": 3273,
     "open_issues": 120,
     "topics": [
       "docker",
@@ -14109,7 +14109,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 9227,
-    "watchers": 2092
+    "watchers": 2093
   },
   {
     "org": "OWASP",
@@ -23736,7 +23736,7 @@
     "description": "This is a defunct code base. The project is located at: https://github.com/WebGoat",
     "language": "HTML",
     "stars": 56,
-    "forks": 70,
+    "forks": 69,
     "open_issues": 1,
     "topics": [],
     "maturity": "flagship",
@@ -23874,8 +23874,8 @@
     "description": "Data and schema powering the worlds largest collection of SBOM/xBOM products, projects, and services",
     "language": "HTML",
     "stars": 29,
-    "forks": 131,
-    "open_issues": 23,
+    "forks": 133,
+    "open_issues": 24,
     "topics": [
       "aibom",
       "cbom",
@@ -24073,7 +24073,7 @@
       "vulnerability-management"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-01T14:06:08Z",
+    "pushed_at": "2026-12-02T19:40:55Z",
     "created_at": "2024-10-15T00:19:12Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -24081,7 +24081,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 44755,
+    "size_kb": 44835,
     "watchers": 5
   },
   {
@@ -24195,6 +24195,29 @@
   },
   {
     "org": "zaproxy",
+    "repo": "zaproxy.github.io",
+    "full_name": "zaproxy/zaproxy.github.io",
+    "url": "https://github.com/zaproxy/zaproxy.github.io",
+    "description": "ZAP Website",
+    "language": "HTML",
+    "stars": 20,
+    "forks": 12,
+    "open_issues": 0,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-02T11:38:10Z",
+    "created_at": "2015-12-16T16:43:52Z",
+    "archived": false,
+    "license": null,
+    "default_branch": "master",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 390942,
+    "watchers": 20
+  },
+  {
+    "org": "zaproxy",
     "repo": "zaproxy-website",
     "full_name": "zaproxy/zaproxy-website",
     "url": "https://github.com/zaproxy/zaproxy-website",
@@ -24202,7 +24225,7 @@
     "language": "HTML",
     "stars": 83,
     "forks": 138,
-    "open_issues": 40,
+    "open_issues": 42,
     "topics": [
       "appsec",
       "dast",
@@ -24215,7 +24238,7 @@
       "zaproxy"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-11-30T12:09:33Z",
+    "pushed_at": "2026-12-02T11:34:19Z",
     "created_at": "2020-01-27T10:06:19Z",
     "archived": false,
     "license": "MIT",
@@ -24223,31 +24246,8 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 104857,
+    "size_kb": 105094,
     "watchers": 83
-  },
-  {
-    "org": "zaproxy",
-    "repo": "zaproxy.github.io",
-    "full_name": "zaproxy/zaproxy.github.io",
-    "url": "https://github.com/zaproxy/zaproxy.github.io",
-    "description": "ZAP Website",
-    "language": "HTML",
-    "stars": 20,
-    "forks": 12,
-    "open_issues": 0,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-30T12:00:07Z",
-    "created_at": "2015-12-16T16:43:52Z",
-    "archived": false,
-    "license": null,
-    "default_branch": "master",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 388024,
-    "watchers": 20
   },
   {
     "org": "zaproxy",

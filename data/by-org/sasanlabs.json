@@ -7,8 +7,8 @@
     "description": "OWASP VulnerableApp Project: Break it. Scan it. Reproduce it. Benchmark against it. Improve it.",
     "language": "Java",
     "stars": 485,
-    "forks": 833,
-    "open_issues": 114,
+    "forks": 835,
+    "open_issues": 115,
     "topics": [
       "appsec",
       "benchmark",
@@ -30,7 +30,7 @@
       "zaproxy"
     ],
     "maturity": "production",
-    "pushed_at": "2026-12-01T16:47:36Z",
+    "pushed_at": "2026-12-02T23:10:34Z",
     "created_at": "2019-09-07T06:49:05Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -38,7 +38,7 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 162162,
+    "size_kb": 161738,
     "watchers": 485
   },
   {
@@ -49,7 +49,7 @@
     "description": "VulnerableApp-facade is probably most modern lightweight distributed farm of Vulnerable Applications built for handling wide range of vulnerabilities across tech stacks.",
     "language": "TypeScript",
     "stars": 59,
-    "forks": 64,
+    "forks": 63,
     "open_issues": 18,
     "topics": [
       "distributed-vulnerable-application",

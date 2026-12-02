@@ -6,9 +6,9 @@
     "url": "https://github.com/owasp-modsecurity/ModSecurity",
     "description": "ModSecurity is an open source, cross platform web application firewall (WAF) engine for Apache, IIS and Nginx. It has a robust event-based programming language which provides protection from a range of attacks against web applications and allows for HTTP traffic monitoring, logging and real-time analysis.",
     "language": "C++",
-    "stars": 9902,
-    "forks": 1774,
-    "open_issues": 326,
+    "stars": 9906,
+    "forks": 1773,
+    "open_issues": 332,
     "topics": [
       "apache",
       "apache2",
@@ -26,7 +26,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 78919,
-    "watchers": 9902
+    "watchers": 9906
   },
   {
     "org": "owasp-modsecurity",
@@ -36,8 +36,8 @@
     "description": "ModSecurity documentation",
     "language": "Python",
     "stars": 1,
-    "forks": 1,
-    "open_issues": 4,
+    "forks": 2,
+    "open_issues": 5,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-12-01T02:36:44Z",
@@ -81,7 +81,7 @@
     "url": "https://github.com/owasp-modsecurity/ModSecurity-nginx",
     "description": "ModSecurity v3 Nginx Connector",
     "language": "Perl",
-    "stars": 1866,
+    "stars": 1867,
     "forks": 311,
     "open_issues": 86,
     "topics": [
@@ -102,7 +102,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1450,
-    "watchers": 1866
+    "watchers": 1867
   },
   {
     "org": "owasp-modsecurity",
@@ -112,8 +112,8 @@
     "description": "Set of test cases that can be used to test custom implementations of the SecRules language (ModSecurity rules format).",
     "language": "Perl",
     "stars": 16,
-    "forks": 20,
-    "open_issues": 3,
+    "forks": 21,
+    "open_issues": 4,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-09-29T20:15:58Z",

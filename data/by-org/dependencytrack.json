@@ -6,9 +6,9 @@
     "url": "https://github.com/DependencyTrack/dependency-track",
     "description": "Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.",
     "language": "Java",
-    "stars": 4563,
-    "forks": 887,
-    "open_issues": 911,
+    "stars": 4567,
+    "forks": 888,
+    "open_issues": 918,
     "topics": [
       "appsec",
       "bill-of-materials",
@@ -31,7 +31,7 @@
       "vulnerability-detection"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-01T16:01:47Z",
+    "pushed_at": "2026-12-02T10:23:21Z",
     "created_at": "2013-07-16T19:16:43Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -39,8 +39,8 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 144210,
-    "watchers": 4563
+    "size_kb": 144286,
+    "watchers": 4567
   },
   {
     "org": "DependencyTrack",
@@ -51,14 +51,14 @@
     "language": "Vue",
     "stars": 187,
     "forks": 284,
-    "open_issues": 209,
+    "open_issues": 214,
     "topics": [
       "front-end",
       "vue",
       "vuejs"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-01T01:31:11Z",
+    "pushed_at": "2026-12-02T01:24:47Z",
     "created_at": "2019-10-23T19:50:03Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -66,7 +66,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 33379,
+    "size_kb": 33682,
     "watchers": 187
   },
   {
@@ -176,7 +176,7 @@
     "url": "https://github.com/DependencyTrack/helm-charts",
     "description": "Helm Charts for Dependency-Track",
     "language": "Go Template",
-    "stars": 84,
+    "stars": 86,
     "forks": 58,
     "open_issues": 19,
     "topics": [],
@@ -190,7 +190,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 800,
-    "watchers": 84
+    "watchers": 86
   },
   {
     "org": "DependencyTrack",
@@ -201,7 +201,7 @@
     "language": "JavaScript",
     "stars": 69,
     "forks": 33,
-    "open_issues": 6,
+    "open_issues": 7,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-11-05T15:34:02Z",

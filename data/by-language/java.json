@@ -7,11 +7,11 @@
     "description": "Web and mobile application security training platform",
     "language": "Java",
     "stars": 1472,
-    "forks": 536,
-    "open_issues": 156,
+    "forks": 537,
+    "open_issues": 161,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-01T13:35:20Z",
+    "pushed_at": "2026-12-02T00:54:43Z",
     "created_at": "2013-11-09T15:57:16Z",
     "archived": false,
     "license": "GPL-3.0",
@@ -19,7 +19,7 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 197094,
+    "size_kb": 197123,
     "watchers": 1472
   },
   {
@@ -29,7 +29,7 @@
     "url": "https://github.com/OWASP/owasp-java-encoder",
     "description": "Contextual output encoding for Java 8+: HTML, JavaScript, CSS, XML and URI components. Zero-dependency core with optional JSP and Jakarta adapters.",
     "language": "Java",
-    "stars": 552,
+    "stars": 553,
     "forks": 133,
     "open_issues": 1,
     "topics": [
@@ -54,7 +54,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 2662,
-    "watchers": 552
+    "watchers": 553
   },
   {
     "org": "OWASP",
@@ -63,7 +63,7 @@
     "url": "https://github.com/OWASP/www-project-api-security-testing-framework",
     "description": "OWASP Foundation web repository",
     "language": "Java",
-    "stars": 162,
+    "stars": 163,
     "forks": 52,
     "open_issues": 29,
     "topics": [],
@@ -77,7 +77,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1132,
-    "watchers": 162
+    "watchers": 163
   },
   {
     "org": "OWASP",
@@ -132,7 +132,7 @@
     "url": "https://github.com/OWASP/crAPI",
     "description": "completely ridiculous API (crAPI)",
     "language": "Java",
-    "stars": 1655,
+    "stars": 1657,
     "forks": 695,
     "open_issues": 37,
     "topics": [
@@ -151,7 +151,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 9527,
-    "watchers": 1655
+    "watchers": 1657
   },
   {
     "org": "OWASP",
@@ -230,7 +230,7 @@
     "description": "The aim of this project is to protect Java applications against CSRF attacks with the use of Synchronizer Tokens",
     "language": "Java",
     "stars": 94,
-    "forks": 53,
+    "forks": 54,
     "open_issues": 21,
     "topics": [
       "csrf",
@@ -261,7 +261,7 @@
     "url": "https://github.com/OWASP/www-project-untrust",
     "description": "OWASP Foundation Web Respository",
     "language": "Java",
-    "stars": 1,
+    "stars": 2,
     "forks": 3,
     "open_issues": 1,
     "topics": [],
@@ -275,7 +275,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 99,
-    "watchers": 1
+    "watchers": 2
   },
   {
     "org": "OWASP",
@@ -381,7 +381,7 @@
     "url": "https://github.com/OWASP/MASTG-Hacking-Playground",
     "description": null,
     "language": "Java",
-    "stars": 708,
+    "stars": 709,
     "forks": 174,
     "open_issues": 10,
     "topics": [],
@@ -395,7 +395,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 78089,
-    "watchers": 708
+    "watchers": 709
   },
   {
     "org": "OWASP",
@@ -697,7 +697,7 @@
     "language": "Java",
     "stars": 244,
     "forks": 106,
-    "open_issues": 98,
+    "open_issues": 99,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -938,9 +938,9 @@
     "url": "https://github.com/DependencyTrack/dependency-track",
     "description": "Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.",
     "language": "Java",
-    "stars": 4563,
-    "forks": 887,
-    "open_issues": 911,
+    "stars": 4567,
+    "forks": 888,
+    "open_issues": 918,
     "topics": [
       "appsec",
       "bill-of-materials",
@@ -963,7 +963,7 @@
       "vulnerability-detection"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-01T16:01:47Z",
+    "pushed_at": "2026-12-02T10:23:21Z",
     "created_at": "2013-07-16T19:16:43Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -971,8 +971,8 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 144210,
-    "watchers": 4563
+    "size_kb": 144286,
+    "watchers": 4567
   },
   {
     "org": "DependencyTrack",
@@ -1160,7 +1160,7 @@
     "language": "Java",
     "stars": 957,
     "forks": 828,
-    "open_issues": 95,
+    "open_issues": 100,
     "topics": [
       "appsec",
       "dast",
@@ -1172,7 +1172,7 @@
       "zaproxy"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-01T18:09:38Z",
+    "pushed_at": "2026-12-02T20:06:54Z",
     "created_at": "2015-05-07T09:17:13Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -1180,7 +1180,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": false,
-    "size_kb": 1046658,
+    "size_kb": 1047266,
     "watchers": 957
   },
   {
@@ -1190,9 +1190,9 @@
     "url": "https://github.com/zaproxy/zaproxy",
     "description": "The ZAP by Checkmarx Core project",
     "language": "Java",
-    "stars": 16340,
-    "forks": 2741,
-    "open_issues": 895,
+    "stars": 16351,
+    "forks": 2743,
+    "open_issues": 890,
     "topics": [
       "appsec",
       "dast",
@@ -1205,7 +1205,7 @@
       "zaproxy"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-01T07:48:46Z",
+    "pushed_at": "2026-12-02T16:49:18Z",
     "created_at": "2015-06-03T16:55:01Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -1213,8 +1213,31 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": false,
-    "size_kb": 202613,
-    "watchers": 16340
+    "size_kb": 202630,
+    "watchers": 16351
+  },
+  {
+    "org": "zaproxy",
+    "repo": "zest",
+    "full_name": "zaproxy/zest",
+    "url": "https://github.com/zaproxy/zest",
+    "description": null,
+    "language": "Java",
+    "stars": 117,
+    "forks": 37,
+    "open_issues": 22,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-02T13:54:08Z",
+    "created_at": "2013-02-21T12:23:05Z",
+    "archived": false,
+    "license": "MPL-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": false,
+    "size_kb": 73774,
+    "watchers": 117
   },
   {
     "org": "zaproxy",
@@ -1225,7 +1248,7 @@
     "language": "Java",
     "stars": 35,
     "forks": 25,
-    "open_issues": 1,
+    "open_issues": 2,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-11-29T16:18:55Z",
@@ -1238,29 +1261,6 @@
     "has_projects": false,
     "size_kb": 14436,
     "watchers": 35
-  },
-  {
-    "org": "zaproxy",
-    "repo": "zest",
-    "full_name": "zaproxy/zest",
-    "url": "https://github.com/zaproxy/zest",
-    "description": null,
-    "language": "Java",
-    "stars": 117,
-    "forks": 37,
-    "open_issues": 20,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-25T15:59:23Z",
-    "created_at": "2013-02-21T12:23:05Z",
-    "archived": false,
-    "license": "MPL-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": false,
-    "size_kb": 73772,
-    "watchers": 117
   },
   {
     "org": "zaproxy",
@@ -1518,8 +1518,8 @@
     "description": "OWASP VulnerableApp Project: Break it. Scan it. Reproduce it. Benchmark against it. Improve it.",
     "language": "Java",
     "stars": 485,
-    "forks": 833,
-    "open_issues": 114,
+    "forks": 835,
+    "open_issues": 115,
     "topics": [
       "appsec",
       "benchmark",
@@ -1541,7 +1541,7 @@
       "zaproxy"
     ],
     "maturity": "production",
-    "pushed_at": "2026-12-01T16:47:36Z",
+    "pushed_at": "2026-12-02T23:10:34Z",
     "created_at": "2019-09-07T06:49:05Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -1549,7 +1549,7 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 162162,
+    "size_kb": 161738,
     "watchers": 485
   },
   {
@@ -1735,6 +1735,29 @@
     "has_projects": true,
     "size_kb": 355,
     "watchers": 3
+  },
+  {
+    "org": "owasp-oasis",
+    "repo": "spring-ai",
+    "full_name": "owasp-oasis/spring-ai",
+    "url": "https://github.com/owasp-oasis/spring-ai",
+    "description": "An Application Framework for AI Engineering",
+    "language": "Java",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 83,
+    "topics": [],
+    "maturity": "incubator",
+    "pushed_at": "2026-12-02T15:02:00Z",
+    "created_at": "2026-11-18T19:22:19Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 107691,
+    "watchers": 0
   },
   {
     "org": "owasp-oasis",

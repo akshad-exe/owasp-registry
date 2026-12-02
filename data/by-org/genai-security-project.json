@@ -6,9 +6,9 @@
     "url": "https://github.com/GenAI-Security-Project/agent-control-standard",
     "description": "The open standard for runtime agent control — declarative hooks, policy enforcement, and observability across AI agent frameworks.",
     "language": "Python",
-    "stars": 281,
-    "forks": 96,
-    "open_issues": 297,
+    "stars": 282,
+    "forks": 97,
+    "open_issues": 298,
     "topics": [
       "agent-safety",
       "ai-agents",
@@ -22,7 +22,7 @@
       "runtime-control"
     ],
     "maturity": "incubator",
-    "pushed_at": "2026-12-01T14:38:00Z",
+    "pushed_at": "2026-12-02T23:07:17Z",
     "created_at": "2026-04-10T22:30:37Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -30,31 +30,8 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 113867,
-    "watchers": 281
-  },
-  {
-    "org": "GenAI-Security-Project",
-    "repo": "finbot-ctf",
-    "full_name": "GenAI-Security-Project/finbot-ctf",
-    "url": "https://github.com/GenAI-Security-Project/finbot-ctf",
-    "description": null,
-    "language": "Python",
-    "stars": 129,
-    "forks": 82,
-    "open_issues": 416,
-    "topics": [],
-    "maturity": "incubator",
-    "pushed_at": "2026-11-30T23:35:11Z",
-    "created_at": "2025-09-29T22:39:11Z",
-    "archived": false,
-    "license": "NOASSERTION",
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 11270,
-    "watchers": 129
+    "size_kb": 114167,
+    "watchers": 282
   },
   {
     "org": "GenAI-Security-Project",
@@ -65,7 +42,7 @@
     "language": "Python",
     "stars": 32,
     "forks": 23,
-    "open_issues": 12,
+    "open_issues": 14,
     "topics": [
       "agentic-ai",
       "ai-security",
@@ -82,7 +59,7 @@
       "security-scanner"
     ],
     "maturity": "incubator",
-    "pushed_at": "2026-11-30T06:26:53Z",
+    "pushed_at": "2026-12-02T06:38:04Z",
     "created_at": "2026-01-02T15:29:26Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -90,7 +67,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 13909,
+    "size_kb": 14240,
     "watchers": 32
   },
   {
@@ -101,11 +78,11 @@
     "description": "Provides a collection of sandboxes, exploitation code, and tutorials that exemplifies GenAI Red Teaming exercises. It aims to help security researchers and developers test, probe, and evaluate the safety and security of GenAI-based applications.",
     "language": "Python",
     "stars": 81,
-    "forks": 52,
-    "open_issues": 10,
+    "forks": 53,
+    "open_issues": 9,
     "topics": [],
     "maturity": "incubator",
-    "pushed_at": "2026-11-29T03:06:15Z",
+    "pushed_at": "2026-12-02T00:27:41Z",
     "created_at": "2026-01-02T15:34:04Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -113,8 +90,31 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 6446,
+    "size_kb": 6519,
     "watchers": 81
+  },
+  {
+    "org": "GenAI-Security-Project",
+    "repo": "finbot-ctf",
+    "full_name": "GenAI-Security-Project/finbot-ctf",
+    "url": "https://github.com/GenAI-Security-Project/finbot-ctf",
+    "description": null,
+    "language": "Python",
+    "stars": 132,
+    "forks": 84,
+    "open_issues": 418,
+    "topics": [],
+    "maturity": "incubator",
+    "pushed_at": "2026-11-30T23:35:11Z",
+    "created_at": "2025-09-29T22:39:11Z",
+    "archived": false,
+    "license": "NOASSERTION",
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 11270,
+    "watchers": 132
   },
   {
     "org": "GenAI-Security-Project",
@@ -123,9 +123,9 @@
     "url": "https://github.com/GenAI-Security-Project/crosswalk",
     "description": null,
     "language": "JavaScript",
-    "stars": 39,
-    "forks": 20,
-    "open_issues": 17,
+    "stars": 40,
+    "forks": 21,
+    "open_issues": 18,
     "topics": [
       "agentic-ai",
       "framework",
@@ -149,7 +149,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 8590,
-    "watchers": 39
+    "watchers": 40
   },
   {
     "org": "GenAI-Security-Project",
@@ -275,8 +275,8 @@
     "url": "https://github.com/GenAI-Security-Project/GenAI-Security-Advisor",
     "description": "AI agent/skill grounded in the OWASP GenAI Security Project's published research (LLM Top 10, Agentic Top 10, Data Security risks, and related resources)",
     "language": "Python",
-    "stars": 15,
-    "forks": 2,
+    "stars": 16,
+    "forks": 3,
     "open_issues": 4,
     "topics": [],
     "maturity": "incubator",
@@ -289,7 +289,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 20821,
-    "watchers": 15
+    "watchers": 16
   },
   {
     "org": "GenAI-Security-Project",
@@ -298,7 +298,7 @@
     "url": "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10",
     "description": "OWASP Top 10 for Large Language Model Applications",
     "language": "JavaScript",
-    "stars": 188,
+    "stars": 190,
     "forks": 57,
     "open_issues": 65,
     "topics": [],
@@ -312,7 +312,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 12052,
-    "watchers": 188
+    "watchers": 190
   },
   {
     "org": "GenAI-Security-Project",
@@ -323,7 +323,7 @@
     "language": "Python",
     "stars": 23,
     "forks": 18,
-    "open_issues": 40,
+    "open_issues": 41,
     "topics": [],
     "maturity": "incubator",
     "pushed_at": "2026-04-04T01:55:31Z",

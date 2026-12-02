@@ -995,7 +995,7 @@
     "description": "A taxonomy of all official CycloneDX property namespaces and names",
     "language": "Ruby",
     "stars": 28,
-    "forks": 56,
+    "forks": 57,
     "open_issues": 35,
     "topics": [
       "cyclonedx",
@@ -1003,7 +1003,7 @@
       "taxonomy"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-11-28T10:02:31Z",
+    "pushed_at": "2026-12-02T11:48:38Z",
     "created_at": "2021-09-03T03:45:07Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -1011,7 +1011,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 305,
+    "size_kb": 306,
     "watchers": 28
   },
   {

@@ -6,7 +6,7 @@
     "url": "https://github.com/OWASP/joomscan",
     "description": "OWASP Joomla Vulnerability Scanner Project https://www.secologist.com/",
     "language": "Raku",
-    "stars": 1201,
+    "stars": 1202,
     "forks": 251,
     "open_issues": 24,
     "topics": [
@@ -30,6 +30,6 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 283,
-    "watchers": 1201
+    "watchers": 1202
   }
 ]

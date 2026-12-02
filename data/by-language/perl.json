@@ -65,7 +65,7 @@
     "url": "https://github.com/owasp-modsecurity/ModSecurity-nginx",
     "description": "ModSecurity v3 Nginx Connector",
     "language": "Perl",
-    "stars": 1866,
+    "stars": 1867,
     "forks": 311,
     "open_issues": 86,
     "topics": [
@@ -86,7 +86,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1450,
-    "watchers": 1866
+    "watchers": 1867
   },
   {
     "org": "owasp-modsecurity",
@@ -96,8 +96,8 @@
     "description": "Set of test cases that can be used to test custom implementations of the SecRules language (ModSecurity rules format).",
     "language": "Perl",
     "stars": 16,
-    "forks": 20,
-    "open_issues": 3,
+    "forks": 21,
+    "open_issues": 4,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-09-29T20:15:58Z",
@@ -172,13 +172,13 @@
     "language": "Perl",
     "stars": 89,
     "forks": 11,
-    "open_issues": 3,
+    "open_issues": 4,
     "topics": [
       "coraza-waf",
       "nginx"
     ],
     "maturity": "production",
-    "pushed_at": "2026-11-27T01:51:50Z",
+    "pushed_at": "2026-12-01T22:58:30Z",
     "created_at": "2022-02-16T03:50:27Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -186,7 +186,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 1006,
+    "size_kb": 1009,
     "watchers": 89
   }
 ]
