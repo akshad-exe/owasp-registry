@@ -39,8 +39,8 @@
     "description": "Creates CycloneDX Software Bill of Materials (SBOM) from Rust (Cargo) projects",
     "language": "Rust",
     "stars": 187,
-    "forks": 72,
-    "open_issues": 50,
+    "forks": 73,
+    "open_issues": 52,
     "topics": [
       "bill-of-materials",
       "bom",

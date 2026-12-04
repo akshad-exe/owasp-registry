@@ -198,9 +198,9 @@
     "url": "https://github.com/CycloneDX/cyclonedx-cli",
     "description": "CycloneDX CLI tool for SBOM analysis, merging, diffs and format conversions.",
     "language": "C#",
-    "stars": 567,
-    "forks": 87,
-    "open_issues": 133,
+    "stars": 568,
+    "forks": 86,
+    "open_issues": 131,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -227,7 +227,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 834,
-    "watchers": 567
+    "watchers": 568
   },
   {
     "org": "CycloneDX",

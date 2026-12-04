@@ -6,7 +6,7 @@
     "url": "https://github.com/owaspsamm/website",
     "description": "The OWASP SAMM Website",
     "language": "HTML",
-    "stars": 15,
+    "stars": 16,
     "forks": 14,
     "open_issues": 12,
     "topics": [
@@ -25,7 +25,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 179865,
-    "watchers": 15
+    "watchers": 16
   },
   {
     "org": "owaspsamm",

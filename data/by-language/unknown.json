@@ -1,14 +1,60 @@
 [
   {
     "org": "OWASP",
+    "repo": "Reusable-Security-Pipelines",
+    "full_name": "OWASP/Reusable-Security-Pipelines",
+    "url": "https://github.com/OWASP/Reusable-Security-Pipelines",
+    "description": null,
+    "language": null,
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-03T19:27:29Z",
+    "created_at": "2026-12-03T19:22:51Z",
+    "archived": false,
+    "license": "MIT",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 2,
+    "watchers": 0
+  },
+  {
+    "org": "OWASP",
+    "repo": "CRA",
+    "full_name": "OWASP/CRA",
+    "url": "https://github.com/OWASP/CRA",
+    "description": "CRA Policy & Templates for Open Source Steward / Open Source Project",
+    "language": null,
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-03T19:12:46Z",
+    "created_at": "2025-08-27T19:10:57Z",
+    "archived": false,
+    "license": "CC-BY-4.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 43,
+    "watchers": 0
+  },
+  {
+    "org": "OWASP",
     "repo": "AISVS",
     "full_name": "OWASP/AISVS",
     "url": "https://github.com/OWASP/AISVS",
     "description": "The AI Security Verification Standard (AISVS) focuses on providing developers, architects, and security professionals with a structured checklist to verify the security of AI-driven applications.",
     "language": null,
-    "stars": 650,
-    "forks": 172,
-    "open_issues": 4,
+    "stars": 655,
+    "forks": 175,
+    "open_issues": 5,
     "topics": [
       "aisecurity"
     ],
@@ -22,7 +68,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 33860,
-    "watchers": 650
+    "watchers": 655
   },
   {
     "org": "OWASP",
@@ -31,7 +77,7 @@
     "url": "https://github.com/OWASP/DevGuide",
     "description": "The OWASP Developer Guide",
     "language": null,
-    "stars": 2196,
+    "stars": 2197,
     "forks": 411,
     "open_issues": 12,
     "topics": [
@@ -48,7 +94,7 @@
     "has_wiki": true,
     "has_projects": false,
     "size_kb": 52554,
-    "watchers": 2196
+    "watchers": 2197
   },
   {
     "org": "OWASP",
@@ -57,8 +103,8 @@
     "url": "https://github.com/OWASP/quantum-security-project",
     "description": null,
     "language": null,
-    "stars": 124,
-    "forks": 38,
+    "stars": 125,
+    "forks": 39,
     "open_issues": 27,
     "topics": [],
     "maturity": "flagship",
@@ -71,7 +117,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 981,
-    "watchers": 124
+    "watchers": 125
   },
   {
     "org": "OWASP",
@@ -172,7 +218,7 @@
     "url": "https://github.com/OWASP/MCP-Security-Testing-Guide",
     "description": "OWASP MCP Security Testing Guide",
     "language": null,
-    "stars": 67,
+    "stars": 69,
     "forks": 31,
     "open_issues": 19,
     "topics": [
@@ -202,7 +248,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1133,
-    "watchers": 67
+    "watchers": 69
   },
   {
     "org": "OWASP",
@@ -211,7 +257,7 @@
     "url": "https://github.com/OWASP/OWASP-Top-10-Neocloud-and-AI-Data-Center-Security-Risks",
     "description": "Top 10 Neocloud and AI Data Center Security Risks",
     "language": null,
-    "stars": 50,
+    "stars": 52,
     "forks": 7,
     "open_issues": 5,
     "topics": [
@@ -228,7 +274,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 10232,
-    "watchers": 50
+    "watchers": 52
   },
   {
     "org": "OWASP",
@@ -1231,29 +1277,6 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 0,
-    "watchers": 0
-  },
-  {
-    "org": "OWASP",
-    "repo": "CRA",
-    "full_name": "OWASP/CRA",
-    "url": "https://github.com/OWASP/CRA",
-    "description": "CRA Policy & Templates for Open Source Steward / Open Source Project",
-    "language": null,
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-01-22T20:53:20Z",
-    "created_at": "2025-08-27T19:10:57Z",
-    "archived": false,
-    "license": "CC-BY-4.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 42,
     "watchers": 0
   },
   {
@@ -2728,7 +2751,7 @@
     "url": "https://github.com/OWASP/user-security-stories",
     "description": "Repo to hold mapping of user-security-stories",
     "language": null,
-    "stars": 120,
+    "stars": 121,
     "forks": 30,
     "open_issues": 3,
     "topics": [],
@@ -2742,7 +2765,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 561,
-    "watchers": 120
+    "watchers": 121
   },
   {
     "org": "OWASP",
@@ -3895,7 +3918,7 @@
       "software-bill-of-materials"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-02T18:39:08Z",
+    "pushed_at": "2026-12-03T03:16:29Z",
     "created_at": "2017-06-04T04:34:48Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -4727,7 +4750,7 @@
     "language": null,
     "stars": 35,
     "forks": 9,
-    "open_issues": 2,
+    "open_issues": 1,
     "topics": [
       "crs",
       "crs-plugin",
@@ -6225,6 +6248,29 @@
   },
   {
     "org": "owasp-oasis",
+    "repo": "keycloak",
+    "full_name": "owasp-oasis/keycloak",
+    "url": "https://github.com/owasp-oasis/keycloak",
+    "description": "Open Source Identity and Access Management For Modern Applications and Services",
+    "language": null,
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 6,
+    "topics": [],
+    "maturity": "incubator",
+    "pushed_at": "2026-12-03T14:50:11Z",
+    "created_at": "2026-11-18T19:22:21Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 579568,
+    "watchers": 0
+  },
+  {
+    "org": "owasp-oasis",
     "repo": "fineract",
     "full_name": "owasp-oasis/fineract",
     "url": "https://github.com/owasp-oasis/fineract",
@@ -6428,29 +6474,6 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 323658,
-    "watchers": 0
-  },
-  {
-    "org": "owasp-oasis",
-    "repo": "keycloak",
-    "full_name": "owasp-oasis/keycloak",
-    "url": "https://github.com/owasp-oasis/keycloak",
-    "description": "Open Source Identity and Access Management For Modern Applications and Services",
-    "language": null,
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "topics": [],
-    "maturity": "incubator",
-    "pushed_at": "2026-11-18T17:40:15Z",
-    "created_at": "2026-11-18T19:22:21Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 630210,
     "watchers": 0
   },
   {

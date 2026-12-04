@@ -1,39 +1,12 @@
 [
   {
     "org": "coreruleset",
-    "repo": "regexp-assemble-syntax",
-    "full_name": "coreruleset/regexp-assemble-syntax",
-    "url": "https://github.com/coreruleset/regexp-assemble-syntax",
-    "description": "A Visual Studio Code extension for working with RegExp-Assemble files",
-    "language": "JavaScript",
-    "stars": 9,
-    "forks": 1,
-    "open_issues": 1,
-    "topics": [
-      "coreruleset",
-      "syntax-highlighting",
-      "vscode-extension"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-02T23:15:56Z",
-    "created_at": "2022-11-03T10:40:19Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 269,
-    "watchers": 9
-  },
-  {
-    "org": "coreruleset",
     "repo": "coreruleset",
     "full_name": "coreruleset/coreruleset",
     "url": "https://github.com/coreruleset/coreruleset",
     "description": "OWASP CRS (Official Repository)",
     "language": "Python",
-    "stars": 3385,
+    "stars": 3386,
     "forks": 481,
     "open_issues": 145,
     "topics": [
@@ -44,7 +17,7 @@
       "waf"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-02T23:04:14Z",
+    "pushed_at": "2026-12-04T02:05:45Z",
     "created_at": "2020-05-13T11:28:52Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -52,8 +25,35 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 17234,
-    "watchers": 3385
+    "size_kb": 17249,
+    "watchers": 3386
+  },
+  {
+    "org": "coreruleset",
+    "repo": "regexp-assemble-syntax",
+    "full_name": "coreruleset/regexp-assemble-syntax",
+    "url": "https://github.com/coreruleset/regexp-assemble-syntax",
+    "description": "A Visual Studio Code extension for working with RegExp-Assemble files",
+    "language": "JavaScript",
+    "stars": 9,
+    "forks": 1,
+    "open_issues": 0,
+    "topics": [
+      "coreruleset",
+      "syntax-highlighting",
+      "vscode-extension"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-03T00:53:49Z",
+    "created_at": "2022-11-03T10:40:19Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 353,
+    "watchers": 9
   },
   {
     "org": "coreruleset",
@@ -454,7 +454,7 @@
     "language": null,
     "stars": 35,
     "forks": 9,
-    "open_issues": 2,
+    "open_issues": 1,
     "topics": [
       "crs",
       "crs-plugin",

@@ -1,14 +1,41 @@
 [
   {
     "org": "DependencyTrack",
+    "repo": "frontend",
+    "full_name": "DependencyTrack/frontend",
+    "url": "https://github.com/DependencyTrack/frontend",
+    "description": "Frontend UI for Dependency-Track",
+    "language": "Vue",
+    "stars": 187,
+    "forks": 284,
+    "open_issues": 216,
+    "topics": [
+      "front-end",
+      "vue",
+      "vuejs"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-03T03:46:38Z",
+    "created_at": "2019-10-23T19:50:03Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 33780,
+    "watchers": 187
+  },
+  {
+    "org": "DependencyTrack",
     "repo": "dependency-track",
     "full_name": "DependencyTrack/dependency-track",
     "url": "https://github.com/DependencyTrack/dependency-track",
     "description": "Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.",
     "language": "Java",
-    "stars": 4567,
-    "forks": 888,
-    "open_issues": 918,
+    "stars": 4575,
+    "forks": 889,
+    "open_issues": 921,
     "topics": [
       "appsec",
       "bill-of-materials",
@@ -40,34 +67,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 144286,
-    "watchers": 4567
-  },
-  {
-    "org": "DependencyTrack",
-    "repo": "frontend",
-    "full_name": "DependencyTrack/frontend",
-    "url": "https://github.com/DependencyTrack/frontend",
-    "description": "Frontend UI for Dependency-Track",
-    "language": "Vue",
-    "stars": 187,
-    "forks": 284,
-    "open_issues": 214,
-    "topics": [
-      "front-end",
-      "vue",
-      "vuejs"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-02T01:24:47Z",
-    "created_at": "2019-10-23T19:50:03Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 33682,
-    "watchers": 187
+    "watchers": 4575
   },
   {
     "org": "DependencyTrack",
@@ -176,7 +176,7 @@
     "url": "https://github.com/DependencyTrack/helm-charts",
     "description": "Helm Charts for Dependency-Track",
     "language": "Go Template",
-    "stars": 86,
+    "stars": 87,
     "forks": 58,
     "open_issues": 19,
     "topics": [],
@@ -190,7 +190,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 800,
-    "watchers": 86
+    "watchers": 87
   },
   {
     "org": "DependencyTrack",

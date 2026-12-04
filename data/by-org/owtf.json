@@ -38,7 +38,7 @@
     "url": "https://github.com/owtf/owtf.github.io",
     "description": null,
     "language": "HTML",
-    "stars": 3,
+    "stars": 4,
     "forks": 1,
     "open_issues": 0,
     "topics": [],
@@ -52,7 +52,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 17677,
-    "watchers": 3
+    "watchers": 4
   },
   {
     "org": "owtf",
@@ -141,7 +141,7 @@
     "url": "https://github.com/owtf/ptp",
     "description": "Pentester's Tools Parser (PTP) provides an unified way to retrieve the information from all (final goal) automated pentesting tools and assign an automated ranking for each finding.",
     "language": "Python",
-    "stars": 32,
+    "stars": 33,
     "forks": 13,
     "open_issues": 0,
     "topics": [
@@ -162,7 +162,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 6256,
-    "watchers": 32
+    "watchers": 33
   },
   {
     "org": "owtf",

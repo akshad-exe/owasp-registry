@@ -6,7 +6,7 @@
     "url": "https://github.com/DependencyTrack/helm-charts",
     "description": "Helm Charts for Dependency-Track",
     "language": "Go Template",
-    "stars": 86,
+    "stars": 87,
     "forks": 58,
     "open_issues": 19,
     "topics": [],
@@ -20,6 +20,6 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 800,
-    "watchers": 86
+    "watchers": 87
   }
 ]

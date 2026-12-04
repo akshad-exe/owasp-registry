@@ -46,7 +46,7 @@
     "description": "OWASP iGoat (Swift) - A Damn Vulnerable Swift Application for iOS",
     "language": "C",
     "stars": 462,
-    "forks": 223,
+    "forks": 225,
     "open_issues": 12,
     "topics": [
       "insecure-data-storage",
