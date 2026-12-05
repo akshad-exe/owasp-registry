@@ -66,7 +66,7 @@
     "url": "https://github.com/OWASP/IoT-Security-Verification-Standard-ISVS",
     "description": "OWASP IoT Security Verification Standard (ISVS)",
     "language": "TeX",
-    "stars": 164,
+    "stars": 165,
     "forks": 51,
     "open_issues": 19,
     "topics": [],
@@ -80,7 +80,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 3095,
-    "watchers": 164
+    "watchers": 165
   },
   {
     "org": "OWASP",

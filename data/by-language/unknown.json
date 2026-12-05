@@ -52,9 +52,9 @@
     "url": "https://github.com/OWASP/AISVS",
     "description": "The AI Security Verification Standard (AISVS) focuses on providing developers, architects, and security professionals with a structured checklist to verify the security of AI-driven applications.",
     "language": null,
-    "stars": 655,
+    "stars": 657,
     "forks": 175,
-    "open_issues": 5,
+    "open_issues": 8,
     "topics": [
       "aisecurity"
     ],
@@ -68,7 +68,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 33860,
-    "watchers": 655
+    "watchers": 657
   },
   {
     "org": "OWASP",
@@ -104,8 +104,8 @@
     "description": null,
     "language": null,
     "stars": 125,
-    "forks": 39,
-    "open_issues": 27,
+    "forks": 40,
+    "open_issues": 28,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-11-24T08:26:37Z",
@@ -306,7 +306,7 @@
     "url": "https://github.com/OWASP/oasis",
     "description": null,
     "language": null,
-    "stars": 20,
+    "stars": 21,
     "forks": 1,
     "open_issues": 0,
     "topics": [],
@@ -320,7 +320,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 299,
-    "watchers": 20
+    "watchers": 21
   },
   {
     "org": "OWASP",
@@ -663,7 +663,7 @@
     "url": "https://github.com/OWASP/OWASP-VWAD",
     "description": ":warning: This repo is no longer in use. Please refer to https://vwad.owasp.org",
     "language": null,
-    "stars": 879,
+    "stars": 880,
     "forks": 221,
     "open_issues": 1,
     "topics": [
@@ -683,7 +683,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 302,
-    "watchers": 879
+    "watchers": 880
   },
   {
     "org": "OWASP",
@@ -4130,7 +4130,7 @@
     "url": "https://github.com/CycloneDX/bom-examples",
     "description": "A repository with examples of CycloneDX BOMs (SBOM, SaaSBOM, OBOM, VEX, etc)",
     "language": null,
-    "stars": 253,
+    "stars": 254,
     "forks": 85,
     "open_issues": 20,
     "topics": [
@@ -4156,7 +4156,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 2268,
-    "watchers": 253
+    "watchers": 254
   },
   {
     "org": "CycloneDX",
@@ -4716,6 +4716,33 @@
   },
   {
     "org": "coreruleset",
+    "repo": "template-plugin",
+    "full_name": "coreruleset/template-plugin",
+    "url": "https://github.com/coreruleset/template-plugin",
+    "description": "Example plugin template to be used together with the OWASP CRS",
+    "language": null,
+    "stars": 0,
+    "forks": 6,
+    "open_issues": 0,
+    "topics": [
+      "crs",
+      "owasp",
+      "plugin"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-04T19:26:32Z",
+    "created_at": "2021-03-15T16:35:30Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 52,
+    "watchers": 0
+  },
+  {
+    "org": "coreruleset",
     "repo": "nextcloud-rule-exclusions-plugin",
     "full_name": "coreruleset/nextcloud-rule-exclusions-plugin",
     "url": "https://github.com/coreruleset/nextcloud-rule-exclusions-plugin",
@@ -4750,7 +4777,7 @@
     "language": null,
     "stars": 35,
     "forks": 9,
-    "open_issues": 1,
+    "open_issues": 0,
     "topics": [
       "crs",
       "crs-plugin",
@@ -5014,7 +5041,7 @@
     "language": null,
     "stars": 2,
     "forks": 5,
-    "open_issues": 1,
+    "open_issues": 2,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-09-14T22:20:50Z",
@@ -5027,33 +5054,6 @@
     "has_projects": true,
     "size_kb": 40,
     "watchers": 2
-  },
-  {
-    "org": "coreruleset",
-    "repo": "template-plugin",
-    "full_name": "coreruleset/template-plugin",
-    "url": "https://github.com/coreruleset/template-plugin",
-    "description": "Example plugin template to be used together with the OWASP CRS",
-    "language": null,
-    "stars": 0,
-    "forks": 6,
-    "open_issues": 0,
-    "topics": [
-      "crs",
-      "owasp",
-      "plugin"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-09-13T19:41:15Z",
-    "created_at": "2021-03-15T16:35:30Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 50,
-    "watchers": 0
   },
   {
     "org": "coreruleset",
@@ -6644,7 +6644,7 @@
     "url": "https://github.com/owasp-oasis/project-overview",
     "description": "General project information.",
     "language": null,
-    "stars": 33,
+    "stars": 34,
     "forks": 4,
     "open_issues": 1,
     "topics": [],
@@ -6658,6 +6658,6 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 394,
-    "watchers": 33
+    "watchers": 34
   }
 ]

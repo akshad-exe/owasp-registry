@@ -828,7 +828,7 @@
     "url": "https://github.com/OWASP/glue",
     "description": "Application Security Automation",
     "language": "Ruby",
-    "stars": 528,
+    "stars": 529,
     "forks": 109,
     "open_issues": 73,
     "topics": [
@@ -847,7 +847,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 8923,
-    "watchers": 528
+    "watchers": 529
   },
   {
     "org": "OWASP",

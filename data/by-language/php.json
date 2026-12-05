@@ -103,7 +103,7 @@
     "description": "OWASP Vulnerable Web Application Project https://github.com/hummingbirdscyber ",
     "language": "PHP",
     "stars": 425,
-    "forks": 522,
+    "forks": 523,
     "open_issues": 11,
     "topics": [
       "command-execution",
@@ -272,7 +272,7 @@
       "vex"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-04T00:35:07Z",
+    "pushed_at": "2026-12-04T06:35:27Z",
     "created_at": "2021-09-12T10:00:04Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -403,8 +403,8 @@
     "description": "Vulnerable Application written in PHP",
     "language": "PHP",
     "stars": 11,
-    "forks": 35,
-    "open_issues": 15,
+    "forks": 36,
+    "open_issues": 16,
     "topics": [
       "apache",
       "appsec",

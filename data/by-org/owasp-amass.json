@@ -1,6 +1,43 @@
 [
   {
     "org": "owasp-amass",
+    "repo": "amass",
+    "full_name": "owasp-amass/amass",
+    "url": "https://github.com/owasp-amass/amass",
+    "description": "In-depth attack surface mapping and asset discovery",
+    "language": "Go",
+    "stars": 15596,
+    "forks": 2226,
+    "open_issues": 269,
+    "topics": [
+      "attack-surfaces",
+      "dns",
+      "enumeration",
+      "go",
+      "golang",
+      "information-gathering",
+      "maltego",
+      "network-security",
+      "osint",
+      "osint-reconnaissance",
+      "owasp",
+      "recon",
+      "subdomain"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-05T06:22:22Z",
+    "created_at": "2018-07-10T16:05:08Z",
+    "archived": false,
+    "license": "NOASSERTION",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 396385,
+    "watchers": 15596
+  },
+  {
+    "org": "owasp-amass",
     "repo": "docs",
     "full_name": "owasp-amass/docs",
     "url": "https://github.com/owasp-amass/docs",
@@ -26,7 +63,7 @@
       "vulnerability-management"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-04T02:44:53Z",
+    "pushed_at": "2026-12-05T06:20:14Z",
     "created_at": "2024-10-15T00:19:12Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -34,7 +71,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 44925,
+    "size_kb": 44975,
     "watchers": 5
   },
   {
@@ -56,7 +93,7 @@
       "vulnerability-management"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-04T02:44:28Z",
+    "pushed_at": "2026-12-04T14:39:30Z",
     "created_at": "2023-05-09T13:49:01Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -64,7 +101,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 1664,
+    "size_kb": 1681,
     "watchers": 30
   },
   {
@@ -87,45 +124,8 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 723,
+    "size_kb": 728,
     "watchers": 70
-  },
-  {
-    "org": "owasp-amass",
-    "repo": "amass",
-    "full_name": "owasp-amass/amass",
-    "url": "https://github.com/owasp-amass/amass",
-    "description": "In-depth attack surface mapping and asset discovery",
-    "language": "Go",
-    "stars": 15592,
-    "forks": 2224,
-    "open_issues": 266,
-    "topics": [
-      "attack-surfaces",
-      "dns",
-      "enumeration",
-      "go",
-      "golang",
-      "information-gathering",
-      "maltego",
-      "network-security",
-      "osint",
-      "osint-reconnaissance",
-      "owasp",
-      "recon",
-      "subdomain"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-04T01:52:46Z",
-    "created_at": "2018-07-10T16:05:08Z",
-    "archived": false,
-    "license": "NOASSERTION",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 397557,
-    "watchers": 15592
   },
   {
     "org": "owasp-amass",
@@ -168,7 +168,7 @@
     "url": "https://github.com/owasp-amass/resolve",
     "description": "DNS resolver pools written in Go",
     "language": "Go",
-    "stars": 53,
+    "stars": 54,
     "forks": 15,
     "open_issues": 2,
     "topics": [
@@ -191,7 +191,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 367,
-    "watchers": 53
+    "watchers": 54
   },
   {
     "org": "owasp-amass",

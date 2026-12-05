@@ -6,8 +6,8 @@
     "url": "https://github.com/DefectDojo/django-DefectDojo",
     "description": "Open-Source Unified Vulnerability Management, DevSecOps & ASPM",
     "language": "Python",
-    "stars": 5318,
-    "forks": 2045,
+    "stars": 5326,
+    "forks": 2046,
     "open_issues": 315,
     "topics": [
       "analytics",
@@ -27,7 +27,7 @@
       "vulnerability-management"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-04T01:22:31Z",
+    "pushed_at": "2026-12-05T05:08:50Z",
     "created_at": "2015-02-19T17:53:47Z",
     "archived": false,
     "license": "BSD-3-Clause",
@@ -35,8 +35,38 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 1082559,
-    "watchers": 5318
+    "size_kb": 1082624,
+    "watchers": 5326
+  },
+  {
+    "org": "DefectDojo",
+    "repo": "earlylight",
+    "full_name": "DefectDojo/earlylight",
+    "url": "https://github.com/DefectDojo/earlylight",
+    "description": "Early Light: one open source engine for emerging-vulnerability detectors, from DefectDojo",
+    "language": "Go",
+    "stars": 4,
+    "forks": 1,
+    "open_issues": 1,
+    "topics": [
+      "containers",
+      "defectdojo",
+      "golang",
+      "sarif",
+      "security",
+      "vulnerability-scanner"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-05T03:12:39Z",
+    "created_at": "2026-10-21T17:43:48Z",
+    "archived": false,
+    "license": "BSD-3-Clause",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 3976,
+    "watchers": 4
   },
   {
     "org": "DefectDojo",
@@ -45,7 +75,7 @@
     "url": "https://github.com/DefectDojo/defectdojo-mcp",
     "description": "Official MCP server for DefectDojo open source: connect Claude, Cursor and other AI agents to your findings through the DefectDojo API",
     "language": "Python",
-    "stars": 4,
+    "stars": 5,
     "forks": 0,
     "open_issues": 4,
     "topics": [],
@@ -59,37 +89,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 523,
-    "watchers": 4
-  },
-  {
-    "org": "DefectDojo",
-    "repo": "earlylight",
-    "full_name": "DefectDojo/earlylight",
-    "url": "https://github.com/DefectDojo/earlylight",
-    "description": "Early Light: one open source engine for emerging-vulnerability detectors, from DefectDojo",
-    "language": "Go",
-    "stars": 4,
-    "forks": 1,
-    "open_issues": 0,
-    "topics": [
-      "containers",
-      "defectdojo",
-      "golang",
-      "sarif",
-      "security",
-      "vulnerability-scanner"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-02T16:53:57Z",
-    "created_at": "2026-10-21T17:43:48Z",
-    "archived": false,
-    "license": "BSD-3-Clause",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 3968,
-    "watchers": 4
+    "watchers": 5
   },
   {
     "org": "DefectDojo",

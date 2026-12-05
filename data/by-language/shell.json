@@ -271,7 +271,7 @@
     "url": "https://github.com/CycloneDX/transparency-exchange-api",
     "description": "A standard API specification for exchanging supply chain artifacts and intelligence",
     "language": "Shell",
-    "stars": 123,
+    "stars": 124,
     "forks": 25,
     "open_issues": 62,
     "topics": [
@@ -298,7 +298,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 57466,
-    "watchers": 123
+    "watchers": 124
   },
   {
     "org": "CycloneDX",
@@ -344,6 +344,29 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 89,
+    "watchers": 0
+  },
+  {
+    "org": "coreruleset",
+    "repo": "actions",
+    "full_name": "coreruleset/actions",
+    "url": "https://github.com/coreruleset/actions",
+    "description": "Reusable CRS composite actions",
+    "language": "Shell",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 3,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-04T19:44:03Z",
+    "created_at": "2026-08-16T19:43:07Z",
+    "archived": false,
+    "license": null,
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 76,
     "watchers": 0
   },
   {
@@ -425,29 +448,6 @@
     "has_projects": true,
     "size_kb": 82,
     "watchers": 4
-  },
-  {
-    "org": "coreruleset",
-    "repo": "actions",
-    "full_name": "coreruleset/actions",
-    "url": "https://github.com/coreruleset/actions",
-    "description": "Reusable CRS composite actions",
-    "language": "Shell",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 2,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-08-20T13:42:02Z",
-    "created_at": "2026-08-16T19:43:07Z",
-    "archived": false,
-    "license": null,
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 53,
-    "watchers": 0
   },
   {
     "org": "owtf",
