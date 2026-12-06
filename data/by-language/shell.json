@@ -271,7 +271,7 @@
     "url": "https://github.com/CycloneDX/transparency-exchange-api",
     "description": "A standard API specification for exchanging supply chain artifacts and intelligence",
     "language": "Shell",
-    "stars": 124,
+    "stars": 125,
     "forks": 25,
     "open_issues": 62,
     "topics": [
@@ -298,7 +298,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 57466,
-    "watchers": 124
+    "watchers": 125
   },
   {
     "org": "CycloneDX",
@@ -358,7 +358,7 @@
     "open_issues": 3,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-04T19:44:03Z",
+    "pushed_at": "2026-12-05T14:40:57Z",
     "created_at": "2026-08-16T19:43:07Z",
     "archived": false,
     "license": null,
@@ -366,7 +366,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 76,
+    "size_kb": 83,
     "watchers": 0
   },
   {

@@ -1,6 +1,33 @@
 [
   {
     "org": "DependencyTrack",
+    "repo": "frontend",
+    "full_name": "DependencyTrack/frontend",
+    "url": "https://github.com/DependencyTrack/frontend",
+    "description": "Frontend UI for Dependency-Track",
+    "language": "Vue",
+    "stars": 187,
+    "forks": 284,
+    "open_issues": 218,
+    "topics": [
+      "front-end",
+      "vue",
+      "vuejs"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-05T22:07:44Z",
+    "created_at": "2019-10-23T19:50:03Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 33975,
+    "watchers": 187
+  },
+  {
+    "org": "DependencyTrack",
     "repo": "docs",
     "full_name": "DependencyTrack/docs",
     "url": "https://github.com/DependencyTrack/docs",
@@ -24,41 +51,14 @@
   },
   {
     "org": "DependencyTrack",
-    "repo": "frontend",
-    "full_name": "DependencyTrack/frontend",
-    "url": "https://github.com/DependencyTrack/frontend",
-    "description": "Frontend UI for Dependency-Track",
-    "language": "Vue",
-    "stars": 187,
-    "forks": 284,
-    "open_issues": 217,
-    "topics": [
-      "front-end",
-      "vue",
-      "vuejs"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-04T08:53:30Z",
-    "created_at": "2019-10-23T19:50:03Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 33878,
-    "watchers": 187
-  },
-  {
-    "org": "DependencyTrack",
     "repo": "dependency-track",
     "full_name": "DependencyTrack/dependency-track",
     "url": "https://github.com/DependencyTrack/dependency-track",
     "description": "Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.",
     "language": "Java",
-    "stars": 4583,
+    "stars": 4584,
     "forks": 887,
-    "open_issues": 934,
+    "open_issues": 935,
     "topics": [
       "appsec",
       "bill-of-materials",
@@ -90,7 +90,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 144278,
-    "watchers": 4583
+    "watchers": 4584
   },
   {
     "org": "DependencyTrack",
