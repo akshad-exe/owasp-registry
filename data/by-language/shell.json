@@ -67,7 +67,7 @@
     "description": "OWASP EKS Goat is a deliberately vulnerable EKS cluster environment to explore AWS cloud-native security through hands-on attack and defense labs with walkthrough.",
     "language": "Shell",
     "stars": 54,
-    "forks": 69,
+    "forks": 70,
     "open_issues": 2,
     "topics": [
       "aws-security",
@@ -131,7 +131,7 @@
     "url": "https://github.com/OWASP/www-project-proactive-controls",
     "description": "OWASP Foundation Web Respository",
     "language": "Shell",
-    "stars": 185,
+    "stars": 186,
     "forks": 79,
     "open_issues": 12,
     "topics": [],
@@ -145,7 +145,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 29357,
-    "watchers": 185
+    "watchers": 186
   },
   {
     "org": "OWASP",
@@ -406,8 +406,8 @@
     "description": "Official ModSecurity Docker + Core Rule Set (CRS) images",
     "language": "Shell",
     "stars": 463,
-    "forks": 93,
-    "open_issues": 6,
+    "forks": 94,
+    "open_issues": 7,
     "topics": [
       "core-rule-set",
       "docker",

@@ -75,9 +75,9 @@
     "url": "https://github.com/OWASP/AISVS",
     "description": "The AI Security Verification Standard (AISVS) focuses on providing developers, architects, and security professionals with a structured checklist to verify the security of AI-driven applications.",
     "language": null,
-    "stars": 658,
-    "forks": 176,
-    "open_issues": 9,
+    "stars": 659,
+    "forks": 177,
+    "open_issues": 14,
     "topics": [
       "aisecurity"
     ],
@@ -91,7 +91,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 33860,
-    "watchers": 658
+    "watchers": 659
   },
   {
     "org": "OWASP",
@@ -127,8 +127,8 @@
     "description": null,
     "language": null,
     "stars": 125,
-    "forks": 40,
-    "open_issues": 28,
+    "forks": 41,
+    "open_issues": 29,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-11-24T08:26:37Z",
@@ -241,9 +241,9 @@
     "url": "https://github.com/OWASP/MCP-Security-Testing-Guide",
     "description": "OWASP MCP Security Testing Guide",
     "language": null,
-    "stars": 69,
+    "stars": 70,
     "forks": 31,
-    "open_issues": 19,
+    "open_issues": 20,
     "topics": [
       "mcp",
       "mcp-apps",
@@ -271,7 +271,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1133,
-    "watchers": 69
+    "watchers": 70
   },
   {
     "org": "OWASP",
@@ -280,7 +280,7 @@
     "url": "https://github.com/OWASP/OWASP-Top-10-Neocloud-and-AI-Data-Center-Security-Risks",
     "description": "Top 10 Neocloud and AI Data Center Security Risks",
     "language": null,
-    "stars": 52,
+    "stars": 53,
     "forks": 7,
     "open_issues": 5,
     "topics": [
@@ -297,7 +297,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 10232,
-    "watchers": 52
+    "watchers": 53
   },
   {
     "org": "OWASP",
@@ -4657,7 +4657,7 @@
       "visibility"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-02T06:23:06Z",
+    "pushed_at": "2026-12-07T01:38:34Z",
     "created_at": "2024-02-20T17:20:36Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -4665,7 +4665,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 7639,
+    "size_kb": 7655,
     "watchers": 55
   },
   {
@@ -4739,6 +4739,33 @@
   },
   {
     "org": "coreruleset",
+    "repo": "nextcloud-rule-exclusions-plugin",
+    "full_name": "coreruleset/nextcloud-rule-exclusions-plugin",
+    "url": "https://github.com/coreruleset/nextcloud-rule-exclusions-plugin",
+    "description": "Rule exclusion plugin for Nextcloud",
+    "language": null,
+    "stars": 46,
+    "forks": 12,
+    "open_issues": 9,
+    "topics": [
+      "crs",
+      "crs-plugin",
+      "nextcloud"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-06T10:56:54Z",
+    "created_at": "2022-03-05T15:50:42Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 464,
+    "watchers": 46
+  },
+  {
+    "org": "coreruleset",
     "repo": "template-plugin",
     "full_name": "coreruleset/template-plugin",
     "url": "https://github.com/coreruleset/template-plugin",
@@ -4763,33 +4790,6 @@
     "has_projects": false,
     "size_kb": 52,
     "watchers": 0
-  },
-  {
-    "org": "coreruleset",
-    "repo": "nextcloud-rule-exclusions-plugin",
-    "full_name": "coreruleset/nextcloud-rule-exclusions-plugin",
-    "url": "https://github.com/coreruleset/nextcloud-rule-exclusions-plugin",
-    "description": "Rule exclusion plugin for Nextcloud",
-    "language": null,
-    "stars": 46,
-    "forks": 12,
-    "open_issues": 10,
-    "topics": [
-      "crs",
-      "crs-plugin",
-      "nextcloud"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-24T09:36:37Z",
-    "created_at": "2022-03-05T15:50:42Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 462,
-    "watchers": 46
   },
   {
     "org": "coreruleset",
@@ -6057,29 +6057,6 @@
     "has_projects": true,
     "size_kb": 25,
     "watchers": 11
-  },
-  {
-    "org": "SasanLabs",
-    "repo": "Owasp-VulnerableApp-Website",
-    "full_name": "SasanLabs/Owasp-VulnerableApp-Website",
-    "url": "https://github.com/SasanLabs/Owasp-VulnerableApp-Website",
-    "description": "Owasp VulnerableApp Website",
-    "language": null,
-    "stars": 3,
-    "forks": 1,
-    "open_issues": 1,
-    "topics": [],
-    "maturity": "production",
-    "pushed_at": "2026-11-15T04:40:17Z",
-    "created_at": "2026-11-15T04:40:15Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 5,
-    "watchers": 3
   },
   {
     "org": "SasanLabs",

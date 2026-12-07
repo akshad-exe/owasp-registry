@@ -132,8 +132,8 @@
     "url": "https://github.com/OWASP/crAPI",
     "description": "completely ridiculous API (crAPI)",
     "language": "Java",
-    "stars": 1661,
-    "forks": 699,
+    "stars": 1663,
+    "forks": 700,
     "open_issues": 37,
     "topics": [
       "api",
@@ -151,7 +151,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 9527,
-    "watchers": 1661
+    "watchers": 1663
   },
   {
     "org": "OWASP",
@@ -938,9 +938,9 @@
     "url": "https://github.com/DependencyTrack/dependency-track",
     "description": "Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.",
     "language": "Java",
-    "stars": 4584,
-    "forks": 887,
-    "open_issues": 935,
+    "stars": 4589,
+    "forks": 889,
+    "open_issues": 928,
     "topics": [
       "appsec",
       "bill-of-materials",
@@ -963,7 +963,7 @@
       "vulnerability-detection"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-04T08:08:25Z",
+    "pushed_at": "2026-12-07T09:20:44Z",
     "created_at": "2013-07-16T19:16:43Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -971,8 +971,8 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 144278,
-    "watchers": 4584
+    "size_kb": 144367,
+    "watchers": 4589
   },
   {
     "org": "DependencyTrack",
@@ -1159,8 +1159,8 @@
     "description": "ZAP Add-ons",
     "language": "Java",
     "stars": 959,
-    "forks": 828,
-    "open_issues": 96,
+    "forks": 827,
+    "open_issues": 95,
     "topics": [
       "appsec",
       "dast",
@@ -1172,7 +1172,7 @@
       "zaproxy"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-04T18:27:56Z",
+    "pushed_at": "2026-12-07T10:15:06Z",
     "created_at": "2015-05-07T09:17:13Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -1190,9 +1190,9 @@
     "url": "https://github.com/zaproxy/zaproxy",
     "description": "The ZAP by Checkmarx Core project",
     "language": "Java",
-    "stars": 16381,
-    "forks": 2748,
-    "open_issues": 891,
+    "stars": 16388,
+    "forks": 2749,
+    "open_issues": 893,
     "topics": [
       "appsec",
       "dast",
@@ -1205,7 +1205,7 @@
       "zaproxy"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-04T10:39:54Z",
+    "pushed_at": "2026-12-07T10:00:35Z",
     "created_at": "2015-06-03T16:55:01Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -1214,7 +1214,7 @@
     "has_wiki": true,
     "has_projects": false,
     "size_kb": 202711,
-    "watchers": 16381
+    "watchers": 16388
   },
   {
     "org": "zaproxy",
@@ -1519,7 +1519,7 @@
     "language": "Java",
     "stars": 486,
     "forks": 841,
-    "open_issues": 119,
+    "open_issues": 118,
     "topics": [
       "appsec",
       "benchmark",
@@ -1541,7 +1541,7 @@
       "zaproxy"
     ],
     "maturity": "production",
-    "pushed_at": "2026-12-06T09:43:11Z",
+    "pushed_at": "2026-12-07T09:36:09Z",
     "created_at": "2019-09-07T06:49:05Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -1549,7 +1549,7 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 162667,
+    "size_kb": 162828,
     "watchers": 486
   },
   {

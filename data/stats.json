@@ -1,8 +1,8 @@
 {
   "total_orgs": 18,
   "total_repos": 1876,
-  "total_stars": 237087,
-  "languages": 40,
+  "total_stars": 237250,
+  "languages": 41,
   "by_maturity": {
     "flagship": 11,
     "foundation": 1,
@@ -16,7 +16,7 @@
     },
     {
       "lang": "Unknown",
-      "count": 283
+      "count": 282
     },
     {
       "lang": "Python",
@@ -51,5 +51,5 @@
       "count": 20
     }
   ],
-  "fetched_at": "2026-12-06T09:43:53.704Z"
+  "fetched_at": "2026-12-07T10:50:28.042Z"
 }
