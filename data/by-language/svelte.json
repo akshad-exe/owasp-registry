@@ -6,7 +6,7 @@
     "url": "https://github.com/OWASP/www-project-dungeons-and-daemons",
     "description": "This repository contains OWASP Dungeons & Daemons a collection of security games. It's purpose is to promote security awareness and practices.",
     "language": "Svelte",
-    "stars": 9,
+    "stars": 10,
     "forks": 4,
     "open_issues": 4,
     "topics": [],
@@ -19,7 +19,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 23791,
-    "watchers": 9
+    "size_kb": 23809,
+    "watchers": 10
   }
 ]

@@ -6,7 +6,7 @@
     "url": "https://github.com/OWASP/Android-Security-Masterclass",
     "description": null,
     "language": "Kotlin",
-    "stars": 5,
+    "stars": 6,
     "forks": 1,
     "open_issues": 0,
     "topics": [],
@@ -20,6 +20,6 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 85027,
-    "watchers": 5
+    "watchers": 6
   }
 ]

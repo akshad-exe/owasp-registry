@@ -45,7 +45,7 @@
     "url": "https://github.com/OWASP/iGoat-Swift",
     "description": "OWASP iGoat (Swift) - A Damn Vulnerable Swift Application for iOS",
     "language": "C",
-    "stars": 462,
+    "stars": 463,
     "forks": 225,
     "open_issues": 12,
     "topics": [
@@ -67,7 +67,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 198819,
-    "watchers": 462
+    "watchers": 463
   },
   {
     "org": "OWASP",

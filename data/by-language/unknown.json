@@ -1,6 +1,29 @@
 [
   {
     "org": "OWASP",
+    "repo": "OCSD",
+    "full_name": "OWASP/OCSD",
+    "url": "https://github.com/OWASP/OCSD",
+    "description": "OWASP Certified Secure-Software Developer",
+    "language": null,
+    "stars": 48,
+    "forks": 18,
+    "open_issues": 42,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-07T18:57:27Z",
+    "created_at": "2025-02-25T14:22:24Z",
+    "archived": false,
+    "license": "CC-BY-SA-4.0",
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 20594,
+    "watchers": 48
+  },
+  {
+    "org": "OWASP",
     "repo": "Oolong",
     "full_name": "OWASP/Oolong",
     "url": "https://github.com/OWASP/Oolong",
@@ -30,7 +53,7 @@
     "description": null,
     "language": null,
     "stars": 0,
-    "forks": 0,
+    "forks": 1,
     "open_issues": 0,
     "topics": [],
     "maturity": "flagship",
@@ -75,7 +98,7 @@
     "url": "https://github.com/OWASP/AISVS",
     "description": "The AI Security Verification Standard (AISVS) focuses on providing developers, architects, and security professionals with a structured checklist to verify the security of AI-driven applications.",
     "language": null,
-    "stars": 659,
+    "stars": 660,
     "forks": 177,
     "open_issues": 14,
     "topics": [
@@ -91,7 +114,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 33860,
-    "watchers": 659
+    "watchers": 660
   },
   {
     "org": "OWASP",
@@ -100,8 +123,8 @@
     "url": "https://github.com/OWASP/DevGuide",
     "description": "The OWASP Developer Guide",
     "language": null,
-    "stars": 2197,
-    "forks": 411,
+    "stars": 2199,
+    "forks": 412,
     "open_issues": 12,
     "topics": [
       "owasp",
@@ -117,7 +140,7 @@
     "has_wiki": true,
     "has_projects": false,
     "size_kb": 52554,
-    "watchers": 2197
+    "watchers": 2199
   },
   {
     "org": "OWASP",
@@ -128,7 +151,7 @@
     "language": null,
     "stars": 125,
     "forks": 41,
-    "open_issues": 29,
+    "open_issues": 30,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-11-24T08:26:37Z",
@@ -241,7 +264,7 @@
     "url": "https://github.com/OWASP/MCP-Security-Testing-Guide",
     "description": "OWASP MCP Security Testing Guide",
     "language": null,
-    "stars": 70,
+    "stars": 71,
     "forks": 31,
     "open_issues": 20,
     "topics": [
@@ -271,7 +294,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1133,
-    "watchers": 70
+    "watchers": 71
   },
   {
     "org": "OWASP",
@@ -658,35 +681,12 @@
   },
   {
     "org": "OWASP",
-    "repo": "OCSD",
-    "full_name": "OWASP/OCSD",
-    "url": "https://github.com/OWASP/OCSD",
-    "description": "OWASP Certified Secure-Software Developer",
-    "language": null,
-    "stars": 48,
-    "forks": 18,
-    "open_issues": 42,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-09-24T16:02:00Z",
-    "created_at": "2025-02-25T14:22:24Z",
-    "archived": false,
-    "license": "CC-BY-SA-4.0",
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 20581,
-    "watchers": 48
-  },
-  {
-    "org": "OWASP",
     "repo": "OWASP-VWAD",
     "full_name": "OWASP/OWASP-VWAD",
     "url": "https://github.com/OWASP/OWASP-VWAD",
     "description": ":warning: This repo is no longer in use. Please refer to https://vwad.owasp.org",
     "language": null,
-    "stars": 880,
+    "stars": 881,
     "forks": 221,
     "open_issues": 1,
     "topics": [
@@ -706,7 +706,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 302,
-    "watchers": 880
+    "watchers": 881
   },
   {
     "org": "OWASP",
@@ -4657,7 +4657,7 @@
       "visibility"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-07T01:38:34Z",
+    "pushed_at": "2026-12-08T01:16:31Z",
     "created_at": "2024-02-20T17:20:36Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -4665,7 +4665,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 7655,
+    "size_kb": 7684,
     "watchers": 55
   },
   {
@@ -5702,7 +5702,7 @@
     "open_issues": 0,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-01T13:05:34Z",
+    "pushed_at": "2026-12-07T20:47:14Z",
     "created_at": "2024-01-22T12:25:40Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -5710,7 +5710,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 105,
+    "size_kb": 113,
     "watchers": 2
   },
   {
@@ -6133,6 +6133,29 @@
   },
   {
     "org": "owasp-noir",
+    "repo": "noir-artwork",
+    "full_name": "owasp-noir/noir-artwork",
+    "url": "https://github.com/owasp-noir/noir-artwork",
+    "description": "Artwork for all official Noir swag",
+    "language": null,
+    "stars": 4,
+    "forks": 2,
+    "open_issues": 0,
+    "topics": [],
+    "maturity": "incubator",
+    "pushed_at": "2026-12-08T06:33:45Z",
+    "created_at": "2024-05-12T15:12:46Z",
+    "archived": false,
+    "license": "CC0-1.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 80000,
+    "watchers": 4
+  },
+  {
+    "org": "owasp-noir",
     "repo": ".github",
     "full_name": "owasp-noir/.github",
     "url": "https://github.com/owasp-noir/.github",
@@ -6153,29 +6176,6 @@
     "has_projects": true,
     "size_kb": 38,
     "watchers": 0
-  },
-  {
-    "org": "owasp-noir",
-    "repo": "noir-artwork",
-    "full_name": "owasp-noir/noir-artwork",
-    "url": "https://github.com/owasp-noir/noir-artwork",
-    "description": "Artwork for all official Noir swag",
-    "language": null,
-    "stars": 4,
-    "forks": 2,
-    "open_issues": 0,
-    "topics": [],
-    "maturity": "incubator",
-    "pushed_at": "2026-11-21T07:23:23Z",
-    "created_at": "2024-05-12T15:12:46Z",
-    "archived": false,
-    "license": "CC0-1.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 63391,
-    "watchers": 4
   },
   {
     "org": "GenAI-Security-Project",
