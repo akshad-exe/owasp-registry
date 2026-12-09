@@ -6,9 +6,9 @@
     "url": "https://github.com/DefectDojo/django-DefectDojo",
     "description": "Open-Source Unified Vulnerability Management, DevSecOps & ASPM",
     "language": "Python",
-    "stars": 5367,
-    "forks": 2085,
-    "open_issues": 317,
+    "stars": 5376,
+    "forks": 2087,
+    "open_issues": 319,
     "topics": [
       "analytics",
       "appsec",
@@ -27,7 +27,7 @@
       "vulnerability-management"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-08T05:11:35Z",
+    "pushed_at": "2026-12-09T08:03:09Z",
     "created_at": "2015-02-19T17:53:47Z",
     "archived": false,
     "license": "BSD-3-Clause",
@@ -35,8 +35,8 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 1086979,
-    "watchers": 5367
+    "size_kb": 1087202,
+    "watchers": 5376
   },
   {
     "org": "DefectDojo",

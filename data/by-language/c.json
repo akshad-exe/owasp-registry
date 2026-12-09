@@ -76,7 +76,7 @@
     "url": "https://github.com/OWASP/IoTGoat",
     "description": " IoTGoat is a deliberately insecure firmware created to educate software developers and security professionals with testing commonly found vulnerabilities in IoT devices.",
     "language": "C",
-    "stars": 973,
+    "stars": 974,
     "forks": 155,
     "open_issues": 3,
     "topics": [
@@ -99,7 +99,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 213353,
-    "watchers": 973
+    "watchers": 974
   },
   {
     "org": "OWASP",

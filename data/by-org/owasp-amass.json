@@ -6,9 +6,9 @@
     "url": "https://github.com/owasp-amass/amass",
     "description": "In-depth attack surface mapping and asset discovery",
     "language": "Go",
-    "stars": 15610,
+    "stars": 15616,
     "forks": 2227,
-    "open_issues": 272,
+    "open_issues": 273,
     "topics": [
       "attack-surfaces",
       "dns",
@@ -25,7 +25,7 @@
       "subdomain"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-08T05:00:01Z",
+    "pushed_at": "2026-12-09T05:43:53Z",
     "created_at": "2018-07-10T16:05:08Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -33,8 +33,8 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 398058,
-    "watchers": 15610
+    "size_kb": 397520,
+    "watchers": 15616
   },
   {
     "org": "owasp-amass",

@@ -11,7 +11,7 @@
     "open_issues": 7,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-01T12:51:55Z",
+    "pushed_at": "2026-12-09T13:55:17Z",
     "created_at": "2025-02-05T14:59:52Z",
     "archived": false,
     "license": "CC-BY-SA-4.0",
@@ -29,7 +29,7 @@
     "url": "https://github.com/OWASP/SecureCodingDojo",
     "description": "The Secure Coding Dojo is a platform for delivering secure coding knowledge.",
     "language": "PHP",
-    "stars": 615,
+    "stars": 616,
     "forks": 162,
     "open_issues": 13,
     "topics": [
@@ -47,7 +47,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 384469,
-    "watchers": 615
+    "watchers": 616
   },
   {
     "org": "OWASP",

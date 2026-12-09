@@ -1,6 +1,33 @@
 [
   {
     "org": "OWASP",
+    "repo": "www-project-threat-modeling",
+    "full_name": "OWASP/www-project-threat-modeling",
+    "url": "https://github.com/OWASP/www-project-threat-modeling",
+    "description": "OWASP Foundation Web Respository",
+    "language": "Ruby",
+    "stars": 33,
+    "forks": 23,
+    "open_issues": 2,
+    "topics": [
+      "owasp",
+      "threat-model",
+      "threat-modeling"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-08T22:30:37Z",
+    "created_at": "2020-02-25T15:59:31Z",
+    "archived": false,
+    "license": null,
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 105,
+    "watchers": 33
+  },
+  {
+    "org": "OWASP",
     "repo": "www-chapter-barcelona",
     "full_name": "OWASP/www-chapter-barcelona",
     "url": "https://github.com/OWASP/www-chapter-barcelona",
@@ -366,33 +393,6 @@
     "has_projects": true,
     "size_kb": 7,
     "watchers": 0
-  },
-  {
-    "org": "OWASP",
-    "repo": "www-project-threat-modeling",
-    "full_name": "OWASP/www-project-threat-modeling",
-    "url": "https://github.com/OWASP/www-project-threat-modeling",
-    "description": "OWASP Foundation Web Respository",
-    "language": "Ruby",
-    "stars": 33,
-    "forks": 23,
-    "open_issues": 3,
-    "topics": [
-      "owasp",
-      "threat-model",
-      "threat-modeling"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-08-18T13:05:57Z",
-    "created_at": "2020-02-25T15:59:31Z",
-    "archived": false,
-    "license": null,
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 104,
-    "watchers": 33
   },
   {
     "org": "OWASP",
@@ -1044,8 +1044,8 @@
     "url": "https://github.com/CycloneDX/cyclonedx-ruby-gem",
     "description": "Creates CycloneDX Software Bill of Materials (SBOM) from Ruby projects",
     "language": "Ruby",
-    "stars": 36,
-    "forks": 21,
+    "stars": 37,
+    "forks": 22,
     "open_issues": 35,
     "topics": [
       "bill-of-materials",
@@ -1076,7 +1076,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 207,
-    "watchers": 36
+    "watchers": 37
   },
   {
     "org": "CycloneDX",

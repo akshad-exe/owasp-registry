@@ -46,8 +46,8 @@
     "url": "https://github.com/DependencyTrack/frontend",
     "description": "Frontend UI for Dependency-Track",
     "language": "Vue",
-    "stars": 187,
-    "forks": 295,
+    "stars": 188,
+    "forks": 306,
     "open_issues": 219,
     "topics": [
       "front-end",
@@ -64,7 +64,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 33975,
-    "watchers": 187
+    "watchers": 188
   },
   {
     "org": "DependencyTrack",

@@ -6,9 +6,9 @@
     "url": "https://github.com/corazawaf/coraza",
     "description": "OWASP Coraza WAF is a golang modsecurity compatible web application firewall library",
     "language": "Go",
-    "stars": 4089,
+    "stars": 4099,
     "forks": 401,
-    "open_issues": 156,
+    "open_issues": 157,
     "topics": [
       "coraza",
       "coraza-waf",
@@ -33,7 +33,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 31821,
-    "watchers": 4089
+    "watchers": 4099
   },
   {
     "org": "corazawaf",
@@ -66,8 +66,8 @@
     "description": null,
     "language": "Go",
     "stars": 10,
-    "forks": 31,
-    "open_issues": 10,
+    "forks": 32,
+    "open_issues": 11,
     "topics": [
       "coraza-waf",
       "documentation",
@@ -93,7 +93,7 @@
     "url": "https://github.com/corazawaf/coraza-caddy",
     "description": "OWASP Coraza middleware for Caddy. It provides Web Application Firewall capabilities",
     "language": "Go",
-    "stars": 709,
+    "stars": 710,
     "forks": 78,
     "open_issues": 11,
     "topics": [
@@ -117,7 +117,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 13451,
-    "watchers": 709
+    "watchers": 710
   },
   {
     "org": "corazawaf",

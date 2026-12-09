@@ -6,7 +6,7 @@
     "url": "https://github.com/OWASP/Xpsd",
     "description": "Reachability triage for vulnerability scans. Feeds scanner findings to an LLM agent that reads your source and decides which CVEs are actually reachable.",
     "language": "Go",
-    "stars": 98,
+    "stars": 99,
     "forks": 11,
     "open_issues": 5,
     "topics": [],
@@ -20,7 +20,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 735,
-    "watchers": 98
+    "watchers": 99
   },
   {
     "org": "OWASP",
@@ -52,9 +52,9 @@
     "url": "https://github.com/OWASP/Go-SCP",
     "description": "Golang Secure Coding Practices guide",
     "language": "Go",
-    "stars": 5301,
+    "stars": 5302,
     "forks": 408,
-    "open_issues": 29,
+    "open_issues": 30,
     "topics": [
       "appsec",
       "golang"
@@ -69,7 +69,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 16506,
-    "watchers": 5301
+    "watchers": 5302
   },
   {
     "org": "CycloneDX",
@@ -78,9 +78,9 @@
     "url": "https://github.com/CycloneDX/sbom-utility",
     "description": "Utility that provides an API platform for validating, querying and managing BOM data",
     "language": "Go",
-    "stars": 174,
+    "stars": 173,
     "forks": 31,
-    "open_issues": 39,
+    "open_issues": 40,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -103,7 +103,7 @@
       "vex"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-06T05:33:15Z",
+    "pushed_at": "2026-12-08T15:37:53Z",
     "created_at": "2023-01-10T04:00:14Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -111,8 +111,8 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 17836,
-    "watchers": 174
+    "size_kb": 17866,
+    "watchers": 173
   },
   {
     "org": "CycloneDX",
@@ -121,7 +121,7 @@
     "url": "https://github.com/CycloneDX/cyclonedx-go",
     "description": "Go library to consume and produce CycloneDX Software Bill of Materials (SBOM)",
     "language": "Go",
-    "stars": 122,
+    "stars": 124,
     "forks": 54,
     "open_issues": 49,
     "topics": [
@@ -147,7 +147,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 1075,
-    "watchers": 122
+    "watchers": 124
   },
   {
     "org": "CycloneDX",
@@ -157,8 +157,8 @@
     "description": "Creates CycloneDX Software Bill of Materials (SBOM) from Go modules",
     "language": "Go",
     "stars": 196,
-    "forks": 43,
-    "open_issues": 58,
+    "forks": 44,
+    "open_issues": 59,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -322,9 +322,9 @@
     "url": "https://github.com/owasp-amass/amass",
     "description": "In-depth attack surface mapping and asset discovery",
     "language": "Go",
-    "stars": 15610,
+    "stars": 15616,
     "forks": 2227,
-    "open_issues": 272,
+    "open_issues": 273,
     "topics": [
       "attack-surfaces",
       "dns",
@@ -341,7 +341,7 @@
       "subdomain"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-08T05:00:01Z",
+    "pushed_at": "2026-12-09T05:43:53Z",
     "created_at": "2018-07-10T16:05:08Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -349,8 +349,8 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 398058,
-    "watchers": 15610
+    "size_kb": 397520,
+    "watchers": 15616
   },
   {
     "org": "owasp-amass",
@@ -697,9 +697,9 @@
     "url": "https://github.com/corazawaf/coraza",
     "description": "OWASP Coraza WAF is a golang modsecurity compatible web application firewall library",
     "language": "Go",
-    "stars": 4089,
+    "stars": 4099,
     "forks": 401,
-    "open_issues": 156,
+    "open_issues": 157,
     "topics": [
       "coraza",
       "coraza-waf",
@@ -724,7 +724,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 31821,
-    "watchers": 4089
+    "watchers": 4099
   },
   {
     "org": "corazawaf",
@@ -734,8 +734,8 @@
     "description": null,
     "language": "Go",
     "stars": 10,
-    "forks": 31,
-    "open_issues": 10,
+    "forks": 32,
+    "open_issues": 11,
     "topics": [
       "coraza-waf",
       "documentation",
@@ -761,7 +761,7 @@
     "url": "https://github.com/corazawaf/coraza-caddy",
     "description": "OWASP Coraza middleware for Caddy. It provides Web Application Firewall capabilities",
     "language": "Go",
-    "stars": 709,
+    "stars": 710,
     "forks": 78,
     "open_issues": 11,
     "topics": [
@@ -785,7 +785,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 13451,
-    "watchers": 709
+    "watchers": 710
   },
   {
     "org": "corazawaf",
