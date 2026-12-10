@@ -52,7 +52,7 @@
     "url": "https://github.com/OWASP/Go-SCP",
     "description": "Golang Secure Coding Practices guide",
     "language": "Go",
-    "stars": 5302,
+    "stars": 5304,
     "forks": 408,
     "open_issues": 30,
     "topics": [
@@ -69,7 +69,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 16506,
-    "watchers": 5302
+    "watchers": 5304
   },
   {
     "org": "CycloneDX",
@@ -80,7 +80,7 @@
     "language": "Go",
     "stars": 173,
     "forks": 31,
-    "open_issues": 40,
+    "open_issues": 41,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -103,7 +103,7 @@
       "vex"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-08T15:37:53Z",
+    "pushed_at": "2026-12-10T11:14:33Z",
     "created_at": "2023-01-10T04:00:14Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -111,7 +111,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 17866,
+    "size_kb": 17899,
     "watchers": 173
   },
   {
@@ -246,7 +246,7 @@
     "url": "https://github.com/DefectDojo/earlylight",
     "description": "Early Light: one open source engine for emerging-vulnerability detectors, from DefectDojo",
     "language": "Go",
-    "stars": 4,
+    "stars": 5,
     "forks": 1,
     "open_issues": 1,
     "topics": [
@@ -267,7 +267,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 3976,
-    "watchers": 4
+    "watchers": 5
   },
   {
     "org": "DefectDojo",
@@ -322,9 +322,9 @@
     "url": "https://github.com/owasp-amass/amass",
     "description": "In-depth attack surface mapping and asset discovery",
     "language": "Go",
-    "stars": 15616,
-    "forks": 2227,
-    "open_issues": 273,
+    "stars": 15621,
+    "forks": 2228,
+    "open_issues": 272,
     "topics": [
       "attack-surfaces",
       "dns",
@@ -341,7 +341,7 @@
       "subdomain"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-09T05:43:53Z",
+    "pushed_at": "2026-12-10T16:04:04Z",
     "created_at": "2018-07-10T16:05:08Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -349,8 +349,8 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 397520,
-    "watchers": 15616
+    "size_kb": 398576,
+    "watchers": 15621
   },
   {
     "org": "owasp-amass",
@@ -371,7 +371,7 @@
       "vulnerability-management"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-07T21:55:21Z",
+    "pushed_at": "2026-12-10T05:21:25Z",
     "created_at": "2023-05-09T13:49:01Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -379,7 +379,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 1749,
+    "size_kb": 1775,
     "watchers": 30
   },
   {
@@ -394,7 +394,7 @@
     "open_issues": 1,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-07T04:49:00Z",
+    "pushed_at": "2026-12-09T17:21:45Z",
     "created_at": "2023-05-09T13:44:31Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -402,7 +402,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 734,
+    "size_kb": 741,
     "watchers": 70
   },
   {
@@ -462,6 +462,34 @@
   },
   {
     "org": "coreruleset",
+    "repo": "project-seaweed",
+    "full_name": "coreruleset/project-seaweed",
+    "url": "https://github.com/coreruleset/project-seaweed",
+    "description": "Testing CVEs against CRS",
+    "language": "Go",
+    "stars": 9,
+    "forks": 2,
+    "open_issues": 2,
+    "topics": [
+      "core-rule-set",
+      "cve-scanning",
+      "owasp",
+      "waf"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-10T02:42:02Z",
+    "created_at": "2022-08-29T17:39:27Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 1255,
+    "watchers": 9
+  },
+  {
+    "org": "coreruleset",
     "repo": "ftw-tests-schema",
     "full_name": "coreruleset/ftw-tests-schema",
     "url": "https://github.com/coreruleset/ftw-tests-schema",
@@ -488,34 +516,6 @@
     "has_projects": false,
     "size_kb": 262,
     "watchers": 1
-  },
-  {
-    "org": "coreruleset",
-    "repo": "project-seaweed",
-    "full_name": "coreruleset/project-seaweed",
-    "url": "https://github.com/coreruleset/project-seaweed",
-    "description": "Testing CVEs against CRS",
-    "language": "Go",
-    "stars": 9,
-    "forks": 2,
-    "open_issues": 2,
-    "topics": [
-      "core-rule-set",
-      "cve-scanning",
-      "owasp",
-      "waf"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-30T01:31:13Z",
-    "created_at": "2022-08-29T17:39:27Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 1256,
-    "watchers": 9
   },
   {
     "org": "coreruleset",
@@ -697,7 +697,7 @@
     "url": "https://github.com/corazawaf/coraza",
     "description": "OWASP Coraza WAF is a golang modsecurity compatible web application firewall library",
     "language": "Go",
-    "stars": 4099,
+    "stars": 4100,
     "forks": 401,
     "open_issues": 157,
     "topics": [
@@ -715,7 +715,7 @@
       "web-application-firewall"
     ],
     "maturity": "production",
-    "pushed_at": "2026-12-08T01:30:39Z",
+    "pushed_at": "2026-12-10T02:41:06Z",
     "created_at": "2020-05-27T17:06:51Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -724,7 +724,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 31821,
-    "watchers": 4099
+    "watchers": 4100
   },
   {
     "org": "corazawaf",
@@ -743,7 +743,7 @@
       "website"
     ],
     "maturity": "production",
-    "pushed_at": "2026-12-07T18:48:49Z",
+    "pushed_at": "2026-12-09T21:55:37Z",
     "created_at": "2021-08-23T19:22:58Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -955,7 +955,7 @@
     "language": "Go",
     "stars": 227,
     "forks": 53,
-    "open_issues": 54,
+    "open_issues": 55,
     "topics": [
       "coraza-waf",
       "coreruleset",

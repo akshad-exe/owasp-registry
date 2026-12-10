@@ -13,7 +13,7 @@
       "hacktoberfest"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-09T13:53:44Z",
+    "pushed_at": "2026-12-10T02:25:52Z",
     "created_at": "2022-06-09T04:51:07Z",
     "archived": false,
     "license": "AGPL-3.0",
@@ -21,7 +21,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 17566,
+    "size_kb": 17567,
     "watchers": 13
   },
   {
@@ -348,35 +348,6 @@
   },
   {
     "org": "coreruleset",
-    "repo": "coraza-crs-docker",
-    "full_name": "coreruleset/coraza-crs-docker",
-    "url": "https://github.com/coreruleset/coraza-crs-docker",
-    "description": "Coraza, CRS and Apache/Caddy/Nginx",
-    "language": "Shell",
-    "stars": 16,
-    "forks": 8,
-    "open_issues": 4,
-    "topics": [
-      "apache",
-      "coraza-waf",
-      "nginx",
-      "owasp",
-      "owasp-crs"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-09T05:17:03Z",
-    "created_at": "2024-05-29T13:38:09Z",
-    "archived": false,
-    "license": null,
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": false,
-    "size_kb": 353,
-    "watchers": 16
-  },
-  {
-    "org": "coreruleset",
     "repo": "modsecurity-crs-docker",
     "full_name": "coreruleset/modsecurity-crs-docker",
     "url": "https://github.com/coreruleset/modsecurity-crs-docker",
@@ -392,7 +363,7 @@
       "modsecurity-core-rule-set"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-09T02:12:25Z",
+    "pushed_at": "2026-12-10T15:32:47Z",
     "created_at": "2019-08-09T18:21:00Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -400,8 +371,37 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 1093,
+    "size_kb": 1099,
     "watchers": 463
+  },
+  {
+    "org": "coreruleset",
+    "repo": "coraza-crs-docker",
+    "full_name": "coreruleset/coraza-crs-docker",
+    "url": "https://github.com/coreruleset/coraza-crs-docker",
+    "description": "Coraza, CRS and Apache/Caddy/Nginx",
+    "language": "Shell",
+    "stars": 16,
+    "forks": 8,
+    "open_issues": 2,
+    "topics": [
+      "apache",
+      "coraza-waf",
+      "nginx",
+      "owasp",
+      "owasp-crs"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-09T21:16:49Z",
+    "created_at": "2024-05-29T13:38:09Z",
+    "archived": false,
+    "license": null,
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": false,
+    "size_kb": 374,
+    "watchers": 16
   },
   {
     "org": "coreruleset",

@@ -1,12 +1,35 @@
 [
   {
     "org": "OWASP",
+    "repo": "www-project-hactu8",
+    "full_name": "OWASP/www-project-hactu8",
+    "url": "https://github.com/OWASP/www-project-hactu8",
+    "description": "OWASP Foundation web repository",
+    "language": "Python",
+    "stars": 1,
+    "forks": 2,
+    "open_issues": 18,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-10T14:27:56Z",
+    "created_at": "2025-03-02T22:06:04Z",
+    "archived": false,
+    "license": "NOASSERTION",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 17973,
+    "watchers": 1
+  },
+  {
+    "org": "OWASP",
     "repo": "www-project-agent-memory-guard",
     "full_name": "OWASP/www-project-agent-memory-guard",
     "url": "https://github.com/OWASP/www-project-agent-memory-guard",
     "description": "Runtime defense against memory poisoning in AI agents (OWASP ASI06). Drop-in for LangChain, OpenAI Agents, AutoGen, CrewAI and mem0.",
     "language": "Python",
-    "stars": 216,
+    "stars": 217,
     "forks": 65,
     "open_issues": 25,
     "topics": [
@@ -32,7 +55,7 @@
       "security"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-09T12:39:21Z",
+    "pushed_at": "2026-12-10T12:40:37Z",
     "created_at": "2026-02-16T21:59:18Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -40,8 +63,132 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 4968,
-    "watchers": 216
+    "size_kb": 5001,
+    "watchers": 217
+  },
+  {
+    "org": "OWASP",
+    "repo": "secure-headers-project",
+    "full_name": "OWASP/secure-headers-project",
+    "url": "https://github.com/OWASP/secure-headers-project",
+    "description": "The OWASP Secure Headers Project",
+    "language": "Python",
+    "stars": 227,
+    "forks": 54,
+    "open_issues": 2,
+    "topics": [
+      "appsec",
+      "headers",
+      "http",
+      "owasp",
+      "secure",
+      "security",
+      "web"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-10T09:06:52Z",
+    "created_at": "2019-09-12T20:23:55Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "master",
+    "has_discussions": true,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 320403,
+    "watchers": 227
+  },
+  {
+    "org": "OWASP",
+    "repo": "Nest",
+    "full_name": "OWASP/Nest",
+    "url": "https://github.com/OWASP/Nest",
+    "description": "Your gateway to OWASP. Discover, engage, and help shape the future!",
+    "language": "Python",
+    "stars": 502,
+    "forks": 832,
+    "open_issues": 565,
+    "topics": [
+      "django",
+      "graphql",
+      "gsoc",
+      "gsoc-2027",
+      "gsoc2027",
+      "heroui",
+      "nextjs",
+      "python",
+      "react",
+      "rest",
+      "tailwindcss",
+      "typescript"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-10T07:34:34Z",
+    "created_at": "2024-08-27T21:47:35Z",
+    "archived": false,
+    "license": "MIT",
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 1060733,
+    "watchers": 502
+  },
+  {
+    "org": "OWASP",
+    "repo": "pytm",
+    "full_name": "OWASP/pytm",
+    "url": "https://github.com/OWASP/pytm",
+    "description": "A Pythonic framework for threat modeling",
+    "language": "Python",
+    "stars": 1212,
+    "forks": 243,
+    "open_issues": 20,
+    "topics": [
+      "data-flow-diagram",
+      "dataflow",
+      "dfd",
+      "diagram",
+      "pythonic-framework",
+      "secure-development",
+      "sequence-diagram",
+      "threat-modeling",
+      "threat-modeling-from-code",
+      "threats"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-09T17:03:04Z",
+    "created_at": "2018-05-14T23:16:07Z",
+    "archived": false,
+    "license": "NOASSERTION",
+    "default_branch": "master",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 1753,
+    "watchers": 1212
+  },
+  {
+    "org": "OWASP",
+    "repo": "www-project-threat-model-library",
+    "full_name": "OWASP/www-project-threat-model-library",
+    "url": "https://github.com/OWASP/www-project-threat-model-library",
+    "description": "OWASP Foundation web repository",
+    "language": "Python",
+    "stars": 53,
+    "forks": 18,
+    "open_issues": 11,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-09T16:57:17Z",
+    "created_at": "2025-02-05T14:46:00Z",
+    "archived": false,
+    "license": "MIT",
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 2222,
+    "watchers": 53
   },
   {
     "org": "OWASP",
@@ -122,7 +269,7 @@
     "language": "Python",
     "stars": 9,
     "forks": 15,
-    "open_issues": 28,
+    "open_issues": 29,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-12-08T23:08:45Z",
@@ -143,8 +290,8 @@
     "url": "https://github.com/OWASP/Agentic-Threat-Auditor",
     "description": "OWASP Agentic Threat Auditor (OATA) - Dynamic penetration testing & excessive agency (LLM08) auditing toolkit for multi-hop AI agents across LangChain, CrewAI, AutoGen, and Model Context Protocol (MCP) ecosystems.",
     "language": "Python",
-    "stars": 7,
-    "forks": 6,
+    "stars": 8,
+    "forks": 7,
     "open_issues": 1,
     "topics": [
       "agentic-ai",
@@ -167,43 +314,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 110,
-    "watchers": 7
-  },
-  {
-    "org": "OWASP",
-    "repo": "Nest",
-    "full_name": "OWASP/Nest",
-    "url": "https://github.com/OWASP/Nest",
-    "description": "Your gateway to OWASP. Discover, engage, and help shape the future!",
-    "language": "Python",
-    "stars": 499,
-    "forks": 829,
-    "open_issues": 553,
-    "topics": [
-      "django",
-      "graphql",
-      "gsoc",
-      "gsoc-2027",
-      "gsoc2027",
-      "heroui",
-      "nextjs",
-      "python",
-      "react",
-      "rest",
-      "tailwindcss",
-      "typescript"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-08T20:41:34Z",
-    "created_at": "2024-08-27T21:47:35Z",
-    "archived": false,
-    "license": "MIT",
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 1060471,
-    "watchers": 499
+    "watchers": 8
   },
   {
     "org": "OWASP",
@@ -235,9 +346,9 @@
     "url": "https://github.com/OWASP/DevSecOpsGuideline",
     "description": "The OWASP DevSecOps Guideline can help us to embedding security as a part of the development pipeline.",
     "language": "Python",
-    "stars": 1181,
-    "forks": 303,
-    "open_issues": 15,
+    "stars": 1183,
+    "forks": 304,
+    "open_issues": 17,
     "topics": [
       "devsecops",
       "owasp",
@@ -254,7 +365,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 11028,
-    "watchers": 1181
+    "watchers": 1183
   },
   {
     "org": "OWASP",
@@ -294,7 +405,7 @@
     "url": "https://github.com/OWASP/DockSec",
     "description": "AI-powered Docker security scanner that explains vulnerabilities in plain English. An OWASP Lab Project.",
     "language": "Python",
-    "stars": 515,
+    "stars": 516,
     "forks": 105,
     "open_issues": 26,
     "topics": [
@@ -318,30 +429,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 34158,
-    "watchers": 515
-  },
-  {
-    "org": "OWASP",
-    "repo": "www-project-hactu8",
-    "full_name": "OWASP/www-project-hactu8",
-    "url": "https://github.com/OWASP/www-project-hactu8",
-    "description": "OWASP Foundation web repository",
-    "language": "Python",
-    "stars": 1,
-    "forks": 2,
-    "open_issues": 18,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-08T03:44:10Z",
-    "created_at": "2025-03-02T22:06:04Z",
-    "archived": false,
-    "license": "NOASSERTION",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 17965,
-    "watchers": 1
+    "watchers": 516
   },
   {
     "org": "OWASP",
@@ -350,9 +438,9 @@
     "url": "https://github.com/OWASP/Nettacker",
     "description": "Automated Penetration Testing Framework - Open-Source Vulnerability Scanner - Vulnerability Management",
     "language": "Python",
-    "stars": 5793,
-    "forks": 1282,
-    "open_issues": 369,
+    "stars": 5798,
+    "forks": 1285,
+    "open_issues": 372,
     "topics": [
       "automation",
       "bruteforce",
@@ -385,7 +473,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 10207,
-    "watchers": 5793
+    "watchers": 5798
   },
   {
     "org": "OWASP",
@@ -417,9 +505,9 @@
     "url": "https://github.com/OWASP/legacy2mcp",
     "description": "OWASP legacy2mcp: understand any Python or JS/TS codebase, label every business flow by risk, and turn the flows you approve into a safe, audit-logged MCP server.",
     "language": "Python",
-    "stars": 21,
-    "forks": 27,
-    "open_issues": 89,
+    "stars": 22,
+    "forks": 29,
+    "open_issues": 90,
     "topics": [
       "ai-agents",
       "anthropic",
@@ -452,30 +540,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 5962,
-    "watchers": 21
-  },
-  {
-    "org": "OWASP",
-    "repo": "www-project-threat-model-library",
-    "full_name": "OWASP/www-project-threat-model-library",
-    "url": "https://github.com/OWASP/www-project-threat-model-library",
-    "description": "OWASP Foundation web repository",
-    "language": "Python",
-    "stars": 53,
-    "forks": 18,
-    "open_issues": 11,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-07T00:46:58Z",
-    "created_at": "2025-02-05T14:46:00Z",
-    "archived": false,
-    "license": "MIT",
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 2219,
-    "watchers": 53
+    "watchers": 22
   },
   {
     "org": "OWASP",
@@ -517,7 +582,7 @@
     "url": "https://github.com/OWASP/masvs",
     "description": "The OWASP MASVS (Mobile Application Security Verification Standard) is the industry standard for mobile app security.",
     "language": "Python",
-    "stars": 2494,
+    "stars": 2496,
     "forks": 763,
     "open_issues": 3,
     "topics": [
@@ -548,7 +613,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 114950,
-    "watchers": 2494
+    "watchers": 2496
   },
   {
     "org": "OWASP",
@@ -557,7 +622,7 @@
     "url": "https://github.com/OWASP/mastg",
     "description": "The OWASP Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile app security testing and reverse engineering. It describes technical processes for verifying the OWASP Mobile Security Weakness Enumeration (MASWE) weaknesses, which are in alignment with the OWASP MASVS.",
     "language": "Python",
-    "stars": 13403,
+    "stars": 13405,
     "forks": 2870,
     "open_issues": 260,
     "topics": [
@@ -591,7 +656,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 446248,
-    "watchers": 13403
+    "watchers": 13405
   },
   {
     "org": "OWASP",
@@ -618,44 +683,13 @@
   },
   {
     "org": "OWASP",
-    "repo": "secure-headers-project",
-    "full_name": "OWASP/secure-headers-project",
-    "url": "https://github.com/OWASP/secure-headers-project",
-    "description": "The OWASP Secure Headers Project",
-    "language": "Python",
-    "stars": 227,
-    "forks": 53,
-    "open_issues": 2,
-    "topics": [
-      "appsec",
-      "headers",
-      "http",
-      "owasp",
-      "secure",
-      "security",
-      "web"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-06T00:32:39Z",
-    "created_at": "2019-09-12T20:23:55Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "master",
-    "has_discussions": true,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 320399,
-    "watchers": 227
-  },
-  {
-    "org": "OWASP",
     "repo": "APTS",
     "full_name": "OWASP/APTS",
     "url": "https://github.com/OWASP/APTS",
     "description": "OWASP Autonomous Penetration Testing Standard",
     "language": "Python",
-    "stars": 724,
-    "forks": 91,
+    "stars": 725,
+    "forks": 90,
     "open_issues": 1,
     "topics": [],
     "maturity": "flagship",
@@ -668,7 +702,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1630,
-    "watchers": 724
+    "watchers": 725
   },
   {
     "org": "OWASP",
@@ -731,9 +765,9 @@
     "url": "https://github.com/OWASP/OpenCRE",
     "description": null,
     "language": "Python",
-    "stars": 229,
+    "stars": 230,
     "forks": 188,
-    "open_issues": 224,
+    "open_issues": 226,
     "topics": [
       "security",
       "security-audit",
@@ -749,41 +783,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 58090,
-    "watchers": 229
-  },
-  {
-    "org": "OWASP",
-    "repo": "pytm",
-    "full_name": "OWASP/pytm",
-    "url": "https://github.com/OWASP/pytm",
-    "description": "A Pythonic framework for threat modeling",
-    "language": "Python",
-    "stars": 1211,
-    "forks": 243,
-    "open_issues": 23,
-    "topics": [
-      "data-flow-diagram",
-      "dataflow",
-      "dfd",
-      "diagram",
-      "pythonic-framework",
-      "secure-development",
-      "sequence-diagram",
-      "threat-modeling",
-      "threat-modeling-from-code",
-      "threats"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-24T18:08:34Z",
-    "created_at": "2018-05-14T23:16:07Z",
-    "archived": false,
-    "license": "NOASSERTION",
-    "default_branch": "master",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 1727,
-    "watchers": 1211
+    "watchers": 230
   },
   {
     "org": "OWASP",
@@ -1049,8 +1049,8 @@
     "url": "https://github.com/OWASP/secure-agent-playbook",
     "description": "OWASP Secure Agent Playbook Project",
     "language": "Python",
-    "stars": 258,
-    "forks": 31,
+    "stars": 260,
+    "forks": 32,
     "open_issues": 6,
     "topics": [],
     "maturity": "flagship",
@@ -1063,7 +1063,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1002,
-    "watchers": 258
+    "watchers": 260
   },
   {
     "org": "OWASP",
@@ -1104,7 +1104,7 @@
     "url": "https://github.com/OWASP/www-project-promptme",
     "description": "PromptMe is an educational project that showcases security vulnerabilities in large language models (LLMs) and their web integrations. It includes 10 hands-on challenges inspired by the OWASP LLM Top 10, demonstrating how these vulnerabilities can be discovered and exploited in real-world scenarios.",
     "language": "Python",
-    "stars": 47,
+    "stars": 48,
     "forks": 21,
     "open_issues": 7,
     "topics": [
@@ -1126,7 +1126,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 83716,
-    "watchers": 47
+    "watchers": 48
   },
   {
     "org": "OWASP",
@@ -1158,7 +1158,7 @@
     "url": "https://github.com/OWASP/www-project-top-10-for-large-language-model-applications",
     "description": "OWASP Top 10 for Large Language Model Apps (Part of the GenAI Security Project)",
     "language": "Python",
-    "stars": 1529,
+    "stars": 1533,
     "forks": 384,
     "open_issues": 86,
     "topics": [
@@ -1177,7 +1177,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 384349,
-    "watchers": 1529
+    "watchers": 1533
   },
   {
     "org": "OWASP",
@@ -1209,7 +1209,7 @@
     "url": "https://github.com/OWASP/owasp-istg",
     "description": "The IoT Security Testing Guide (ISTG) provides a comprehensive methodology for penetration tests in the IoT field, offering flexibility to adapt innovations, and developments in the IoT market while still ensuring comparability of test results.",
     "language": "Python",
-    "stars": 149,
+    "stars": 150,
     "forks": 35,
     "open_issues": 21,
     "topics": [
@@ -1236,7 +1236,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1988,
-    "watchers": 149
+    "watchers": 150
   },
   {
     "org": "OWASP",
@@ -1354,7 +1354,7 @@
     "url": "https://github.com/OWASP/www-project-ai-testing-guide",
     "description": "OWASP Foundation web repository",
     "language": "Python",
-    "stars": 868,
+    "stars": 869,
     "forks": 167,
     "open_issues": 21,
     "topics": [],
@@ -1368,7 +1368,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 16228,
-    "watchers": 868
+    "watchers": 869
   },
   {
     "org": "OWASP",
@@ -1766,7 +1766,7 @@
     "url": "https://github.com/OWASP/Python-Honeypot",
     "description": "OWASP Honeypot, Automated Deception Framework.",
     "language": "Python",
-    "stars": 487,
+    "stars": 488,
     "forks": 148,
     "open_issues": 26,
     "topics": [
@@ -1789,7 +1789,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 5195,
-    "watchers": 487
+    "watchers": 488
   },
   {
     "org": "OWASP",
@@ -2032,7 +2032,7 @@
     "description": "This project is about creating and publishing threat model examples.",
     "language": "Python",
     "stars": 434,
-    "forks": 72,
+    "forks": 71,
     "open_issues": 6,
     "topics": [
       "appsec",
@@ -2460,10 +2460,10 @@
     "language": "Python",
     "stars": 1,
     "forks": 25,
-    "open_issues": 15,
+    "open_issues": 13,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-08T18:19:25Z",
+    "pushed_at": "2026-12-10T12:29:15Z",
     "created_at": "2026-04-24T10:21:26Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -2471,7 +2471,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 31885,
+    "size_kb": 32981,
     "watchers": 1
   },
   {
@@ -2481,9 +2481,9 @@
     "url": "https://github.com/DefectDojo/django-DefectDojo",
     "description": "Open-Source Unified Vulnerability Management, DevSecOps & ASPM",
     "language": "Python",
-    "stars": 5376,
-    "forks": 2087,
-    "open_issues": 319,
+    "stars": 5382,
+    "forks": 2090,
+    "open_issues": 320,
     "topics": [
       "analytics",
       "appsec",
@@ -2502,7 +2502,7 @@
       "vulnerability-management"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-09T08:03:09Z",
+    "pushed_at": "2026-12-10T15:41:41Z",
     "created_at": "2015-02-19T17:53:47Z",
     "archived": false,
     "license": "BSD-3-Clause",
@@ -2510,8 +2510,8 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 1087202,
-    "watchers": 5376
+    "size_kb": 1087302,
+    "watchers": 5382
   },
   {
     "org": "DefectDojo",
@@ -2520,12 +2520,12 @@
     "url": "https://github.com/DefectDojo/defectdojo-mcp",
     "description": "Official MCP server for DefectDojo open source: connect Claude, Cursor and other AI agents to your findings through the DefectDojo API",
     "language": "Python",
-    "stars": 5,
+    "stars": 6,
     "forks": 0,
     "open_issues": 4,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-03T05:15:03Z",
+    "pushed_at": "2026-12-10T05:12:04Z",
     "created_at": "2026-10-15T17:37:33Z",
     "archived": false,
     "license": "BSD-3-Clause",
@@ -2534,7 +2534,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 523,
-    "watchers": 5
+    "watchers": 6
   },
   {
     "org": "DefectDojo",
@@ -2869,9 +2869,9 @@
     "url": "https://github.com/coreruleset/coreruleset",
     "description": "OWASP CRS (Official Repository)",
     "language": "Python",
-    "stars": 3396,
+    "stars": 3400,
     "forks": 483,
-    "open_issues": 144,
+    "open_issues": 145,
     "topics": [
       "crs",
       "owasp",
@@ -2880,7 +2880,7 @@
       "waf"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-09T13:04:02Z",
+    "pushed_at": "2026-12-10T16:03:44Z",
     "created_at": "2020-05-13T11:28:52Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -2888,8 +2888,8 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 17348,
-    "watchers": 3396
+    "size_kb": 17365,
+    "watchers": 3400
   },
   {
     "org": "coreruleset",
@@ -3580,7 +3580,7 @@
     "language": "Python",
     "stars": 17,
     "forks": 9,
-    "open_issues": 16,
+    "open_issues": 14,
     "topics": [
       "ai",
       "llm",
@@ -3598,7 +3598,7 @@
       "vulnerableapp"
     ],
     "maturity": "production",
-    "pushed_at": "2026-11-28T00:13:04Z",
+    "pushed_at": "2026-12-09T14:31:55Z",
     "created_at": "2026-02-21T21:03:38Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -3606,7 +3606,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 305,
+    "size_kb": 376,
     "watchers": 17
   },
   {
@@ -3639,8 +3639,8 @@
     "url": "https://github.com/GenAI-Security-Project/agent-control-standard",
     "description": "The open standard for runtime agent control — declarative hooks, policy enforcement, and observability across AI agent frameworks.",
     "language": "Python",
-    "stars": 297,
-    "forks": 100,
+    "stars": 299,
+    "forks": 101,
     "open_issues": 297,
     "topics": [
       "agent-safety",
@@ -3664,7 +3664,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 114757,
-    "watchers": 297
+    "watchers": 299
   },
   {
     "org": "GenAI-Security-Project",
@@ -3673,7 +3673,7 @@
     "url": "https://github.com/GenAI-Security-Project/GenAI-Red-Team-Lab",
     "description": "Provides a collection of sandboxes, exploitation code, and tutorials that exemplifies GenAI Red Teaming exercises. It aims to help security researchers and developers test, probe, and evaluate the safety and security of GenAI-based applications.",
     "language": "Python",
-    "stars": 85,
+    "stars": 86,
     "forks": 55,
     "open_issues": 10,
     "topics": [],
@@ -3687,7 +3687,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 7317,
-    "watchers": 85
+    "watchers": 86
   },
   {
     "org": "GenAI-Security-Project",
@@ -3698,7 +3698,7 @@
     "language": "Python",
     "stars": 32,
     "forks": 26,
-    "open_issues": 19,
+    "open_issues": 18,
     "topics": [
       "agentic-ai",
       "ai-security",
@@ -3756,9 +3756,9 @@
     "url": "https://github.com/GenAI-Security-Project/finbot-ctf",
     "description": null,
     "language": "Python",
-    "stars": 135,
-    "forks": 85,
-    "open_issues": 426,
+    "stars": 136,
+    "forks": 88,
+    "open_issues": 430,
     "topics": [],
     "maturity": "incubator",
     "pushed_at": "2026-11-30T23:35:11Z",
@@ -3770,7 +3770,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 11270,
-    "watchers": 135
+    "watchers": 136
   },
   {
     "org": "GenAI-Security-Project",

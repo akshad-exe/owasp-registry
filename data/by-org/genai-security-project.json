@@ -6,8 +6,8 @@
     "url": "https://github.com/GenAI-Security-Project/agent-control-standard",
     "description": "The open standard for runtime agent control — declarative hooks, policy enforcement, and observability across AI agent frameworks.",
     "language": "Python",
-    "stars": 297,
-    "forks": 100,
+    "stars": 299,
+    "forks": 101,
     "open_issues": 297,
     "topics": [
       "agent-safety",
@@ -31,7 +31,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 114757,
-    "watchers": 297
+    "watchers": 299
   },
   {
     "org": "GenAI-Security-Project",
@@ -40,7 +40,7 @@
     "url": "https://github.com/GenAI-Security-Project/GenAI-Red-Team-Lab",
     "description": "Provides a collection of sandboxes, exploitation code, and tutorials that exemplifies GenAI Red Teaming exercises. It aims to help security researchers and developers test, probe, and evaluate the safety and security of GenAI-based applications.",
     "language": "Python",
-    "stars": 85,
+    "stars": 86,
     "forks": 55,
     "open_issues": 10,
     "topics": [],
@@ -54,7 +54,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 7317,
-    "watchers": 85
+    "watchers": 86
   },
   {
     "org": "GenAI-Security-Project",
@@ -65,7 +65,7 @@
     "language": "Python",
     "stars": 32,
     "forks": 26,
-    "open_issues": 19,
+    "open_issues": 18,
     "topics": [
       "agentic-ai",
       "ai-security",
@@ -158,9 +158,9 @@
     "url": "https://github.com/GenAI-Security-Project/finbot-ctf",
     "description": null,
     "language": "Python",
-    "stars": 135,
-    "forks": 85,
-    "open_issues": 426,
+    "stars": 136,
+    "forks": 88,
+    "open_issues": 430,
     "topics": [],
     "maturity": "incubator",
     "pushed_at": "2026-11-30T23:35:11Z",
@@ -172,7 +172,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 11270,
-    "watchers": 135
+    "watchers": 136
   },
   {
     "org": "GenAI-Security-Project",
@@ -182,8 +182,8 @@
     "description": "OWASP GenAI Security Project translation pipeline: registry, drafts, review, and released PDFs (public content repo — private during build-out)",
     "language": "JavaScript",
     "stars": 2,
-    "forks": 3,
-    "open_issues": 5,
+    "forks": 4,
+    "open_issues": 24,
     "topics": [
       "incubator"
     ],
@@ -321,7 +321,7 @@
     "url": "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10",
     "description": "OWASP Top 10 for Large Language Model Applications",
     "language": "JavaScript",
-    "stars": 195,
+    "stars": 197,
     "forks": 58,
     "open_issues": 67,
     "topics": [],
@@ -335,7 +335,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 12052,
-    "watchers": 195
+    "watchers": 197
   },
   {
     "org": "GenAI-Security-Project",

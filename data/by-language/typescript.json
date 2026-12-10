@@ -1,14 +1,45 @@
 [
   {
     "org": "OWASP",
+    "repo": "DecodeBox",
+    "full_name": "OWASP/DecodeBox",
+    "url": "https://github.com/OWASP/DecodeBox",
+    "description": "Encode. Decode. Identify.",
+    "language": "TypeScript",
+    "stars": 17,
+    "forks": 10,
+    "open_issues": 7,
+    "topics": [
+      "cryptography",
+      "ctf",
+      "decoding",
+      "encoding",
+      "forensics",
+      "owasp",
+      "security"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-10T13:56:24Z",
+    "created_at": "2026-10-18T23:52:08Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 3109,
+    "watchers": 17
+  },
+  {
+    "org": "OWASP",
     "repo": "cve-lite-cli",
     "full_name": "OWASP/cve-lite-cli",
     "url": "https://github.com/OWASP/cve-lite-cli",
     "description": "Fast, developer-friendly dependency vulnerability scanner for JavaScript, TypeScript and Python: local lockfile and requirements scanning, OSV matching, direct vs transitive visibility, --fix, SBOMs, and practical remediation guidance.",
     "language": "TypeScript",
     "stars": 817,
-    "forks": 232,
-    "open_issues": 187,
+    "forks": 231,
+    "open_issues": 192,
     "topics": [
       "appsec",
       "cve",
@@ -32,7 +63,7 @@
       "vulnerability-scanner"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-09T12:35:41Z",
+    "pushed_at": "2026-12-09T22:25:57Z",
     "created_at": "2026-03-27T21:27:59Z",
     "archived": false,
     "license": "MIT",
@@ -40,7 +71,7 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 31137,
+    "size_kb": 31166,
     "watchers": 817
   },
   {
@@ -129,43 +160,12 @@
   },
   {
     "org": "OWASP",
-    "repo": "DecodeBox",
-    "full_name": "OWASP/DecodeBox",
-    "url": "https://github.com/OWASP/DecodeBox",
-    "description": "Encode. Decode. Identify.",
-    "language": "TypeScript",
-    "stars": 16,
-    "forks": 9,
-    "open_issues": 7,
-    "topics": [
-      "cryptography",
-      "ctf",
-      "decoding",
-      "encoding",
-      "forensics",
-      "owasp",
-      "security"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-08T08:45:32Z",
-    "created_at": "2026-10-18T23:52:08Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 3250,
-    "watchers": 16
-  },
-  {
-    "org": "OWASP",
     "repo": "www-project-threatatlas",
     "full_name": "OWASP/www-project-threatatlas",
     "url": "https://github.com/OWASP/www-project-threatatlas",
     "description": "OWASP ThreatAtlas is a collaborative platform for community-driven threat modeling. ",
     "language": "TypeScript",
-    "stars": 124,
+    "stars": 125,
     "forks": 35,
     "open_issues": 4,
     "topics": [],
@@ -179,7 +179,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 2086,
-    "watchers": 124
+    "watchers": 125
   },
   {
     "org": "OWASP",
@@ -188,7 +188,7 @@
     "url": "https://github.com/OWASP/AI-Vulnerabilities-Playground",
     "description": null,
     "language": "TypeScript",
-    "stars": 65,
+    "stars": 66,
     "forks": 20,
     "open_issues": 6,
     "topics": [],
@@ -202,7 +202,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 2726,
-    "watchers": 65
+    "watchers": 66
   },
   {
     "org": "OWASP",
@@ -634,7 +634,7 @@
       "hacktoberfest"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-09T12:18:54Z",
+    "pushed_at": "2026-12-10T12:18:51Z",
     "created_at": "2021-04-29T16:02:21Z",
     "archived": false,
     "license": "MIT",
@@ -642,7 +642,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 11343,
+    "size_kb": 11344,
     "watchers": 4
   },
   {
@@ -654,7 +654,7 @@
     "language": "TypeScript",
     "stars": 334,
     "forks": 181,
-    "open_issues": 13,
+    "open_issues": 10,
     "topics": [
       "capture-the-flag",
       "ctf-platform",
@@ -667,7 +667,7 @@
       "training"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-09T10:13:45Z",
+    "pushed_at": "2026-12-09T21:25:03Z",
     "created_at": "2019-06-10T18:43:55Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -675,7 +675,7 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 13642,
+    "size_kb": 13644,
     "watchers": 334
   },
   {
@@ -685,8 +685,8 @@
     "url": "https://github.com/juice-shop/juice-shop",
     "description": "OWASP Juice Shop: Probably the most modern and sophisticated insecure web application",
     "language": "TypeScript",
-    "stars": 14710,
-    "forks": 21337,
+    "stars": 14724,
+    "forks": 21356,
     "open_issues": 4,
     "topics": [
       "24pullrequests",
@@ -714,7 +714,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 322871,
-    "watchers": 14710
+    "watchers": 14724
   },
   {
     "org": "juice-shop",
@@ -865,7 +865,7 @@
     "open_issues": 3,
     "topics": [],
     "maturity": "production",
-    "pushed_at": "2026-12-07T22:04:54Z",
+    "pushed_at": "2026-12-09T23:39:16Z",
     "created_at": "2021-08-25T02:36:26Z",
     "archived": false,
     "license": "Apache-2.0",

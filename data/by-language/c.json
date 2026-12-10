@@ -77,7 +77,7 @@
     "description": " IoTGoat is a deliberately insecure firmware created to educate software developers and security professionals with testing commonly found vulnerabilities in IoT devices.",
     "language": "C",
     "stars": 974,
-    "forks": 155,
+    "forks": 154,
     "open_issues": 3,
     "topics": [
       "embedded-linux",

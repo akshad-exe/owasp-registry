@@ -6,7 +6,7 @@
     "url": "https://github.com/CycloneDX/cyclonedx-bom-studio",
     "description": "Build, edit, validate, and export CycloneDX BOMs through an intuitive browser-based interface ",
     "language": "Vue",
-    "stars": 31,
+    "stars": 32,
     "forks": 12,
     "open_issues": 23,
     "topics": [
@@ -37,7 +37,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1329,
-    "watchers": 31
+    "watchers": 32
   },
   {
     "org": "DependencyTrack",
@@ -48,14 +48,14 @@
     "language": "Vue",
     "stars": 188,
     "forks": 306,
-    "open_issues": 219,
+    "open_issues": 206,
     "topics": [
       "front-end",
       "vue",
       "vuejs"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-05T22:07:44Z",
+    "pushed_at": "2026-12-10T12:11:34Z",
     "created_at": "2019-10-23T19:50:03Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -63,7 +63,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 33975,
+    "size_kb": 34622,
     "watchers": 188
   },
   {

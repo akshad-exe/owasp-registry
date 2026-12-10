@@ -1,12 +1,38 @@
 [
   {
     "org": "corazawaf",
+    "repo": "coraza-nginx",
+    "full_name": "corazawaf/coraza-nginx",
+    "url": "https://github.com/corazawaf/coraza-nginx",
+    "description": "Coraza NGINX Experimental Connector",
+    "language": "Perl",
+    "stars": 89,
+    "forks": 11,
+    "open_issues": 2,
+    "topics": [
+      "coraza-waf",
+      "nginx"
+    ],
+    "maturity": "production",
+    "pushed_at": "2026-12-10T02:42:17Z",
+    "created_at": "2022-02-16T03:50:27Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 1098,
+    "watchers": 89
+  },
+  {
+    "org": "corazawaf",
     "repo": "coraza",
     "full_name": "corazawaf/coraza",
     "url": "https://github.com/corazawaf/coraza",
     "description": "OWASP Coraza WAF is a golang modsecurity compatible web application firewall library",
     "language": "Go",
-    "stars": 4099,
+    "stars": 4100,
     "forks": 401,
     "open_issues": 157,
     "topics": [
@@ -24,7 +50,7 @@
       "web-application-firewall"
     ],
     "maturity": "production",
-    "pushed_at": "2026-12-08T01:30:39Z",
+    "pushed_at": "2026-12-10T02:41:06Z",
     "created_at": "2020-05-27T17:06:51Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -33,7 +59,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 31821,
-    "watchers": 4099
+    "watchers": 4100
   },
   {
     "org": "corazawaf",
@@ -47,7 +73,7 @@
     "open_issues": 3,
     "topics": [],
     "maturity": "production",
-    "pushed_at": "2026-12-07T22:04:54Z",
+    "pushed_at": "2026-12-09T23:39:16Z",
     "created_at": "2021-08-25T02:36:26Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -75,7 +101,7 @@
       "website"
     ],
     "maturity": "production",
-    "pushed_at": "2026-12-07T18:48:49Z",
+    "pushed_at": "2026-12-09T21:55:37Z",
     "created_at": "2021-08-23T19:22:58Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -202,32 +228,6 @@
     "has_projects": false,
     "size_kb": 630,
     "watchers": 53
-  },
-  {
-    "org": "corazawaf",
-    "repo": "coraza-nginx",
-    "full_name": "corazawaf/coraza-nginx",
-    "url": "https://github.com/corazawaf/coraza-nginx",
-    "description": "Coraza NGINX Experimental Connector",
-    "language": "Perl",
-    "stars": 89,
-    "forks": 11,
-    "open_issues": 2,
-    "topics": [
-      "coraza-waf",
-      "nginx"
-    ],
-    "maturity": "production",
-    "pushed_at": "2026-12-05T03:31:49Z",
-    "created_at": "2022-02-16T03:50:27Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 1098,
-    "watchers": 89
   },
   {
     "org": "corazawaf",
@@ -387,7 +387,7 @@
     "language": "Go",
     "stars": 227,
     "forks": 53,
-    "open_issues": 54,
+    "open_issues": 55,
     "topics": [
       "coraza-waf",
       "coreruleset",
