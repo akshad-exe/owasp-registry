@@ -7,8 +7,8 @@
     "description": "ZAP Add-ons",
     "language": "Java",
     "stars": 961,
-    "forks": 828,
-    "open_issues": 93,
+    "forks": 830,
+    "open_issues": 96,
     "topics": [
       "appsec",
       "dast",
@@ -20,7 +20,7 @@
       "zaproxy"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-10T14:32:52Z",
+    "pushed_at": "2026-12-11T16:59:19Z",
     "created_at": "2015-05-07T09:17:13Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -43,7 +43,7 @@
     "open_issues": 0,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-10T10:43:12Z",
+    "pushed_at": "2026-12-11T12:03:52Z",
     "created_at": "2024-01-22T12:25:40Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -51,7 +51,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 121,
+    "size_kb": 154,
     "watchers": 2
   },
   {
@@ -61,9 +61,9 @@
     "url": "https://github.com/zaproxy/zaproxy",
     "description": "The ZAP by Checkmarx Core project",
     "language": "Java",
-    "stars": 16415,
-    "forks": 2754,
-    "open_issues": 895,
+    "stars": 16420,
+    "forks": 2755,
+    "open_issues": 896,
     "topics": [
       "appsec",
       "dast",
@@ -85,7 +85,7 @@
     "has_wiki": true,
     "has_projects": false,
     "size_kb": 202595,
-    "watchers": 16415
+    "watchers": 16420
   },
   {
     "org": "zaproxy",

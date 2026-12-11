@@ -34,7 +34,7 @@
     "url": "https://github.com/owaspsamm/core",
     "description": "Core model including reused documentation",
     "language": null,
-    "stars": 114,
+    "stars": 115,
     "forks": 45,
     "open_issues": 41,
     "topics": [],
@@ -48,7 +48,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 730,
-    "watchers": 114
+    "watchers": 115
   },
   {
     "org": "owaspsamm",

@@ -29,7 +29,7 @@
     "url": "https://github.com/OWASP-ASI/FinBot-CTF-workstream",
     "description": null,
     "language": null,
-    "stars": 15,
+    "stars": 16,
     "forks": 2,
     "open_issues": 20,
     "topics": [],
@@ -43,6 +43,6 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 415,
-    "watchers": 15
+    "watchers": 16
   }
 ]

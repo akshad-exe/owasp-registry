@@ -80,7 +80,7 @@
     "description": "A deliberately vulnerable web application for learning web application security.",
     "language": "PHP",
     "stars": 168,
-    "forks": 250,
+    "forks": 251,
     "open_issues": 6,
     "topics": [],
     "maturity": "flagship",
@@ -272,7 +272,7 @@
       "vex"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-08T11:41:02Z",
+    "pushed_at": "2026-12-11T08:54:14Z",
     "created_at": "2021-09-12T10:00:04Z",
     "archived": false,
     "license": "Apache-2.0",

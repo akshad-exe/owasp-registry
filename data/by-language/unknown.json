@@ -1,6 +1,52 @@
 [
   {
     "org": "OWASP",
+    "repo": "CTEM-Blueprint",
+    "full_name": "OWASP/CTEM-Blueprint",
+    "url": "https://github.com/OWASP/CTEM-Blueprint",
+    "description": null,
+    "language": null,
+    "stars": 4,
+    "forks": 1,
+    "open_issues": 0,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-11T11:21:25Z",
+    "created_at": "2026-09-23T19:49:49Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "master",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 119,
+    "watchers": 4
+  },
+  {
+    "org": "OWASP",
+    "repo": "Security-Champions",
+    "full_name": "OWASP/Security-Champions",
+    "url": "https://github.com/OWASP/Security-Champions",
+    "description": null,
+    "language": null,
+    "stars": 20,
+    "forks": 7,
+    "open_issues": 8,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-10T19:05:00Z",
+    "created_at": "2024-10-03T17:38:21Z",
+    "archived": false,
+    "license": "CC-BY-SA-4.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 24423,
+    "watchers": 20
+  },
+  {
+    "org": "OWASP",
     "repo": "MCP-Test-Harness",
     "full_name": "OWASP/MCP-Test-Harness",
     "url": "https://github.com/OWASP/MCP-Test-Harness",
@@ -98,9 +144,9 @@
     "url": "https://github.com/OWASP/AISVS",
     "description": "The AI Security Verification Standard (AISVS) focuses on providing developers, architects, and security professionals with a structured checklist to verify the security of AI-driven applications.",
     "language": null,
-    "stars": 662,
+    "stars": 664,
     "forks": 177,
-    "open_issues": 14,
+    "open_issues": 15,
     "topics": [
       "aisecurity"
     ],
@@ -114,7 +160,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 33860,
-    "watchers": 662
+    "watchers": 664
   },
   {
     "org": "OWASP",
@@ -150,7 +196,7 @@
     "description": null,
     "language": null,
     "stars": 125,
-    "forks": 41,
+    "forks": 40,
     "open_issues": 30,
     "topics": [],
     "maturity": "flagship",
@@ -187,29 +233,6 @@
     "has_projects": true,
     "size_kb": 8,
     "watchers": 2
-  },
-  {
-    "org": "OWASP",
-    "repo": "CTEM-Blueprint",
-    "full_name": "OWASP/CTEM-Blueprint",
-    "url": "https://github.com/OWASP/CTEM-Blueprint",
-    "description": null,
-    "language": null,
-    "stars": 4,
-    "forks": 0,
-    "open_issues": 0,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-20T01:57:45Z",
-    "created_at": "2026-09-23T19:49:49Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "master",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 116,
-    "watchers": 4
   },
   {
     "org": "OWASP",
@@ -548,7 +571,7 @@
     "url": "https://github.com/OWASP/Agentic-Vulnerability-Discovery-and-Validation-Harness",
     "description": null,
     "language": null,
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "open_issues": 0,
     "topics": [],
@@ -562,7 +585,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1,
-    "watchers": 0
+    "watchers": 1
   },
   {
     "org": "OWASP",
@@ -909,29 +932,6 @@
   },
   {
     "org": "OWASP",
-    "repo": "Security-Champions",
-    "full_name": "OWASP/Security-Champions",
-    "url": "https://github.com/OWASP/Security-Champions",
-    "description": null,
-    "language": null,
-    "stars": 20,
-    "forks": 7,
-    "open_issues": 8,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-07-26T18:35:01Z",
-    "created_at": "2024-10-03T17:38:21Z",
-    "archived": false,
-    "license": "CC-BY-SA-4.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 24380,
-    "watchers": 20
-  },
-  {
-    "org": "OWASP",
     "repo": "Offensive-Fraud-Prevention-Testing-Framework",
     "full_name": "OWASP/Offensive-Fraud-Prevention-Testing-Framework",
     "url": "https://github.com/OWASP/Offensive-Fraud-Prevention-Testing-Framework",
@@ -1190,7 +1190,7 @@
     "url": "https://github.com/OWASP/Agent-Skills-Security-Standard",
     "description": null,
     "language": null,
-    "stars": 3,
+    "stars": 4,
     "forks": 0,
     "open_issues": 0,
     "topics": [],
@@ -1204,7 +1204,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 5,
-    "watchers": 3
+    "watchers": 4
   },
   {
     "org": "OWASP",
@@ -1236,7 +1236,7 @@
     "url": "https://github.com/OWASP/Vulnerable-AI-Factory",
     "description": null,
     "language": null,
-    "stars": 1,
+    "stars": 2,
     "forks": 1,
     "open_issues": 0,
     "topics": [],
@@ -1250,7 +1250,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1,
-    "watchers": 1
+    "watchers": 2
   },
   {
     "org": "OWASP",
@@ -4657,7 +4657,7 @@
       "visibility"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-09T23:24:34Z",
+    "pushed_at": "2026-12-11T05:20:47Z",
     "created_at": "2024-02-20T17:20:36Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -4665,7 +4665,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 7551,
+    "size_kb": 7571,
     "watchers": 55
   },
   {
@@ -5375,7 +5375,7 @@
     "url": "https://github.com/owaspsamm/core",
     "description": "Core model including reused documentation",
     "language": null,
-    "stars": 114,
+    "stars": 115,
     "forks": 45,
     "open_issues": 41,
     "topics": [],
@@ -5389,7 +5389,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 730,
-    "watchers": 114
+    "watchers": 115
   },
   {
     "org": "owaspsamm",
@@ -5702,7 +5702,7 @@
     "open_issues": 0,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-10T10:43:12Z",
+    "pushed_at": "2026-12-11T12:03:52Z",
     "created_at": "2024-01-22T12:25:40Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -5710,7 +5710,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 121,
+    "size_kb": 154,
     "watchers": 2
   },
   {
@@ -6230,7 +6230,7 @@
     "url": "https://github.com/OWASP-ASI/FinBot-CTF-workstream",
     "description": null,
     "language": null,
-    "stars": 15,
+    "stars": 16,
     "forks": 2,
     "open_issues": 20,
     "topics": [],
@@ -6244,7 +6244,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 415,
-    "watchers": 15
+    "watchers": 16
   },
   {
     "org": "owasp-oasis",
@@ -6645,7 +6645,7 @@
     "description": "General project information.",
     "language": null,
     "stars": 34,
-    "forks": 4,
+    "forks": 3,
     "open_issues": 1,
     "topics": [],
     "maturity": "incubator",

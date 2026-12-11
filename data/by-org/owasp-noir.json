@@ -6,9 +6,9 @@
     "url": "https://github.com/owasp-noir/noir",
     "description": "Hunt every Endpoint in your code, expose Shadow APIs, map the Attack Surface.",
     "language": "Crystal",
-    "stars": 1532,
-    "forks": 206,
-    "open_issues": 1,
+    "stars": 1536,
+    "forks": 207,
+    "open_issues": 7,
     "topics": [
       "api-security",
       "attack-surfaces",
@@ -23,7 +23,7 @@
       "shadow-api"
     ],
     "maturity": "incubator",
-    "pushed_at": "2026-12-10T16:03:06Z",
+    "pushed_at": "2026-12-11T17:15:24Z",
     "created_at": "2022-03-05T14:19:30Z",
     "archived": false,
     "license": "MIT",
@@ -31,8 +31,31 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": false,
-    "size_kb": 200880,
-    "watchers": 1532
+    "size_kb": 202668,
+    "watchers": 1536
+  },
+  {
+    "org": "owasp-noir",
+    "repo": "www-project-noir",
+    "full_name": "owasp-noir/www-project-noir",
+    "url": "https://github.com/owasp-noir/www-project-noir",
+    "description": "OWASP Foundation web repository",
+    "language": "HTML",
+    "stars": 3,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [],
+    "maturity": "incubator",
+    "pushed_at": "2026-12-11T11:37:30Z",
+    "created_at": "2024-06-14T14:46:37Z",
+    "archived": false,
+    "license": "NOASSERTION",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 1114,
+    "watchers": 3
   },
   {
     "org": "owasp-noir",
@@ -116,7 +139,7 @@
     "url": "https://github.com/owasp-noir/alibi",
     "description": "Cross-check the views of your attack surface and find the endpoints that cannot corroborate each other.",
     "language": "Python",
-    "stars": 11,
+    "stars": 12,
     "forks": 0,
     "open_issues": 1,
     "topics": [],
@@ -130,7 +153,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 516,
-    "watchers": 11
+    "watchers": 12
   },
   {
     "org": "owasp-noir",
@@ -177,29 +200,6 @@
     "has_projects": true,
     "size_kb": 38,
     "watchers": 0
-  },
-  {
-    "org": "owasp-noir",
-    "repo": "www-project-noir",
-    "full_name": "owasp-noir/www-project-noir",
-    "url": "https://github.com/owasp-noir/www-project-noir",
-    "description": "OWASP Foundation web repository",
-    "language": "HTML",
-    "stars": 3,
-    "forks": 0,
-    "open_issues": 0,
-    "topics": [],
-    "maturity": "incubator",
-    "pushed_at": "2026-11-26T03:34:52Z",
-    "created_at": "2024-06-14T14:46:37Z",
-    "archived": false,
-    "license": "NOASSERTION",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 1113,
-    "watchers": 3
   },
   {
     "org": "owasp-noir",

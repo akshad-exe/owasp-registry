@@ -8,12 +8,12 @@
     "language": "Shell",
     "stars": 13,
     "forks": 7,
-    "open_issues": 6,
+    "open_issues": 5,
     "topics": [
       "hacktoberfest"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-10T02:25:52Z",
+    "pushed_at": "2026-12-11T04:53:36Z",
     "created_at": "2022-06-09T04:51:07Z",
     "archived": false,
     "license": "AGPL-3.0",
@@ -21,7 +21,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 17567,
+    "size_kb": 17568,
     "watchers": 13
   },
   {
@@ -31,7 +31,7 @@
     "url": "https://github.com/OWASP/D4N155",
     "description": "OWASP D4N155 - Intelligent and dynamic wordlist using OSINT",
     "language": "Shell",
-    "stars": 273,
+    "stars": 272,
     "forks": 50,
     "open_issues": 16,
     "topics": [
@@ -57,7 +57,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 10306,
-    "watchers": 273
+    "watchers": 272
   },
   {
     "org": "OWASP",
@@ -331,8 +331,8 @@
     "description": "Official DefectDojo skills for Claude Code. Query, triage, import and report on DefectDojo Pro vulnerability data. Requires DefectDojo Pro.",
     "language": "Shell",
     "stars": 0,
-    "forks": 0,
-    "open_issues": 2,
+    "forks": 1,
+    "open_issues": 3,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-11-28T23:14:30Z",
@@ -348,12 +348,41 @@
   },
   {
     "org": "coreruleset",
+    "repo": "coraza-crs-docker",
+    "full_name": "coreruleset/coraza-crs-docker",
+    "url": "https://github.com/coreruleset/coraza-crs-docker",
+    "description": "Coraza, CRS and Apache/Caddy/Nginx",
+    "language": "Shell",
+    "stars": 16,
+    "forks": 8,
+    "open_issues": 1,
+    "topics": [
+      "apache",
+      "coraza-waf",
+      "nginx",
+      "owasp",
+      "owasp-crs"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-11T12:01:10Z",
+    "created_at": "2024-05-29T13:38:09Z",
+    "archived": false,
+    "license": null,
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": false,
+    "size_kb": 381,
+    "watchers": 16
+  },
+  {
+    "org": "coreruleset",
     "repo": "modsecurity-crs-docker",
     "full_name": "coreruleset/modsecurity-crs-docker",
     "url": "https://github.com/coreruleset/modsecurity-crs-docker",
     "description": "Official ModSecurity Docker + Core Rule Set (CRS) images",
     "language": "Shell",
-    "stars": 463,
+    "stars": 464,
     "forks": 94,
     "open_issues": 6,
     "topics": [
@@ -372,36 +401,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 1099,
-    "watchers": 463
-  },
-  {
-    "org": "coreruleset",
-    "repo": "coraza-crs-docker",
-    "full_name": "coreruleset/coraza-crs-docker",
-    "url": "https://github.com/coreruleset/coraza-crs-docker",
-    "description": "Coraza, CRS and Apache/Caddy/Nginx",
-    "language": "Shell",
-    "stars": 16,
-    "forks": 8,
-    "open_issues": 2,
-    "topics": [
-      "apache",
-      "coraza-waf",
-      "nginx",
-      "owasp",
-      "owasp-crs"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-09T21:16:49Z",
-    "created_at": "2024-05-29T13:38:09Z",
-    "archived": false,
-    "license": null,
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": false,
-    "size_kb": 374,
-    "watchers": 16
+    "watchers": 464
   },
   {
     "org": "coreruleset",

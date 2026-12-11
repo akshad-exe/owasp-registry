@@ -198,7 +198,7 @@
     "url": "https://github.com/CycloneDX/cyclonedx-cli",
     "description": "CycloneDX CLI tool for SBOM analysis, merging, diffs and format conversions.",
     "language": "C#",
-    "stars": 570,
+    "stars": 571,
     "forks": 87,
     "open_issues": 131,
     "topics": [
@@ -227,7 +227,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 834,
-    "watchers": 570
+    "watchers": 571
   },
   {
     "org": "CycloneDX",
@@ -288,5 +288,28 @@
     "has_projects": false,
     "size_kb": 5130,
     "watchers": 34
+  },
+  {
+    "org": "owasp-oasis",
+    "repo": "rhinosec_threat_snapshot_engine",
+    "full_name": "owasp-oasis/rhinosec_threat_snapshot_engine",
+    "url": "https://github.com/owasp-oasis/rhinosec_threat_snapshot_engine",
+    "description": null,
+    "language": "C#",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [],
+    "maturity": "incubator",
+    "pushed_at": "2026-12-11T10:08:04Z",
+    "created_at": "2026-12-11T09:20:52Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "master",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 90,
+    "watchers": 0
   }
 ]

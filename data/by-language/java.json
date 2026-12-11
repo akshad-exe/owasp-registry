@@ -155,7 +155,7 @@
     "url": "https://github.com/OWASP/crAPI",
     "description": "completely ridiculous API (crAPI)",
     "language": "Java",
-    "stars": 1667,
+    "stars": 1670,
     "forks": 706,
     "open_issues": 38,
     "topics": [
@@ -174,7 +174,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 9527,
-    "watchers": 1667
+    "watchers": 1670
   },
   {
     "org": "OWASP",
@@ -382,7 +382,7 @@
     "description": null,
     "language": "Java",
     "stars": 711,
-    "forks": 174,
+    "forks": 175,
     "open_issues": 10,
     "topics": [],
     "maturity": "flagship",
@@ -938,9 +938,9 @@
     "url": "https://github.com/DependencyTrack/dependency-track",
     "description": "Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.",
     "language": "Java",
-    "stars": 4606,
-    "forks": 894,
-    "open_issues": 922,
+    "stars": 4611,
+    "forks": 895,
+    "open_issues": 928,
     "topics": [
       "appsec",
       "bill-of-materials",
@@ -963,7 +963,7 @@
       "vulnerability-detection"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-10T11:48:41Z",
+    "pushed_at": "2026-12-11T17:04:28Z",
     "created_at": "2013-07-16T19:16:43Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -971,8 +971,8 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 144607,
-    "watchers": 4606
+    "size_kb": 144603,
+    "watchers": 4611
   },
   {
     "org": "DependencyTrack",
@@ -1159,8 +1159,8 @@
     "description": "ZAP Add-ons",
     "language": "Java",
     "stars": 961,
-    "forks": 828,
-    "open_issues": 93,
+    "forks": 830,
+    "open_issues": 96,
     "topics": [
       "appsec",
       "dast",
@@ -1172,7 +1172,7 @@
       "zaproxy"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-10T14:32:52Z",
+    "pushed_at": "2026-12-11T16:59:19Z",
     "created_at": "2015-05-07T09:17:13Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -1190,9 +1190,9 @@
     "url": "https://github.com/zaproxy/zaproxy",
     "description": "The ZAP by Checkmarx Core project",
     "language": "Java",
-    "stars": 16415,
-    "forks": 2754,
-    "open_issues": 895,
+    "stars": 16420,
+    "forks": 2755,
+    "open_issues": 896,
     "topics": [
       "appsec",
       "dast",
@@ -1214,7 +1214,7 @@
     "has_wiki": true,
     "has_projects": false,
     "size_kb": 202595,
-    "watchers": 16415
+    "watchers": 16420
   },
   {
     "org": "zaproxy",
@@ -1518,8 +1518,8 @@
     "description": "OWASP VulnerableApp Project: Break it. Scan it. Reproduce it. Benchmark against it. Improve it.",
     "language": "Java",
     "stars": 486,
-    "forks": 856,
-    "open_issues": 127,
+    "forks": 857,
+    "open_issues": 128,
     "topics": [
       "appsec",
       "benchmark",
@@ -1541,7 +1541,7 @@
       "zaproxy"
     ],
     "maturity": "production",
-    "pushed_at": "2026-12-10T14:54:36Z",
+    "pushed_at": "2026-12-11T17:00:02Z",
     "created_at": "2019-09-07T06:49:05Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -1549,7 +1549,7 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 163166,
+    "size_kb": 163335,
     "watchers": 486
   },
   {

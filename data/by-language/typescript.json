@@ -1,37 +1,6 @@
 [
   {
     "org": "OWASP",
-    "repo": "DecodeBox",
-    "full_name": "OWASP/DecodeBox",
-    "url": "https://github.com/OWASP/DecodeBox",
-    "description": "Encode. Decode. Identify.",
-    "language": "TypeScript",
-    "stars": 17,
-    "forks": 10,
-    "open_issues": 7,
-    "topics": [
-      "cryptography",
-      "ctf",
-      "decoding",
-      "encoding",
-      "forensics",
-      "owasp",
-      "security"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-10T13:56:24Z",
-    "created_at": "2026-10-18T23:52:08Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 3109,
-    "watchers": 17
-  },
-  {
-    "org": "OWASP",
     "repo": "cve-lite-cli",
     "full_name": "OWASP/cve-lite-cli",
     "url": "https://github.com/OWASP/cve-lite-cli",
@@ -39,7 +8,7 @@
     "language": "TypeScript",
     "stars": 817,
     "forks": 231,
-    "open_issues": 192,
+    "open_issues": 178,
     "topics": [
       "appsec",
       "cve",
@@ -63,7 +32,7 @@
       "vulnerability-scanner"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-09T22:25:57Z",
+    "pushed_at": "2026-12-11T15:03:31Z",
     "created_at": "2026-03-27T21:27:59Z",
     "archived": false,
     "license": "MIT",
@@ -71,8 +40,38 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 31166,
+    "size_kb": 31213,
     "watchers": 817
+  },
+  {
+    "org": "OWASP",
+    "repo": "DecodeBox",
+    "full_name": "OWASP/DecodeBox",
+    "url": "https://github.com/OWASP/DecodeBox",
+    "description": "Encode. Decode. Identify.",
+    "language": "TypeScript",
+    "stars": 18,
+    "forks": 11,
+    "open_issues": 6,
+    "topics": [
+      "ctf",
+      "decoding",
+      "encoding",
+      "forensics",
+      "owasp",
+      "security"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-11T12:46:42Z",
+    "created_at": "2026-10-18T23:52:08Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 2874,
+    "watchers": 18
   },
   {
     "org": "OWASP",
@@ -81,9 +80,9 @@
     "url": "https://github.com/OWASP/owasp-ctf-in-a-box",
     "description": "Self-hosted OWASP CTF kit: one box, one free GitHub org, no cloud dependencies",
     "language": "TypeScript",
-    "stars": 29,
-    "forks": 33,
-    "open_issues": 36,
+    "stars": 30,
+    "forks": 34,
+    "open_issues": 39,
     "topics": [
       "capture-the-flag",
       "ctf",
@@ -94,7 +93,7 @@
       "self-hosted"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-09T00:02:40Z",
+    "pushed_at": "2026-12-11T00:04:24Z",
     "created_at": "2026-08-14T00:55:46Z",
     "archived": false,
     "license": "MIT",
@@ -102,8 +101,8 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 17207,
-    "watchers": 29
+    "size_kb": 17271,
+    "watchers": 30
   },
   {
     "org": "OWASP",
@@ -335,7 +334,7 @@
     "url": "https://github.com/OWASP/RiskAssessmentFramework",
     "description": "The Secure Coding Framework ",
     "language": "TypeScript",
-    "stars": 274,
+    "stars": 273,
     "forks": 108,
     "open_issues": 14,
     "topics": [
@@ -354,7 +353,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 21841,
-    "watchers": 274
+    "watchers": 273
   },
   {
     "org": "CycloneDX",
@@ -634,7 +633,7 @@
       "hacktoberfest"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-10T12:18:51Z",
+    "pushed_at": "2026-12-11T12:17:11Z",
     "created_at": "2021-04-29T16:02:21Z",
     "archived": false,
     "license": "MIT",
@@ -642,7 +641,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 11344,
+    "size_kb": 11346,
     "watchers": 4
   },
   {
@@ -685,9 +684,9 @@
     "url": "https://github.com/juice-shop/juice-shop",
     "description": "OWASP Juice Shop: Probably the most modern and sophisticated insecure web application",
     "language": "TypeScript",
-    "stars": 14724,
-    "forks": 21356,
-    "open_issues": 4,
+    "stars": 14741,
+    "forks": 21365,
+    "open_issues": 5,
     "topics": [
       "24pullrequests",
       "application-security",
@@ -714,7 +713,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 322871,
-    "watchers": 14724
+    "watchers": 14741
   },
   {
     "org": "juice-shop",
@@ -865,7 +864,7 @@
     "open_issues": 3,
     "topics": [],
     "maturity": "production",
-    "pushed_at": "2026-12-09T23:39:16Z",
+    "pushed_at": "2026-12-11T07:46:48Z",
     "created_at": "2021-08-25T02:36:26Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -873,7 +872,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 5227,
+    "size_kb": 5229,
     "watchers": 3
   },
   {
@@ -970,11 +969,11 @@
     "description": "Web Application for the OWASP-OASIS",
     "language": "TypeScript",
     "stars": 5,
-    "forks": 3,
+    "forks": 4,
     "open_issues": 19,
     "topics": [],
     "maturity": "incubator",
-    "pushed_at": "2026-12-08T20:29:07Z",
+    "pushed_at": "2026-12-11T16:12:39Z",
     "created_at": "2026-04-29T18:29:37Z",
     "archived": false,
     "license": null,
@@ -982,7 +981,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 3470,
+    "size_kb": 3521,
     "watchers": 5
   },
   {
