@@ -26,7 +26,7 @@
       "vulnerability-management"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-11T06:07:59Z",
+    "pushed_at": "2026-12-12T07:19:17Z",
     "created_at": "2024-10-15T00:19:12Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -34,7 +34,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 44893,
+    "size_kb": 45036,
     "watchers": 5
   },
   {
@@ -45,7 +45,7 @@
     "description": "In-depth attack surface mapping and asset discovery",
     "language": "Go",
     "stars": 15625,
-    "forks": 2228,
+    "forks": 2229,
     "open_issues": 273,
     "topics": [
       "attack-surfaces",
@@ -63,7 +63,7 @@
       "subdomain"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-11T06:03:14Z",
+    "pushed_at": "2026-12-12T07:19:03Z",
     "created_at": "2018-07-10T16:05:08Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -71,7 +71,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 399134,
+    "size_kb": 398981,
     "watchers": 15625
   },
   {
@@ -97,7 +97,7 @@
       "visibility"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-11T05:20:47Z",
+    "pushed_at": "2026-12-12T07:10:50Z",
     "created_at": "2024-02-20T17:20:36Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -105,7 +105,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 7571,
+    "size_kb": 7609,
     "watchers": 55
   },
   {
@@ -145,7 +145,7 @@
     "url": "https://github.com/owasp-amass/open-asset-model",
     "description": "Asset definitions for an organization's external attack surface",
     "language": "Go",
-    "stars": 70,
+    "stars": 69,
     "forks": 18,
     "open_issues": 1,
     "topics": [],
@@ -159,7 +159,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 741,
-    "watchers": 70
+    "watchers": 69
   },
   {
     "org": "owasp-amass",

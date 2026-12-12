@@ -7,8 +7,8 @@
     "description": "Fast, developer-friendly dependency vulnerability scanner for JavaScript, TypeScript and Python: local lockfile and requirements scanning, OSV matching, direct vs transitive visibility, --fix, SBOMs, and practical remediation guidance.",
     "language": "TypeScript",
     "stars": 817,
-    "forks": 231,
-    "open_issues": 178,
+    "forks": 233,
+    "open_issues": 192,
     "topics": [
       "appsec",
       "cve",
@@ -32,7 +32,7 @@
       "vulnerability-scanner"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-11T15:03:31Z",
+    "pushed_at": "2026-12-12T12:49:33Z",
     "created_at": "2026-03-27T21:27:59Z",
     "archived": false,
     "license": "MIT",
@@ -40,8 +40,62 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 31213,
+    "size_kb": 31272,
     "watchers": 817
+  },
+  {
+    "org": "OWASP",
+    "repo": "owasp-ctf-in-a-box",
+    "full_name": "OWASP/owasp-ctf-in-a-box",
+    "url": "https://github.com/OWASP/owasp-ctf-in-a-box",
+    "description": "Self-hosted OWASP CTF kit: one box, one free GitHub org, no cloud dependencies",
+    "language": "TypeScript",
+    "stars": 30,
+    "forks": 34,
+    "open_issues": 50,
+    "topics": [
+      "capture-the-flag",
+      "ctf",
+      "docker-compose",
+      "owasp-ctf",
+      "secure-coding",
+      "security-education",
+      "self-hosted"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-12T11:53:49Z",
+    "created_at": "2026-08-14T00:55:46Z",
+    "archived": false,
+    "license": "MIT",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 17443,
+    "watchers": 30
+  },
+  {
+    "org": "OWASP",
+    "repo": "mas-website",
+    "full_name": "OWASP/mas-website",
+    "url": "https://github.com/OWASP/mas-website",
+    "description": "The OWASP Mobile Application Security Project website is the central hub for industry-leading standards, guides, and resources—helping developers and security professionals build, test, and secure mobile applications.",
+    "language": "TypeScript",
+    "stars": 13,
+    "forks": 15,
+    "open_issues": 17,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-12T11:12:22Z",
+    "created_at": "2024-07-17T14:35:23Z",
+    "archived": false,
+    "license": "CC-BY-SA-4.0",
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 136299,
+    "watchers": 13
   },
   {
     "org": "OWASP",
@@ -52,7 +106,7 @@
     "language": "TypeScript",
     "stars": 18,
     "forks": 11,
-    "open_issues": 6,
+    "open_issues": 9,
     "topics": [
       "ctf",
       "decoding",
@@ -72,37 +126,6 @@
     "has_projects": true,
     "size_kb": 2874,
     "watchers": 18
-  },
-  {
-    "org": "OWASP",
-    "repo": "owasp-ctf-in-a-box",
-    "full_name": "OWASP/owasp-ctf-in-a-box",
-    "url": "https://github.com/OWASP/owasp-ctf-in-a-box",
-    "description": "Self-hosted OWASP CTF kit: one box, one free GitHub org, no cloud dependencies",
-    "language": "TypeScript",
-    "stars": 30,
-    "forks": 34,
-    "open_issues": 39,
-    "topics": [
-      "capture-the-flag",
-      "ctf",
-      "docker-compose",
-      "owasp-ctf",
-      "secure-coding",
-      "security-education",
-      "self-hosted"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-11T00:04:24Z",
-    "created_at": "2026-08-14T00:55:46Z",
-    "archived": false,
-    "license": "MIT",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 17271,
-    "watchers": 30
   },
   {
     "org": "OWASP",
@@ -136,29 +159,6 @@
   },
   {
     "org": "OWASP",
-    "repo": "mas-website",
-    "full_name": "OWASP/mas-website",
-    "url": "https://github.com/OWASP/mas-website",
-    "description": "The OWASP Mobile Application Security Project website is the central hub for industry-leading standards, guides, and resources—helping developers and security professionals build, test, and secure mobile applications.",
-    "language": "TypeScript",
-    "stars": 13,
-    "forks": 15,
-    "open_issues": 17,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-08T09:14:17Z",
-    "created_at": "2024-07-17T14:35:23Z",
-    "archived": false,
-    "license": "CC-BY-SA-4.0",
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 129297,
-    "watchers": 13
-  },
-  {
-    "org": "OWASP",
     "repo": "www-project-threatatlas",
     "full_name": "OWASP/www-project-threatatlas",
     "url": "https://github.com/OWASP/www-project-threatatlas",
@@ -179,29 +179,6 @@
     "has_projects": true,
     "size_kb": 2086,
     "watchers": 125
-  },
-  {
-    "org": "OWASP",
-    "repo": "AI-Vulnerabilities-Playground",
-    "full_name": "OWASP/AI-Vulnerabilities-Playground",
-    "url": "https://github.com/OWASP/AI-Vulnerabilities-Playground",
-    "description": null,
-    "language": "TypeScript",
-    "stars": 66,
-    "forks": 20,
-    "open_issues": 6,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-13T07:37:14Z",
-    "created_at": "2026-04-20T20:32:10Z",
-    "archived": false,
-    "license": "MIT",
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 2726,
-    "watchers": 66
   },
   {
     "org": "OWASP",
@@ -233,7 +210,7 @@
     "url": "https://github.com/OWASP/appsec-agent",
     "description": "A TypeScript package that provides AI-powered agents for Application Security (AppSec) tasks, built on top of the frontier models.",
     "language": "TypeScript",
-    "stars": 22,
+    "stars": 23,
     "forks": 5,
     "open_issues": 0,
     "topics": [
@@ -256,7 +233,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1699,
-    "watchers": 22
+    "watchers": 23
   },
   {
     "org": "OWASP",
@@ -363,8 +340,8 @@
     "description": "Generate CycloneDX Software Bill of Materials (SBOM) from webpack bundles at compile time.",
     "language": "TypeScript",
     "stars": 33,
-    "forks": 11,
-    "open_issues": 26,
+    "forks": 12,
+    "open_issues": 28,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -384,7 +361,7 @@
       "webpack-plugin"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-05T12:02:17Z",
+    "pushed_at": "2026-12-12T12:02:06Z",
     "created_at": "2020-06-04T03:27:11Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -392,7 +369,7 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 8327,
+    "size_kb": 8335,
     "watchers": 33
   },
   {
@@ -404,7 +381,7 @@
     "language": "TypeScript",
     "stars": 28,
     "forks": 20,
-    "open_issues": 41,
+    "open_issues": 42,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -427,7 +404,7 @@
       "xml"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-05T11:32:32Z",
+    "pushed_at": "2026-12-12T11:32:17Z",
     "created_at": "2022-02-04T18:20:43Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -435,7 +412,7 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 4569,
+    "size_kb": 4578,
     "watchers": 28
   },
   {
@@ -447,7 +424,7 @@
     "language": "TypeScript",
     "stars": 6,
     "forks": 4,
-    "open_issues": 28,
+    "open_issues": 29,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -469,7 +446,7 @@
       "spdx"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-05T01:02:30Z",
+    "pushed_at": "2026-12-12T01:02:30Z",
     "created_at": "2024-03-20T13:48:10Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -477,7 +454,7 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 616,
+    "size_kb": 624,
     "watchers": 6
   },
   {
@@ -633,7 +610,7 @@
       "hacktoberfest"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-11T12:17:11Z",
+    "pushed_at": "2026-12-12T12:15:39Z",
     "created_at": "2021-04-29T16:02:21Z",
     "archived": false,
     "license": "MIT",
@@ -641,7 +618,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 11346,
+    "size_kb": 11347,
     "watchers": 4
   },
   {
@@ -684,9 +661,9 @@
     "url": "https://github.com/juice-shop/juice-shop",
     "description": "OWASP Juice Shop: Probably the most modern and sophisticated insecure web application",
     "language": "TypeScript",
-    "stars": 14741,
-    "forks": 21365,
-    "open_issues": 5,
+    "stars": 14744,
+    "forks": 21380,
+    "open_issues": 14,
     "topics": [
       "24pullrequests",
       "application-security",
@@ -713,7 +690,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 322871,
-    "watchers": 14741
+    "watchers": 14744
   },
   {
     "org": "juice-shop",
@@ -748,7 +725,7 @@
     "description": "Tool to export Juice Shop challenges and hints in data format compatible with CTFd, RootTheBox or FBCTF",
     "language": "TypeScript",
     "stars": 485,
-    "forks": 137,
+    "forks": 138,
     "open_issues": 6,
     "topics": [
       "24pullrequests",
@@ -864,7 +841,7 @@
     "open_issues": 3,
     "topics": [],
     "maturity": "production",
-    "pushed_at": "2026-12-11T07:46:48Z",
+    "pushed_at": "2026-12-12T00:13:50Z",
     "created_at": "2021-08-25T02:36:26Z",
     "archived": false,
     "license": "Apache-2.0",

@@ -122,7 +122,7 @@
     "description": "Go library to consume and produce CycloneDX Software Bill of Materials (SBOM)",
     "language": "Go",
     "stars": 124,
-    "forks": 54,
+    "forks": 53,
     "open_issues": 49,
     "topics": [
       "bill-of-materials",
@@ -157,8 +157,8 @@
     "description": "Creates CycloneDX Software Bill of Materials (SBOM) from Go modules",
     "language": "Go",
     "stars": 196,
-    "forks": 44,
-    "open_issues": 59,
+    "forks": 46,
+    "open_issues": 60,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -258,7 +258,7 @@
       "vulnerability-scanner"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-11T04:52:40Z",
+    "pushed_at": "2026-12-12T03:12:33Z",
     "created_at": "2026-10-21T17:43:48Z",
     "archived": false,
     "license": "BSD-3-Clause",
@@ -323,7 +323,7 @@
     "description": "In-depth attack surface mapping and asset discovery",
     "language": "Go",
     "stars": 15625,
-    "forks": 2228,
+    "forks": 2229,
     "open_issues": 273,
     "topics": [
       "attack-surfaces",
@@ -341,7 +341,7 @@
       "subdomain"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-11T06:03:14Z",
+    "pushed_at": "2026-12-12T07:19:03Z",
     "created_at": "2018-07-10T16:05:08Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -349,7 +349,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 399134,
+    "size_kb": 398981,
     "watchers": 15625
   },
   {
@@ -389,7 +389,7 @@
     "url": "https://github.com/owasp-amass/open-asset-model",
     "description": "Asset definitions for an organization's external attack surface",
     "language": "Go",
-    "stars": 70,
+    "stars": 69,
     "forks": 18,
     "open_issues": 1,
     "topics": [],
@@ -403,7 +403,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 741,
-    "watchers": 70
+    "watchers": 69
   },
   {
     "org": "owasp-amass",
@@ -477,7 +477,7 @@
       "waf"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-11T09:13:16Z",
+    "pushed_at": "2026-12-12T02:14:35Z",
     "created_at": "2022-08-29T17:39:27Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -485,7 +485,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 1255,
+    "size_kb": 1259,
     "watchers": 9
   },
   {
@@ -596,7 +596,7 @@
     "url": "https://github.com/coreruleset/go-ftw",
     "description": "Web Application Firewall Testing Framework - Go version",
     "language": "Go",
-    "stars": 192,
+    "stars": 193,
     "forks": 40,
     "open_issues": 18,
     "topics": [
@@ -614,7 +614,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1726,
-    "watchers": 192
+    "watchers": 193
   },
   {
     "org": "coreruleset",
@@ -702,7 +702,7 @@
     "open_issues": 7,
     "topics": [],
     "maturity": "production",
-    "pushed_at": "2026-12-11T13:40:44Z",
+    "pushed_at": "2026-12-12T13:41:02Z",
     "created_at": "2025-06-25T11:32:23Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -710,8 +710,44 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 142,
+    "size_kb": 145,
     "watchers": 4
+  },
+  {
+    "org": "corazawaf",
+    "repo": "coraza",
+    "full_name": "corazawaf/coraza",
+    "url": "https://github.com/corazawaf/coraza",
+    "description": "OWASP Coraza WAF is a golang modsecurity compatible web application firewall library",
+    "language": "Go",
+    "stars": 4103,
+    "forks": 401,
+    "open_issues": 157,
+    "topics": [
+      "coraza",
+      "coraza-waf",
+      "coreruleset",
+      "go",
+      "golang",
+      "hacktoberfest",
+      "http",
+      "modsecurity",
+      "owasp",
+      "owasp-crs",
+      "waf",
+      "web-application-firewall"
+    ],
+    "maturity": "production",
+    "pushed_at": "2026-12-12T03:42:35Z",
+    "created_at": "2020-05-27T17:06:51Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 31837,
+    "watchers": 4103
   },
   {
     "org": "corazawaf",
@@ -735,7 +771,7 @@
       "webapplicationfirewall"
     ],
     "maturity": "production",
-    "pushed_at": "2026-12-11T11:26:27Z",
+    "pushed_at": "2026-12-12T03:30:00Z",
     "created_at": "2021-06-21T02:01:19Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -745,6 +781,34 @@
     "has_projects": true,
     "size_kb": 13487,
     "watchers": 710
+  },
+  {
+    "org": "corazawaf",
+    "repo": "coraza.io",
+    "full_name": "corazawaf/coraza.io",
+    "url": "https://github.com/corazawaf/coraza.io",
+    "description": null,
+    "language": "Go",
+    "stars": 10,
+    "forks": 32,
+    "open_issues": 11,
+    "topics": [
+      "coraza-waf",
+      "documentation",
+      "hugo-site",
+      "website"
+    ],
+    "maturity": "production",
+    "pushed_at": "2026-12-11T19:26:39Z",
+    "created_at": "2021-08-23T19:22:58Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 11982,
+    "watchers": 10
   },
   {
     "org": "corazawaf",
@@ -777,34 +841,6 @@
   },
   {
     "org": "corazawaf",
-    "repo": "coraza.io",
-    "full_name": "corazawaf/coraza.io",
-    "url": "https://github.com/corazawaf/coraza.io",
-    "description": null,
-    "language": "Go",
-    "stars": 10,
-    "forks": 32,
-    "open_issues": 11,
-    "topics": [
-      "coraza-waf",
-      "documentation",
-      "hugo-site",
-      "website"
-    ],
-    "maturity": "production",
-    "pushed_at": "2026-12-11T05:52:15Z",
-    "created_at": "2021-08-23T19:22:58Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 11981,
-    "watchers": 10
-  },
-  {
-    "org": "corazawaf",
     "repo": "libcoraza",
     "full_name": "corazawaf/libcoraza",
     "url": "https://github.com/corazawaf/libcoraza",
@@ -831,42 +867,6 @@
     "has_projects": true,
     "size_kb": 432,
     "watchers": 33
-  },
-  {
-    "org": "corazawaf",
-    "repo": "coraza",
-    "full_name": "corazawaf/coraza",
-    "url": "https://github.com/corazawaf/coraza",
-    "description": "OWASP Coraza WAF is a golang modsecurity compatible web application firewall library",
-    "language": "Go",
-    "stars": 4102,
-    "forks": 401,
-    "open_issues": 157,
-    "topics": [
-      "coraza",
-      "coraza-waf",
-      "coreruleset",
-      "go",
-      "golang",
-      "hacktoberfest",
-      "http",
-      "modsecurity",
-      "owasp",
-      "owasp-crs",
-      "waf",
-      "web-application-firewall"
-    ],
-    "maturity": "production",
-    "pushed_at": "2026-12-11T05:01:50Z",
-    "created_at": "2020-05-27T17:06:51Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 31823,
-    "watchers": 4102
   },
   {
     "org": "corazawaf",

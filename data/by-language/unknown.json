@@ -1,6 +1,54 @@
 [
   {
     "org": "OWASP",
+    "repo": "AI-Guardrail-Gateway",
+    "full_name": "OWASP/AI-Guardrail-Gateway",
+    "url": "https://github.com/OWASP/AI-Guardrail-Gateway",
+    "description": null,
+    "language": null,
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-12T14:58:51Z",
+    "created_at": "2026-10-19T00:41:21Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 11,
+    "watchers": 0
+  },
+  {
+    "org": "OWASP",
+    "repo": "AISVS",
+    "full_name": "OWASP/AISVS",
+    "url": "https://github.com/OWASP/AISVS",
+    "description": "The AI Security Verification Standard (AISVS) focuses on providing developers, architects, and security professionals with a structured checklist to verify the security of AI-driven applications.",
+    "language": null,
+    "stars": 665,
+    "forks": 179,
+    "open_issues": 11,
+    "topics": [
+      "aisecurity"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-12T13:20:47Z",
+    "created_at": "2025-05-05T19:12:06Z",
+    "archived": false,
+    "license": "CC-BY-SA-4.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 33941,
+    "watchers": 665
+  },
+  {
+    "org": "OWASP",
     "repo": "CTEM-Blueprint",
     "full_name": "OWASP/CTEM-Blueprint",
     "url": "https://github.com/OWASP/CTEM-Blueprint",
@@ -8,10 +56,10 @@
     "language": null,
     "stars": 4,
     "forks": 1,
-    "open_issues": 0,
+    "open_issues": 1,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-11T11:21:25Z",
+    "pushed_at": "2026-12-12T10:57:06Z",
     "created_at": "2026-09-23T19:49:49Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -19,7 +67,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 119,
+    "size_kb": 137,
     "watchers": 4
   },
   {
@@ -136,31 +184,6 @@
     "has_projects": true,
     "size_kb": 43,
     "watchers": 0
-  },
-  {
-    "org": "OWASP",
-    "repo": "AISVS",
-    "full_name": "OWASP/AISVS",
-    "url": "https://github.com/OWASP/AISVS",
-    "description": "The AI Security Verification Standard (AISVS) focuses on providing developers, architects, and security professionals with a structured checklist to verify the security of AI-driven applications.",
-    "language": null,
-    "stars": 664,
-    "forks": 177,
-    "open_issues": 15,
-    "topics": [
-      "aisecurity"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-02T22:35:25Z",
-    "created_at": "2025-05-05T19:12:06Z",
-    "archived": false,
-    "license": "CC-BY-SA-4.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 33860,
-    "watchers": 664
   },
   {
     "org": "OWASP",
@@ -586,29 +609,6 @@
     "has_projects": true,
     "size_kb": 1,
     "watchers": 1
-  },
-  {
-    "org": "OWASP",
-    "repo": "AI-Guardrail-Gateway",
-    "full_name": "OWASP/AI-Guardrail-Gateway",
-    "url": "https://github.com/OWASP/AI-Guardrail-Gateway",
-    "description": null,
-    "language": null,
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-10-19T00:41:23Z",
-    "created_at": "2026-10-19T00:41:21Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 5,
-    "watchers": 0
   },
   {
     "org": "OWASP",
@@ -3941,7 +3941,7 @@
       "software-bill-of-materials"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-03T03:16:29Z",
+    "pushed_at": "2026-12-12T06:21:39Z",
     "created_at": "2017-06-04T04:34:48Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -4657,7 +4657,7 @@
       "visibility"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-11T05:20:47Z",
+    "pushed_at": "2026-12-12T07:10:50Z",
     "created_at": "2024-02-20T17:20:36Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -4665,7 +4665,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 7571,
+    "size_kb": 7609,
     "watchers": 55
   },
   {
@@ -5702,7 +5702,7 @@
     "open_issues": 0,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-11T12:03:52Z",
+    "pushed_at": "2026-12-12T12:58:34Z",
     "created_at": "2024-01-22T12:25:40Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -5710,7 +5710,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 154,
+    "size_kb": 170,
     "watchers": 2
   },
   {

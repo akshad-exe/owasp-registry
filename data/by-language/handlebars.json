@@ -7,8 +7,8 @@
     "description": "Antora/Asciidoc content for Bjoern Kimminich's free eBook \"Pwning OWASP Juice Shop\"",
     "language": "Handlebars",
     "stars": 247,
-    "forks": 163,
-    "open_issues": 4,
+    "forks": 164,
+    "open_issues": 5,
     "topics": [
       "antora",
       "asciidoc",
