@@ -6,9 +6,9 @@
     "url": "https://github.com/coreruleset/coreruleset",
     "description": "OWASP CRS (Official Repository)",
     "language": "Python",
-    "stars": 3404,
-    "forks": 484,
-    "open_issues": 147,
+    "stars": 3405,
+    "forks": 485,
+    "open_issues": 150,
     "topics": [
       "crs",
       "owasp",
@@ -17,7 +17,7 @@
       "waf"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-12T16:03:39Z",
+    "pushed_at": "2026-12-13T15:03:11Z",
     "created_at": "2020-05-13T11:28:52Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -25,8 +25,62 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 17383,
-    "watchers": 3404
+    "size_kb": 17414,
+    "watchers": 3405
+  },
+  {
+    "org": "coreruleset",
+    "repo": "documentation",
+    "full_name": "coreruleset/documentation",
+    "url": "https://github.com/coreruleset/documentation",
+    "description": "CRS Documentation",
+    "language": "JavaScript",
+    "stars": 6,
+    "forks": 26,
+    "open_issues": 18,
+    "topics": [
+      "crs",
+      "hugo"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-13T02:03:05Z",
+    "created_at": "2020-06-15T01:28:01Z",
+    "archived": false,
+    "license": null,
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 1472,
+    "watchers": 6
+  },
+  {
+    "org": "coreruleset",
+    "repo": "modsecurity-crs-docker",
+    "full_name": "coreruleset/modsecurity-crs-docker",
+    "url": "https://github.com/coreruleset/modsecurity-crs-docker",
+    "description": "Official ModSecurity Docker + Core Rule Set (CRS) images",
+    "language": "Shell",
+    "stars": 465,
+    "forks": 95,
+    "open_issues": 6,
+    "topics": [
+      "core-rule-set",
+      "docker",
+      "modsecurity",
+      "modsecurity-core-rule-set"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-13T01:30:04Z",
+    "created_at": "2019-08-09T18:21:00Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 1102,
+    "watchers": 465
   },
   {
     "org": "coreruleset",
@@ -37,7 +91,7 @@
     "language": "Shell",
     "stars": 16,
     "forks": 8,
-    "open_issues": 1,
+    "open_issues": 2,
     "topics": [
       "apache",
       "coraza-waf",
@@ -46,7 +100,7 @@
       "owasp-crs"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-12T05:12:23Z",
+    "pushed_at": "2026-12-13T01:08:14Z",
     "created_at": "2024-05-29T13:38:09Z",
     "archived": false,
     "license": null,
@@ -54,7 +108,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": false,
-    "size_kb": 384,
+    "size_kb": 388,
     "watchers": 16
   },
   {
@@ -163,34 +217,6 @@
   },
   {
     "org": "coreruleset",
-    "repo": "modsecurity-crs-docker",
-    "full_name": "coreruleset/modsecurity-crs-docker",
-    "url": "https://github.com/coreruleset/modsecurity-crs-docker",
-    "description": "Official ModSecurity Docker + Core Rule Set (CRS) images",
-    "language": "Shell",
-    "stars": 464,
-    "forks": 94,
-    "open_issues": 7,
-    "topics": [
-      "core-rule-set",
-      "docker",
-      "modsecurity",
-      "modsecurity-core-rule-set"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-10T15:32:47Z",
-    "created_at": "2019-08-09T18:21:00Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 1099,
-    "watchers": 464
-  },
-  {
-    "org": "coreruleset",
     "repo": "website",
     "full_name": "coreruleset/website",
     "url": "https://github.com/coreruleset/website",
@@ -242,32 +268,6 @@
   },
   {
     "org": "coreruleset",
-    "repo": "documentation",
-    "full_name": "coreruleset/documentation",
-    "url": "https://github.com/coreruleset/documentation",
-    "description": "CRS Documentation",
-    "language": "JavaScript",
-    "stars": 6,
-    "forks": 26,
-    "open_issues": 18,
-    "topics": [
-      "crs",
-      "hugo"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-07T19:04:37Z",
-    "created_at": "2020-06-15T01:28:01Z",
-    "archived": false,
-    "license": null,
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 1472,
-    "watchers": 6
-  },
-  {
-    "org": "coreruleset",
     "repo": "crs-linter",
     "full_name": "coreruleset/crs-linter",
     "url": "https://github.com/coreruleset/crs-linter",
@@ -296,8 +296,8 @@
     "url": "https://github.com/coreruleset/regexp-assemble-syntax",
     "description": "A Visual Studio Code extension for working with RegExp-Assemble files",
     "language": "JavaScript",
-    "stars": 9,
-    "forks": 1,
+    "stars": 10,
+    "forks": 2,
     "open_issues": 1,
     "topics": [
       "coreruleset",
@@ -314,7 +314,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 152,
-    "watchers": 9
+    "watchers": 10
   },
   {
     "org": "coreruleset",

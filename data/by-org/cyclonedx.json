@@ -1,6 +1,46 @@
 [
   {
     "org": "CycloneDX",
+    "repo": "cyclonedx-php-composer",
+    "full_name": "CycloneDX/cyclonedx-php-composer",
+    "url": "https://github.com/CycloneDX/cyclonedx-php-composer",
+    "description": "Create CycloneDX Software Bill of Materials (SBOM) from PHP Composer projects",
+    "language": "PHP",
+    "stars": 92,
+    "forks": 7,
+    "open_issues": 22,
+    "topics": [
+      "bill-of-materials",
+      "bom",
+      "composer",
+      "composer-plugin",
+      "cyclonedx",
+      "dependency-graph",
+      "hacktoberfest",
+      "owasp",
+      "package-url",
+      "php",
+      "purl",
+      "sbom",
+      "sbom-generator",
+      "sbom-tool",
+      "software-bill-of-materials",
+      "spdx"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-12T16:58:50Z",
+    "created_at": "2019-08-09T00:04:56Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "master",
+    "has_discussions": true,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 1667,
+    "watchers": 92
+  },
+  {
+    "org": "CycloneDX",
     "repo": "cyclonedx-node-npm",
     "full_name": "CycloneDX/cyclonedx-node-npm",
     "url": "https://github.com/CycloneDX/cyclonedx-node-npm",
@@ -33,7 +73,7 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 32099,
+    "size_kb": 32109,
     "watchers": 154
   },
   {
@@ -162,7 +202,7 @@
     "url": "https://github.com/CycloneDX/cyclonedx-property-taxonomy",
     "description": "A taxonomy of all official CycloneDX property namespaces and names",
     "language": "Ruby",
-    "stars": 28,
+    "stars": 29,
     "forks": 57,
     "open_issues": 37,
     "topics": [
@@ -180,7 +220,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 314,
-    "watchers": 28
+    "watchers": 29
   },
   {
     "org": "CycloneDX",
@@ -190,7 +230,7 @@
     "description": "OWASP CycloneDX is a full-stack Bill of Materials (BOM) standard that provides advanced supply chain capabilities for cyber risk reduction. SBOM, SaaSBOM, HBOM, AI/ML-BOM, CBOM, OBOM, MBOM, VDR, and VEX",
     "language": "XSLT",
     "stars": 595,
-    "forks": 104,
+    "forks": 103,
     "open_issues": 255,
     "topics": [
       "bill-of-materials",
@@ -308,7 +348,7 @@
     "description": "CycloneDX Software Bill of Materials (SBOM) generator for Python projects and environments",
     "language": "Python",
     "stars": 412,
-    "forks": 115,
+    "forks": 114,
     "open_issues": 36,
     "topics": [
       "bill-of-materials",
@@ -351,8 +391,8 @@
     "description": "Create CycloneDX Software Bill of Materials (SBOM) from projects built with esbuild or Bun.",
     "language": "TypeScript",
     "stars": 6,
-    "forks": 4,
-    "open_issues": 29,
+    "forks": 5,
+    "open_issues": 30,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -392,7 +432,7 @@
     "url": "https://github.com/CycloneDX/cyclonedx-rust-cargo",
     "description": "Creates CycloneDX Software Bill of Materials (SBOM) from Rust (Cargo) projects",
     "language": "Rust",
-    "stars": 188,
+    "stars": 189,
     "forks": 75,
     "open_issues": 50,
     "topics": [
@@ -424,7 +464,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 3209,
-    "watchers": 188
+    "watchers": 189
   },
   {
     "org": "CycloneDX",
@@ -477,8 +517,8 @@
     "description": "Data and schema powering the worlds largest collection of SBOM/xBOM products, projects, and services",
     "language": "HTML",
     "stars": 29,
-    "forks": 150,
-    "open_issues": 44,
+    "forks": 151,
+    "open_issues": 45,
     "topics": [
       "aibom",
       "cbom",
@@ -506,46 +546,6 @@
     "has_projects": false,
     "size_kb": 893,
     "watchers": 29
-  },
-  {
-    "org": "CycloneDX",
-    "repo": "cyclonedx-php-composer",
-    "full_name": "CycloneDX/cyclonedx-php-composer",
-    "url": "https://github.com/CycloneDX/cyclonedx-php-composer",
-    "description": "Create CycloneDX Software Bill of Materials (SBOM) from PHP Composer projects",
-    "language": "PHP",
-    "stars": 92,
-    "forks": 7,
-    "open_issues": 20,
-    "topics": [
-      "bill-of-materials",
-      "bom",
-      "composer",
-      "composer-plugin",
-      "cyclonedx",
-      "dependency-graph",
-      "hacktoberfest",
-      "owasp",
-      "package-url",
-      "php",
-      "purl",
-      "sbom",
-      "sbom-generator",
-      "sbom-tool",
-      "software-bill-of-materials",
-      "spdx"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-06T21:07:03Z",
-    "created_at": "2019-08-09T00:04:56Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "master",
-    "has_discussions": true,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 1665,
-    "watchers": 92
   },
   {
     "org": "CycloneDX",
@@ -1003,7 +1003,7 @@
     "url": "https://github.com/CycloneDX/cyclonedx-cli",
     "description": "CycloneDX CLI tool for SBOM analysis, merging, diffs and format conversions.",
     "language": "C#",
-    "stars": 571,
+    "stars": 572,
     "forks": 87,
     "open_issues": 131,
     "topics": [
@@ -1032,7 +1032,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 834,
-    "watchers": 571
+    "watchers": 572
   },
   {
     "org": "CycloneDX",

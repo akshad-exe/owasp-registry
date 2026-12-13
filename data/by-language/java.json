@@ -7,7 +7,7 @@
     "description": "Web and mobile application security training platform",
     "language": "Java",
     "stars": 1472,
-    "forks": 538,
+    "forks": 539,
     "open_issues": 146,
     "topics": [],
     "maturity": "flagship",
@@ -938,8 +938,8 @@
     "url": "https://github.com/DependencyTrack/dependency-track",
     "description": "Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.",
     "language": "Java",
-    "stars": 4614,
-    "forks": 899,
+    "stars": 4616,
+    "forks": 900,
     "open_issues": 927,
     "topics": [
       "appsec",
@@ -972,7 +972,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 144302,
-    "watchers": 4614
+    "watchers": 4616
   },
   {
     "org": "DependencyTrack",
@@ -1160,7 +1160,7 @@
     "language": "Java",
     "stars": 962,
     "forks": 831,
-    "open_issues": 96,
+    "open_issues": 98,
     "topics": [
       "appsec",
       "dast",
@@ -1213,9 +1213,9 @@
     "url": "https://github.com/zaproxy/zaproxy",
     "description": "The ZAP by Checkmarx Core project",
     "language": "Java",
-    "stars": 16429,
-    "forks": 2756,
-    "open_issues": 897,
+    "stars": 16433,
+    "forks": 2759,
+    "open_issues": 898,
     "topics": [
       "appsec",
       "dast",
@@ -1237,7 +1237,7 @@
     "has_wiki": true,
     "has_projects": false,
     "size_kb": 202595,
-    "watchers": 16429
+    "watchers": 16433
   },
   {
     "org": "zaproxy",
@@ -1519,7 +1519,7 @@
     "language": "Java",
     "stars": 486,
     "forks": 858,
-    "open_issues": 125,
+    "open_issues": 122,
     "topics": [
       "appsec",
       "benchmark",
@@ -1541,7 +1541,7 @@
       "zaproxy"
     ],
     "maturity": "production",
-    "pushed_at": "2026-12-12T15:10:10Z",
+    "pushed_at": "2026-12-13T15:18:31Z",
     "created_at": "2019-09-07T06:49:05Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -1549,7 +1549,7 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 163570,
+    "size_kb": 165417,
     "watchers": 486
   },
   {

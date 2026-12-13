@@ -6,9 +6,9 @@
     "url": "https://github.com/OWASP/cve-lite-cli",
     "description": "Fast, developer-friendly dependency vulnerability scanner for JavaScript, TypeScript and Python: local lockfile and requirements scanning, OSV matching, direct vs transitive visibility, --fix, SBOMs, and practical remediation guidance.",
     "language": "TypeScript",
-    "stars": 817,
+    "stars": 818,
     "forks": 233,
-    "open_issues": 192,
+    "open_issues": 196,
     "topics": [
       "appsec",
       "cve",
@@ -32,7 +32,7 @@
       "vulnerability-scanner"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-12T12:49:33Z",
+    "pushed_at": "2026-12-13T12:50:14Z",
     "created_at": "2026-03-27T21:27:59Z",
     "archived": false,
     "license": "MIT",
@@ -40,8 +40,8 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 31272,
-    "watchers": 817
+    "size_kb": 31284,
+    "watchers": 818
   },
   {
     "org": "OWASP",
@@ -50,9 +50,9 @@
     "url": "https://github.com/OWASP/owasp-ctf-in-a-box",
     "description": "Self-hosted OWASP CTF kit: one box, one free GitHub org, no cloud dependencies",
     "language": "TypeScript",
-    "stars": 30,
+    "stars": 31,
     "forks": 34,
-    "open_issues": 50,
+    "open_issues": 48,
     "topics": [
       "capture-the-flag",
       "ctf",
@@ -63,7 +63,7 @@
       "self-hosted"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-12T11:53:49Z",
+    "pushed_at": "2026-12-13T01:06:53Z",
     "created_at": "2026-08-14T00:55:46Z",
     "archived": false,
     "license": "MIT",
@@ -71,8 +71,38 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 17443,
-    "watchers": 30
+    "size_kb": 17316,
+    "watchers": 31
+  },
+  {
+    "org": "OWASP",
+    "repo": "DecodeBox",
+    "full_name": "OWASP/DecodeBox",
+    "url": "https://github.com/OWASP/DecodeBox",
+    "description": "Encode. Decode. Identify.",
+    "language": "TypeScript",
+    "stars": 18,
+    "forks": 11,
+    "open_issues": 13,
+    "topics": [
+      "ctf",
+      "decoding",
+      "encoding",
+      "forensics",
+      "owasp",
+      "security"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-12T18:12:07Z",
+    "created_at": "2026-10-18T23:52:08Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 3104,
+    "watchers": 18
   },
   {
     "org": "OWASP",
@@ -83,7 +113,7 @@
     "language": "TypeScript",
     "stars": 13,
     "forks": 15,
-    "open_issues": 17,
+    "open_issues": 20,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-12-12T11:12:22Z",
@@ -96,36 +126,6 @@
     "has_projects": true,
     "size_kb": 136299,
     "watchers": 13
-  },
-  {
-    "org": "OWASP",
-    "repo": "DecodeBox",
-    "full_name": "OWASP/DecodeBox",
-    "url": "https://github.com/OWASP/DecodeBox",
-    "description": "Encode. Decode. Identify.",
-    "language": "TypeScript",
-    "stars": 18,
-    "forks": 11,
-    "open_issues": 9,
-    "topics": [
-      "ctf",
-      "decoding",
-      "encoding",
-      "forensics",
-      "owasp",
-      "security"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-11T12:46:42Z",
-    "created_at": "2026-10-18T23:52:08Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 2874,
-    "watchers": 18
   },
   {
     "org": "OWASP",
@@ -423,8 +423,8 @@
     "description": "Create CycloneDX Software Bill of Materials (SBOM) from projects built with esbuild or Bun.",
     "language": "TypeScript",
     "stars": 6,
-    "forks": 4,
-    "open_issues": 29,
+    "forks": 5,
+    "open_issues": 30,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -610,7 +610,7 @@
       "hacktoberfest"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-12T12:15:39Z",
+    "pushed_at": "2026-12-13T12:16:25Z",
     "created_at": "2021-04-29T16:02:21Z",
     "archived": false,
     "license": "MIT",
@@ -618,7 +618,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 11347,
+    "size_kb": 11348,
     "watchers": 4
   },
   {
@@ -628,7 +628,7 @@
     "url": "https://github.com/juice-shop/multi-juicer",
     "description": "Host and manage multiple Juice Shop instances for security trainings and Capture The Flags",
     "language": "TypeScript",
-    "stars": 334,
+    "stars": 336,
     "forks": 181,
     "open_issues": 10,
     "topics": [
@@ -652,7 +652,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 13644,
-    "watchers": 334
+    "watchers": 336
   },
   {
     "org": "juice-shop",
@@ -661,8 +661,8 @@
     "url": "https://github.com/juice-shop/juice-shop",
     "description": "OWASP Juice Shop: Probably the most modern and sophisticated insecure web application",
     "language": "TypeScript",
-    "stars": 14744,
-    "forks": 21380,
+    "stars": 14753,
+    "forks": 21390,
     "open_issues": 14,
     "topics": [
       "24pullrequests",
@@ -690,7 +690,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 322871,
-    "watchers": 14744
+    "watchers": 14753
   },
   {
     "org": "juice-shop",
@@ -884,7 +884,7 @@
     "language": "TypeScript",
     "stars": 59,
     "forks": 63,
-    "open_issues": 19,
+    "open_issues": 18,
     "topics": [
       "distributed-vulnerable-application",
       "docker",
@@ -904,7 +904,7 @@
       "vulnerable-web-application"
     ],
     "maturity": "production",
-    "pushed_at": "2026-11-29T04:00:57Z",
+    "pushed_at": "2026-12-13T05:15:57Z",
     "created_at": "2020-12-28T13:39:53Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -912,7 +912,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 6795,
+    "size_kb": 6796,
     "watchers": 59
   },
   {

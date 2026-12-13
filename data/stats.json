@@ -1,7 +1,7 @@
 {
   "total_orgs": 18,
   "total_repos": 1879,
-  "total_stars": 238038,
+  "total_stars": 238165,
   "languages": 41,
   "by_maturity": {
     "flagship": 11,
@@ -51,5 +51,5 @@
       "count": 20
     }
   ],
-  "fetched_at": "2026-12-12T16:19:42.087Z"
+  "fetched_at": "2026-12-13T15:19:02.089Z"
 }

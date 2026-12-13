@@ -322,8 +322,8 @@
     "url": "https://github.com/owasp-amass/amass",
     "description": "In-depth attack surface mapping and asset discovery",
     "language": "Go",
-    "stars": 15625,
-    "forks": 2229,
+    "stars": 15629,
+    "forks": 2230,
     "open_issues": 273,
     "topics": [
       "attack-surfaces",
@@ -341,7 +341,7 @@
       "subdomain"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-12T07:19:03Z",
+    "pushed_at": "2026-12-13T15:10:50Z",
     "created_at": "2018-07-10T16:05:08Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -349,8 +349,8 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 398981,
-    "watchers": 15625
+    "size_kb": 399706,
+    "watchers": 15629
   },
   {
     "org": "owasp-amass",
@@ -702,7 +702,7 @@
     "open_issues": 7,
     "topics": [],
     "maturity": "production",
-    "pushed_at": "2026-12-12T13:41:02Z",
+    "pushed_at": "2026-12-13T01:40:15Z",
     "created_at": "2025-06-25T11:32:23Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -720,9 +720,9 @@
     "url": "https://github.com/corazawaf/coraza",
     "description": "OWASP Coraza WAF is a golang modsecurity compatible web application firewall library",
     "language": "Go",
-    "stars": 4103,
-    "forks": 401,
-    "open_issues": 157,
+    "stars": 4106,
+    "forks": 403,
+    "open_issues": 159,
     "topics": [
       "coraza",
       "coraza-waf",
@@ -747,7 +747,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 31837,
-    "watchers": 4103
+    "watchers": 4106
   },
   {
     "org": "corazawaf",
@@ -756,7 +756,7 @@
     "url": "https://github.com/corazawaf/coraza-caddy",
     "description": "OWASP Coraza middleware for Caddy. It provides Web Application Firewall capabilities",
     "language": "Go",
-    "stars": 710,
+    "stars": 711,
     "forks": 78,
     "open_issues": 10,
     "topics": [
@@ -780,7 +780,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 13487,
-    "watchers": 710
+    "watchers": 711
   },
   {
     "org": "corazawaf",
@@ -955,7 +955,7 @@
     "language": "Go",
     "stars": 227,
     "forks": 53,
-    "open_issues": 55,
+    "open_issues": 56,
     "topics": [
       "coraza-waf",
       "coreruleset",

@@ -34,7 +34,7 @@
     "url": "https://github.com/owaspsamm/core",
     "description": "Core model including reused documentation",
     "language": null,
-    "stars": 115,
+    "stars": 116,
     "forks": 45,
     "open_issues": 41,
     "topics": [],
@@ -48,7 +48,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 730,
-    "watchers": 115
+    "watchers": 116
   },
   {
     "org": "owaspsamm",
@@ -379,7 +379,7 @@
     "url": "https://github.com/owaspsamm/sammwise",
     "description": "NextJS-based single-page application for completing and reviewing SAMM assessments",
     "language": "JavaScript",
-    "stars": 81,
+    "stars": 80,
     "forks": 55,
     "open_issues": 5,
     "topics": [],
@@ -393,7 +393,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 295,
-    "watchers": 81
+    "watchers": 80
   },
   {
     "org": "owaspsamm",
