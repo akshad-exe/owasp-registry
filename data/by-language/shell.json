@@ -353,9 +353,9 @@
     "url": "https://github.com/coreruleset/modsecurity-crs-docker",
     "description": "Official ModSecurity Docker + Core Rule Set (CRS) images",
     "language": "Shell",
-    "stars": 465,
+    "stars": 466,
     "forks": 95,
-    "open_issues": 6,
+    "open_issues": 7,
     "topics": [
       "core-rule-set",
       "docker",
@@ -363,7 +363,7 @@
       "modsecurity-core-rule-set"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-13T01:30:04Z",
+    "pushed_at": "2026-12-14T13:14:54Z",
     "created_at": "2019-08-09T18:21:00Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -371,8 +371,8 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 1102,
-    "watchers": 465
+    "size_kb": 1037,
+    "watchers": 466
   },
   {
     "org": "coreruleset",
@@ -392,7 +392,7 @@
       "owasp-crs"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-13T01:08:14Z",
+    "pushed_at": "2026-12-14T00:40:37Z",
     "created_at": "2024-05-29T13:38:09Z",
     "archived": false,
     "license": null,

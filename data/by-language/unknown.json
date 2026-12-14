@@ -1,6 +1,55 @@
 [
   {
     "org": "OWASP",
+    "repo": "DevGuide",
+    "full_name": "OWASP/DevGuide",
+    "url": "https://github.com/OWASP/DevGuide",
+    "description": "The OWASP Developer Guide",
+    "language": null,
+    "stars": 2198,
+    "forks": 412,
+    "open_issues": 12,
+    "topics": [
+      "owasp",
+      "owasp-developer-guide"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-13T21:56:22Z",
+    "created_at": "2013-11-22T15:42:22Z",
+    "archived": false,
+    "license": "CC-BY-SA-4.0",
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": true,
+    "has_projects": false,
+    "size_kb": 52555,
+    "watchers": 2198
+  },
+  {
+    "org": "OWASP",
+    "repo": "CTEM-Blueprint",
+    "full_name": "OWASP/CTEM-Blueprint",
+    "url": "https://github.com/OWASP/CTEM-Blueprint",
+    "description": null,
+    "language": null,
+    "stars": 4,
+    "forks": 1,
+    "open_issues": 9,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-13T16:15:34Z",
+    "created_at": "2026-09-23T19:49:49Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "master",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 143,
+    "watchers": 4
+  },
+  {
+    "org": "OWASP",
     "repo": "AI-Guardrail-Gateway",
     "full_name": "OWASP/AI-Guardrail-Gateway",
     "url": "https://github.com/OWASP/AI-Guardrail-Gateway",
@@ -46,29 +95,6 @@
     "has_projects": true,
     "size_kb": 33941,
     "watchers": 666
-  },
-  {
-    "org": "OWASP",
-    "repo": "CTEM-Blueprint",
-    "full_name": "OWASP/CTEM-Blueprint",
-    "url": "https://github.com/OWASP/CTEM-Blueprint",
-    "description": null,
-    "language": null,
-    "stars": 4,
-    "forks": 1,
-    "open_issues": 1,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-12T10:57:06Z",
-    "created_at": "2026-09-23T19:49:49Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "master",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 137,
-    "watchers": 4
   },
   {
     "org": "OWASP",
@@ -187,40 +213,14 @@
   },
   {
     "org": "OWASP",
-    "repo": "DevGuide",
-    "full_name": "OWASP/DevGuide",
-    "url": "https://github.com/OWASP/DevGuide",
-    "description": "The OWASP Developer Guide",
-    "language": null,
-    "stars": 2198,
-    "forks": 412,
-    "open_issues": 12,
-    "topics": [
-      "owasp",
-      "owasp-developer-guide"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-01T01:43:11Z",
-    "created_at": "2013-11-22T15:42:22Z",
-    "archived": false,
-    "license": "CC-BY-SA-4.0",
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": true,
-    "has_projects": false,
-    "size_kb": 52554,
-    "watchers": 2198
-  },
-  {
-    "org": "OWASP",
     "repo": "quantum-security-project",
     "full_name": "OWASP/quantum-security-project",
     "url": "https://github.com/OWASP/quantum-security-project",
     "description": null,
     "language": null,
-    "stars": 125,
-    "forks": 40,
-    "open_issues": 30,
+    "stars": 126,
+    "forks": 41,
+    "open_issues": 33,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-11-24T08:26:37Z",
@@ -232,7 +232,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 981,
-    "watchers": 125
+    "watchers": 126
   },
   {
     "org": "OWASP",
@@ -310,9 +310,9 @@
     "url": "https://github.com/OWASP/MCP-Security-Testing-Guide",
     "description": "OWASP MCP Security Testing Guide",
     "language": null,
-    "stars": 71,
-    "forks": 31,
-    "open_issues": 20,
+    "stars": 72,
+    "forks": 32,
+    "open_issues": 21,
     "topics": [
       "mcp",
       "mcp-apps",
@@ -340,7 +340,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1133,
-    "watchers": 71
+    "watchers": 72
   },
   {
     "org": "OWASP",
@@ -398,7 +398,7 @@
     "url": "https://github.com/OWASP/oasis",
     "description": null,
     "language": null,
-    "stars": 22,
+    "stars": 23,
     "forks": 1,
     "open_issues": 0,
     "topics": [],
@@ -412,7 +412,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 299,
-    "watchers": 22
+    "watchers": 23
   },
   {
     "org": "OWASP",
@@ -4657,7 +4657,7 @@
       "visibility"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-13T15:11:10Z",
+    "pushed_at": "2026-12-14T04:53:32Z",
     "created_at": "2024-02-20T17:20:36Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -4665,7 +4665,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 7648,
+    "size_kb": 7716,
     "watchers": 55
   },
   {
@@ -4735,6 +4735,29 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 36,
+    "watchers": 0
+  },
+  {
+    "org": "coreruleset",
+    "repo": "renovate-config",
+    "full_name": "coreruleset/renovate-config",
+    "url": "https://github.com/coreruleset/renovate-config",
+    "description": "Mend Renovate centralized configuration",
+    "language": null,
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 1,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-14T03:55:47Z",
+    "created_at": "2024-04-17T21:49:16Z",
+    "archived": false,
+    "license": null,
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 32,
     "watchers": 0
   },
   {
@@ -5126,29 +5149,6 @@
   },
   {
     "org": "coreruleset",
-    "repo": "renovate-config",
-    "full_name": "coreruleset/renovate-config",
-    "url": "https://github.com/coreruleset/renovate-config",
-    "description": "Mend Renovate centralized configuration",
-    "language": null,
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-09-10T12:15:39Z",
-    "created_at": "2024-04-17T21:49:16Z",
-    "archived": false,
-    "license": null,
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 31,
-    "watchers": 0
-  },
-  {
-    "org": "coreruleset",
     "repo": ".github",
     "full_name": "coreruleset/.github",
     "url": "https://github.com/coreruleset/.github",
@@ -5377,7 +5377,7 @@
     "language": null,
     "stars": 116,
     "forks": 45,
-    "open_issues": 41,
+    "open_issues": 42,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-10-13T05:34:32Z",
@@ -5710,7 +5710,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 170,
+    "size_kb": 179,
     "watchers": 2
   },
   {
@@ -6644,7 +6644,7 @@
     "url": "https://github.com/owasp-oasis/project-overview",
     "description": "General project information.",
     "language": null,
-    "stars": 35,
+    "stars": 36,
     "forks": 3,
     "open_issues": 1,
     "topics": [],
@@ -6658,6 +6658,6 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 394,
-    "watchers": 35
+    "watchers": 36
   }
 ]

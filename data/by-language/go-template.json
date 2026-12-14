@@ -7,11 +7,11 @@
     "description": "Helm Charts for Dependency-Track",
     "language": "Go Template",
     "stars": 87,
-    "forks": 58,
-    "open_issues": 18,
+    "forks": 59,
+    "open_issues": 17,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-12T16:58:21Z",
+    "pushed_at": "2026-12-14T12:37:41Z",
     "created_at": "2024-01-28T16:28:53Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -19,7 +19,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 844,
+    "size_kb": 859,
     "watchers": 87
   }
 ]
