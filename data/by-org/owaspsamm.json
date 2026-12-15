@@ -34,7 +34,7 @@
     "url": "https://github.com/owaspsamm/core",
     "description": "Core model including reused documentation",
     "language": null,
-    "stars": 116,
+    "stars": 117,
     "forks": 45,
     "open_issues": 42,
     "topics": [],
@@ -48,7 +48,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 730,
-    "watchers": 116
+    "watchers": 117
   },
   {
     "org": "owaspsamm",
@@ -57,7 +57,7 @@
     "url": "https://github.com/owaspsamm/toolbox-spreadsheet",
     "description": "Toolbox spreadsheet for assessing maturity and definition of roadmap",
     "language": "Python",
-    "stars": 17,
+    "stars": 18,
     "forks": 7,
     "open_issues": 8,
     "topics": [],
@@ -71,7 +71,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 3438,
-    "watchers": 17
+    "watchers": 18
   },
   {
     "org": "owaspsamm",
@@ -380,7 +380,7 @@
     "description": "NextJS-based single-page application for completing and reviewing SAMM assessments",
     "language": "JavaScript",
     "stars": 80,
-    "forks": 55,
+    "forks": 54,
     "open_issues": 5,
     "topics": [],
     "maturity": "flagship",

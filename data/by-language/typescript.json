@@ -6,9 +6,9 @@
     "url": "https://github.com/OWASP/cve-lite-cli",
     "description": "Fast, developer-friendly dependency vulnerability scanner for JavaScript, TypeScript and Python: local lockfile and requirements scanning, OSV matching, direct vs transitive visibility, --fix, SBOMs, and practical remediation guidance.",
     "language": "TypeScript",
-    "stars": 818,
-    "forks": 233,
-    "open_issues": 186,
+    "stars": 820,
+    "forks": 237,
+    "open_issues": 179,
     "topics": [
       "appsec",
       "cve",
@@ -32,7 +32,7 @@
       "vulnerability-scanner"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-14T13:44:00Z",
+    "pushed_at": "2026-12-15T20:04:20Z",
     "created_at": "2026-03-27T21:27:59Z",
     "archived": false,
     "license": "MIT",
@@ -40,8 +40,8 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 31439,
-    "watchers": 818
+    "size_kb": 32611,
+    "watchers": 820
   },
   {
     "org": "OWASP",
@@ -52,7 +52,7 @@
     "language": "TypeScript",
     "stars": 33,
     "forks": 34,
-    "open_issues": 39,
+    "open_issues": 29,
     "topics": [
       "capture-the-flag",
       "ctf",
@@ -63,7 +63,7 @@
       "self-hosted"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-14T13:27:47Z",
+    "pushed_at": "2026-12-14T23:11:01Z",
     "created_at": "2026-08-14T00:55:46Z",
     "archived": false,
     "license": "MIT",
@@ -71,7 +71,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 17382,
+    "size_kb": 17630,
     "watchers": 33
   },
   {
@@ -82,8 +82,8 @@
     "description": "Encode. Decode. Identify.",
     "language": "TypeScript",
     "stars": 18,
-    "forks": 11,
-    "open_issues": 10,
+    "forks": 12,
+    "open_issues": 11,
     "topics": [
       "ctf",
       "decoding",
@@ -93,7 +93,7 @@
       "security"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-13T18:18:07Z",
+    "pushed_at": "2026-12-14T17:56:00Z",
     "created_at": "2026-10-18T23:52:08Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -101,7 +101,7 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 3131,
+    "size_kb": 3155,
     "watchers": 18
   },
   {
@@ -164,7 +164,7 @@
     "url": "https://github.com/OWASP/www-project-threatatlas",
     "description": "OWASP ThreatAtlas is a collaborative platform for community-driven threat modeling. ",
     "language": "TypeScript",
-    "stars": 125,
+    "stars": 126,
     "forks": 35,
     "open_issues": 4,
     "topics": [],
@@ -178,7 +178,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 2086,
-    "watchers": 125
+    "watchers": 126
   },
   {
     "org": "OWASP",
@@ -610,7 +610,7 @@
       "hacktoberfest"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-14T12:18:35Z",
+    "pushed_at": "2026-12-15T12:17:34Z",
     "created_at": "2021-04-29T16:02:21Z",
     "archived": false,
     "license": "MIT",
@@ -618,7 +618,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 11351,
+    "size_kb": 11355,
     "watchers": 4
   },
   {
@@ -628,9 +628,9 @@
     "url": "https://github.com/juice-shop/juice-shop",
     "description": "OWASP Juice Shop: Probably the most modern and sophisticated insecure web application",
     "language": "TypeScript",
-    "stars": 14764,
-    "forks": 21400,
-    "open_issues": 4,
+    "stars": 14779,
+    "forks": 21427,
+    "open_issues": 6,
     "topics": [
       "24pullrequests",
       "application-security",
@@ -657,7 +657,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 323052,
-    "watchers": 14764
+    "watchers": 14779
   },
   {
     "org": "juice-shop",
@@ -792,10 +792,10 @@
     "language": "TypeScript",
     "stars": 37,
     "forks": 15,
-    "open_issues": 14,
+    "open_issues": 13,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-14T16:27:32Z",
+    "pushed_at": "2026-12-15T17:10:47Z",
     "created_at": "2022-05-20T16:47:48Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -803,7 +803,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 9427,
+    "size_kb": 9506,
     "watchers": 37
   },
   {
@@ -841,7 +841,7 @@
     "open_issues": 3,
     "topics": [],
     "maturity": "production",
-    "pushed_at": "2026-12-12T00:13:50Z",
+    "pushed_at": "2026-12-15T01:41:41Z",
     "created_at": "2021-08-25T02:36:26Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -947,10 +947,10 @@
     "language": "TypeScript",
     "stars": 5,
     "forks": 4,
-    "open_issues": 19,
+    "open_issues": 18,
     "topics": [],
     "maturity": "incubator",
-    "pushed_at": "2026-12-11T16:12:39Z",
+    "pushed_at": "2026-12-15T20:22:30Z",
     "created_at": "2026-04-29T18:29:37Z",
     "archived": false,
     "license": null,

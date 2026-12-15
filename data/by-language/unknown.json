@@ -1,6 +1,31 @@
 [
   {
     "org": "OWASP",
+    "repo": "AISVS",
+    "full_name": "OWASP/AISVS",
+    "url": "https://github.com/OWASP/AISVS",
+    "description": "The AI Security Verification Standard (AISVS) focuses on providing developers, architects, and security professionals with a structured checklist to verify the security of AI-driven applications.",
+    "language": null,
+    "stars": 666,
+    "forks": 180,
+    "open_issues": 25,
+    "topics": [
+      "aisecurity"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-15T06:53:10Z",
+    "created_at": "2025-05-05T19:12:06Z",
+    "archived": false,
+    "license": "CC-BY-SA-4.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 33946,
+    "watchers": 666
+  },
+  {
+    "org": "OWASP",
     "repo": "DevGuide",
     "full_name": "OWASP/DevGuide",
     "url": "https://github.com/OWASP/DevGuide",
@@ -32,7 +57,7 @@
     "url": "https://github.com/OWASP/CTEM-Blueprint",
     "description": null,
     "language": null,
-    "stars": 4,
+    "stars": 5,
     "forks": 1,
     "open_issues": 9,
     "topics": [],
@@ -46,7 +71,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 143,
-    "watchers": 4
+    "watchers": 5
   },
   {
     "org": "OWASP",
@@ -70,31 +95,6 @@
     "has_projects": true,
     "size_kb": 11,
     "watchers": 0
-  },
-  {
-    "org": "OWASP",
-    "repo": "AISVS",
-    "full_name": "OWASP/AISVS",
-    "url": "https://github.com/OWASP/AISVS",
-    "description": "The AI Security Verification Standard (AISVS) focuses on providing developers, architects, and security professionals with a structured checklist to verify the security of AI-driven applications.",
-    "language": null,
-    "stars": 666,
-    "forks": 179,
-    "open_issues": 19,
-    "topics": [
-      "aisecurity"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-12T13:20:47Z",
-    "created_at": "2025-05-05T19:12:06Z",
-    "archived": false,
-    "license": "CC-BY-SA-4.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 33941,
-    "watchers": 666
   },
   {
     "org": "OWASP",
@@ -149,7 +149,7 @@
     "url": "https://github.com/OWASP/OCSD",
     "description": "OWASP Certified Secure-Software Developer",
     "language": null,
-    "stars": 48,
+    "stars": 49,
     "forks": 18,
     "open_issues": 42,
     "topics": [],
@@ -163,7 +163,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 20594,
-    "watchers": 48
+    "watchers": 49
   },
   {
     "org": "OWASP",
@@ -220,7 +220,7 @@
     "language": null,
     "stars": 126,
     "forks": 41,
-    "open_issues": 33,
+    "open_issues": 34,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-11-24T08:26:37Z",
@@ -398,7 +398,7 @@
     "url": "https://github.com/OWASP/oasis",
     "description": null,
     "language": null,
-    "stars": 23,
+    "stars": 27,
     "forks": 1,
     "open_issues": 0,
     "topics": [],
@@ -412,7 +412,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 299,
-    "watchers": 23
+    "watchers": 27
   },
   {
     "org": "OWASP",
@@ -1192,7 +1192,7 @@
     "language": null,
     "stars": 4,
     "forks": 0,
-    "open_issues": 0,
+    "open_issues": 1,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-04-22T18:17:05Z",
@@ -4657,7 +4657,7 @@
       "visibility"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-14T04:53:32Z",
+    "pushed_at": "2026-12-15T18:28:01Z",
     "created_at": "2024-02-20T17:20:36Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -4665,7 +4665,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 7716,
+    "size_kb": 7720,
     "watchers": 55
   },
   {
@@ -5375,7 +5375,7 @@
     "url": "https://github.com/owaspsamm/core",
     "description": "Core model including reused documentation",
     "language": null,
-    "stars": 116,
+    "stars": 117,
     "forks": 45,
     "open_issues": 42,
     "topics": [],
@@ -5389,7 +5389,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 730,
-    "watchers": 116
+    "watchers": 117
   },
   {
     "org": "owaspsamm",
@@ -6248,6 +6248,29 @@
   },
   {
     "org": "owasp-oasis",
+    "repo": "owasp-java-encoder",
+    "full_name": "owasp-oasis/owasp-java-encoder",
+    "url": "https://github.com/owasp-oasis/owasp-java-encoder",
+    "description": "Contextual output encoding for Java 8+: HTML, JavaScript, CSS, XML and URI components. Zero-dependency core with optional JSP and Jakarta adapters.",
+    "language": null,
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "topics": [],
+    "maturity": "incubator",
+    "pushed_at": "2026-12-14T12:50:04Z",
+    "created_at": "2026-12-15T19:51:23Z",
+    "archived": false,
+    "license": "BSD-3-Clause",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 2708,
+    "watchers": 0
+  },
+  {
+    "org": "owasp-oasis",
     "repo": "keycloak",
     "full_name": "owasp-oasis/keycloak",
     "url": "https://github.com/owasp-oasis/keycloak",
@@ -6644,7 +6667,7 @@
     "url": "https://github.com/owasp-oasis/project-overview",
     "description": "General project information.",
     "language": null,
-    "stars": 36,
+    "stars": 40,
     "forks": 3,
     "open_issues": 1,
     "topics": [],
@@ -6658,6 +6681,6 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 394,
-    "watchers": 36
+    "watchers": 40
   }
 ]

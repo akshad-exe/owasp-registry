@@ -36,7 +36,7 @@
     "description": "OWASP VBScan is a Black Box vBulletin Vulnerability Scanner",
     "language": "Perl",
     "stars": 326,
-    "forks": 114,
+    "forks": 113,
     "open_issues": 2,
     "topics": [
       "exploit",
@@ -67,7 +67,7 @@
     "language": "Perl",
     "stars": 1869,
     "forks": 313,
-    "open_issues": 72,
+    "open_issues": 74,
     "topics": [
       "libmodsecurity",
       "modsecurity",
@@ -77,7 +77,7 @@
       "waf"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-14T15:23:53Z",
+    "pushed_at": "2026-12-15T20:35:31Z",
     "created_at": "2015-06-23T16:48:05Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -85,7 +85,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 1892,
+    "size_kb": 1944,
     "watchers": 1869
   },
   {

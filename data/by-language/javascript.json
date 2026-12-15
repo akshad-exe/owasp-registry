@@ -1,6 +1,70 @@
 [
   {
     "org": "OWASP",
+    "repo": "wrongsecrets-ctf-party",
+    "full_name": "OWASP/wrongsecrets-ctf-party",
+    "url": "https://github.com/OWASP/wrongsecrets-ctf-party",
+    "description": "Run Capture the Flags and Security Trainings with OWASP WrongSecrets",
+    "language": "JavaScript",
+    "stars": 59,
+    "forks": 23,
+    "open_issues": 9,
+    "topics": [
+      "aws",
+      "ctf",
+      "ctfd",
+      "docker",
+      "git",
+      "hacktoberfest",
+      "kubernetes",
+      "security",
+      "training-materials"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-15T18:00:30Z",
+    "created_at": "2022-09-04T05:22:54Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 38132,
+    "watchers": 59
+  },
+  {
+    "org": "OWASP",
+    "repo": "CheatSheetSeries",
+    "full_name": "OWASP/CheatSheetSeries",
+    "url": "https://github.com/OWASP/CheatSheetSeries",
+    "description": "The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.",
+    "language": "JavaScript",
+    "stars": 34483,
+    "forks": 4842,
+    "open_issues": 24,
+    "topics": [
+      "application-security",
+      "appsec",
+      "best-practices",
+      "cheatsheets",
+      "code",
+      "owasp",
+      "security"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-15T07:03:41Z",
+    "created_at": "2018-12-21T14:26:43Z",
+    "archived": false,
+    "license": "CC-BY-SA-4.0",
+    "default_branch": "master",
+    "has_discussions": true,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 3039545,
+    "watchers": 34483
+  },
+  {
+    "org": "OWASP",
     "repo": "OWASP-CRT",
     "full_name": "OWASP/OWASP-CRT",
     "url": "https://github.com/OWASP/OWASP-CRT",
@@ -17,7 +81,7 @@
       "owasp"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-14T16:26:54Z",
+    "pushed_at": "2026-12-14T23:10:20Z",
     "created_at": "2026-04-24T18:04:34Z",
     "archived": false,
     "license": "MIT",
@@ -25,39 +89,8 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 7993,
+    "size_kb": 8000,
     "watchers": 5
-  },
-  {
-    "org": "OWASP",
-    "repo": "CheatSheetSeries",
-    "full_name": "OWASP/CheatSheetSeries",
-    "url": "https://github.com/OWASP/CheatSheetSeries",
-    "description": "The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.",
-    "language": "JavaScript",
-    "stars": 34468,
-    "forks": 4836,
-    "open_issues": 15,
-    "topics": [
-      "application-security",
-      "appsec",
-      "best-practices",
-      "cheatsheets",
-      "code",
-      "owasp",
-      "security"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-14T12:56:11Z",
-    "created_at": "2018-12-21T14:26:43Z",
-    "archived": false,
-    "license": "CC-BY-SA-4.0",
-    "default_branch": "master",
-    "has_discussions": true,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 2996576,
-    "watchers": 34468
   },
   {
     "org": "OWASP",
@@ -66,7 +99,7 @@
     "url": "https://github.com/OWASP/threat-dragon",
     "description": "An open source threat modeling tool from OWASP",
     "language": "JavaScript",
-    "stars": 1725,
+    "stars": 1726,
     "forks": 418,
     "open_issues": 101,
     "topics": [
@@ -86,7 +119,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 162758,
-    "watchers": 1725
+    "watchers": 1726
   },
   {
     "org": "OWASP",
@@ -140,39 +173,6 @@
     "has_projects": true,
     "size_kb": 40290,
     "watchers": 87
-  },
-  {
-    "org": "OWASP",
-    "repo": "wrongsecrets-ctf-party",
-    "full_name": "OWASP/wrongsecrets-ctf-party",
-    "url": "https://github.com/OWASP/wrongsecrets-ctf-party",
-    "description": "Run Capture the Flags and Security Trainings with OWASP WrongSecrets",
-    "language": "JavaScript",
-    "stars": 59,
-    "forks": 23,
-    "open_issues": 5,
-    "topics": [
-      "aws",
-      "ctf",
-      "ctfd",
-      "docker",
-      "git",
-      "hacktoberfest",
-      "kubernetes",
-      "security",
-      "training-materials"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-10T05:32:33Z",
-    "created_at": "2022-09-04T05:22:54Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 38127,
-    "watchers": 59
   },
   {
     "org": "OWASP",
@@ -782,7 +782,7 @@
       "yarn-plugin"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-13T17:12:16Z",
+    "pushed_at": "2026-12-15T18:33:50Z",
     "created_at": "2022-06-25T06:08:00Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -1144,6 +1144,32 @@
   },
   {
     "org": "coreruleset",
+    "repo": "documentation",
+    "full_name": "coreruleset/documentation",
+    "url": "https://github.com/coreruleset/documentation",
+    "description": "CRS Documentation",
+    "language": "JavaScript",
+    "stars": 6,
+    "forks": 26,
+    "open_issues": 18,
+    "topics": [
+      "crs",
+      "hugo"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-15T02:57:16Z",
+    "created_at": "2020-06-15T01:28:01Z",
+    "archived": false,
+    "license": null,
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 1472,
+    "watchers": 6
+  },
+  {
+    "org": "coreruleset",
     "repo": "regexp-assemble-syntax",
     "full_name": "coreruleset/regexp-assemble-syntax",
     "url": "https://github.com/coreruleset/regexp-assemble-syntax",
@@ -1168,32 +1194,6 @@
     "has_projects": true,
     "size_kb": 153,
     "watchers": 10
-  },
-  {
-    "org": "coreruleset",
-    "repo": "documentation",
-    "full_name": "coreruleset/documentation",
-    "url": "https://github.com/coreruleset/documentation",
-    "description": "CRS Documentation",
-    "language": "JavaScript",
-    "stars": 6,
-    "forks": 26,
-    "open_issues": 18,
-    "topics": [
-      "crs",
-      "hugo"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-13T02:03:05Z",
-    "created_at": "2020-06-15T01:28:01Z",
-    "archived": false,
-    "license": null,
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 1472,
-    "watchers": 6
   },
   {
     "org": "owtf",
@@ -1233,7 +1233,7 @@
     "description": "NextJS-based single-page application for completing and reviewing SAMM assessments",
     "language": "JavaScript",
     "stars": 80,
-    "forks": 55,
+    "forks": 54,
     "open_issues": 5,
     "topics": [],
     "maturity": "flagship",
@@ -1302,7 +1302,7 @@
     "description": "A GitHub Action for running the ZAP Full scan ",
     "language": "JavaScript",
     "stars": 391,
-    "forks": 73,
+    "forks": 74,
     "open_issues": 10,
     "topics": [
       "actions",
@@ -1331,7 +1331,7 @@
     "description": "A GitHub Action for running the ZAP Baseline scan",
     "language": "JavaScript",
     "stars": 377,
-    "forks": 66,
+    "forks": 67,
     "open_issues": 11,
     "topics": [
       "actions",
@@ -1412,8 +1412,8 @@
     "description": "A collection of ZAP scripts and tips provided by the community - pull requests very welcome!",
     "language": "JavaScript",
     "stars": 899,
-    "forks": 261,
-    "open_issues": 16,
+    "forks": 262,
+    "open_issues": 17,
     "topics": [
       "appsec",
       "dast",
@@ -1564,7 +1564,7 @@
     "language": "JavaScript",
     "stars": 42,
     "forks": 24,
-    "open_issues": 22,
+    "open_issues": 25,
     "topics": [
       "agentic-ai",
       "framework",
@@ -1579,7 +1579,7 @@
       "mapping"
     ],
     "maturity": "incubator",
-    "pushed_at": "2026-12-14T16:39:26Z",
+    "pushed_at": "2026-12-14T20:05:55Z",
     "created_at": "2026-03-31T02:02:55Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -1587,7 +1587,7 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 8960,
+    "size_kb": 10104,
     "watchers": 42
   },
   {
@@ -1622,8 +1622,8 @@
     "url": "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10",
     "description": "OWASP Top 10 for Large Language Model Applications",
     "language": "JavaScript",
-    "stars": 201,
-    "forks": 58,
+    "stars": 203,
+    "forks": 59,
     "open_issues": 67,
     "topics": [],
     "maturity": "incubator",
@@ -1636,7 +1636,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 12052,
-    "watchers": 201
+    "watchers": 203
   },
   {
     "org": "owasp-oasis",

@@ -6,7 +6,7 @@
     "url": "https://github.com/SasanLabs/Owasp-VulnerableApp-Website",
     "description": "Owasp VulnerableApp Website",
     "language": "Astro",
-    "stars": 3,
+    "stars": 4,
     "forks": 1,
     "open_issues": 0,
     "topics": [],
@@ -20,6 +20,6 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 182,
-    "watchers": 3
+    "watchers": 4
   }
 ]

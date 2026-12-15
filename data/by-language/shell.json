@@ -354,8 +354,8 @@
     "description": "Official ModSecurity Docker + Core Rule Set (CRS) images",
     "language": "Shell",
     "stars": 466,
-    "forks": 95,
-    "open_issues": 7,
+    "forks": 96,
+    "open_issues": 6,
     "topics": [
       "core-rule-set",
       "docker",
@@ -363,7 +363,7 @@
       "modsecurity-core-rule-set"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-14T13:14:54Z",
+    "pushed_at": "2026-12-15T14:03:22Z",
     "created_at": "2019-08-09T18:21:00Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -371,7 +371,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 1037,
+    "size_kb": 1067,
     "watchers": 466
   },
   {
