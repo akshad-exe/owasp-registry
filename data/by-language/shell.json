@@ -13,7 +13,7 @@
       "hacktoberfest"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-12T00:34:00Z",
+    "pushed_at": "2026-12-16T12:42:24Z",
     "created_at": "2022-06-09T04:51:07Z",
     "archived": false,
     "license": "AGPL-3.0",
@@ -355,7 +355,7 @@
     "language": "Shell",
     "stars": 466,
     "forks": 96,
-    "open_issues": 6,
+    "open_issues": 7,
     "topics": [
       "core-rule-set",
       "docker",

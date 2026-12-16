@@ -8,7 +8,7 @@
     "language": "Vue",
     "stars": 32,
     "forks": 12,
-    "open_issues": 23,
+    "open_issues": 25,
     "topics": [
       "authoring-tool",
       "bill-of-materials",
@@ -48,14 +48,14 @@
     "language": "Vue",
     "stars": 189,
     "forks": 294,
-    "open_issues": 206,
+    "open_issues": 208,
     "topics": [
       "front-end",
       "vue",
       "vuejs"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-15T20:10:54Z",
+    "pushed_at": "2026-12-16T11:50:42Z",
     "created_at": "2019-10-23T19:50:03Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -63,7 +63,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 34564,
+    "size_kb": 35442,
     "watchers": 189
   },
   {
@@ -97,7 +97,7 @@
     "description": "Prototyping next-generation Dependency-Track user-interface (EXPERIMENTAL)",
     "language": "Vue",
     "stars": 4,
-    "forks": 14,
+    "forks": 15,
     "open_issues": 1,
     "topics": [
       "front-end",

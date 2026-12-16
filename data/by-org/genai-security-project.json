@@ -43,9 +43,9 @@
     "url": "https://github.com/GenAI-Security-Project/agent-control-standard",
     "description": "The open standard for runtime agent control — declarative hooks, policy enforcement, and observability across AI agent frameworks.",
     "language": "Python",
-    "stars": 308,
+    "stars": 309,
     "forks": 107,
-    "open_issues": 304,
+    "open_issues": 305,
     "topics": [
       "agent-safety",
       "ai-agents",
@@ -68,7 +68,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 115111,
-    "watchers": 308
+    "watchers": 309
   },
   {
     "org": "GenAI-Security-Project",
@@ -79,7 +79,7 @@
     "language": "JavaScript",
     "stars": 42,
     "forks": 24,
-    "open_issues": 25,
+    "open_issues": 26,
     "topics": [
       "agentic-ai",
       "framework",
@@ -113,8 +113,8 @@
     "description": null,
     "language": "Python",
     "stars": 141,
-    "forks": 93,
-    "open_issues": 450,
+    "forks": 94,
+    "open_issues": 455,
     "topics": [],
     "maturity": "incubator",
     "pushed_at": "2026-12-13T14:45:08Z",
@@ -137,7 +137,7 @@
     "language": "Python",
     "stars": 89,
     "forks": 57,
-    "open_issues": 11,
+    "open_issues": 12,
     "topics": [],
     "maturity": "incubator",
     "pushed_at": "2026-12-08T22:01:47Z",
@@ -159,8 +159,8 @@
     "description": "This repository contains examples of insecure code and/or security misconfigurations in common Agent frameworks",
     "language": "Python",
     "stars": 27,
-    "forks": 18,
-    "open_issues": 51,
+    "forks": 19,
+    "open_issues": 52,
     "topics": [],
     "maturity": "incubator",
     "pushed_at": "2026-12-04T15:19:10Z",
@@ -181,7 +181,7 @@
     "url": "https://github.com/GenAI-Security-Project/translations",
     "description": "OWASP GenAI Security Project translation pipeline: registry, drafts, review, and released PDFs (public content repo — private during build-out)",
     "language": "JavaScript",
-    "stars": 2,
+    "stars": 3,
     "forks": 4,
     "open_issues": 24,
     "topics": [
@@ -197,7 +197,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 42495,
-    "watchers": 2
+    "watchers": 3
   },
   {
     "org": "GenAI-Security-Project",
@@ -321,7 +321,7 @@
     "url": "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10",
     "description": "OWASP Top 10 for Large Language Model Applications",
     "language": "JavaScript",
-    "stars": 203,
+    "stars": 205,
     "forks": 59,
     "open_issues": 67,
     "topics": [],
@@ -335,7 +335,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 12052,
-    "watchers": 203
+    "watchers": 205
   },
   {
     "org": "GenAI-Security-Project",

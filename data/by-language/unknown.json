@@ -8,12 +8,12 @@
     "language": null,
     "stars": 666,
     "forks": 180,
-    "open_issues": 25,
+    "open_issues": 26,
     "topics": [
       "aisecurity"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-15T06:53:10Z",
+    "pushed_at": "2026-12-16T05:29:04Z",
     "created_at": "2025-05-05T19:12:06Z",
     "archived": false,
     "license": "CC-BY-SA-4.0",
@@ -21,7 +21,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 33946,
+    "size_kb": 33951,
     "watchers": 666
   },
   {
@@ -31,7 +31,7 @@
     "url": "https://github.com/OWASP/DevGuide",
     "description": "The OWASP Developer Guide",
     "language": null,
-    "stars": 2198,
+    "stars": 2199,
     "forks": 412,
     "open_issues": 12,
     "topics": [
@@ -48,7 +48,7 @@
     "has_wiki": true,
     "has_projects": false,
     "size_kb": 52555,
-    "watchers": 2198
+    "watchers": 2199
   },
   {
     "org": "OWASP",
@@ -218,7 +218,7 @@
     "url": "https://github.com/OWASP/quantum-security-project",
     "description": null,
     "language": null,
-    "stars": 126,
+    "stars": 125,
     "forks": 41,
     "open_issues": 34,
     "topics": [],
@@ -232,7 +232,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 981,
-    "watchers": 126
+    "watchers": 125
   },
   {
     "org": "OWASP",
@@ -3581,7 +3581,7 @@
     "language": null,
     "stars": 3,
     "forks": 2,
-    "open_issues": 42,
+    "open_issues": 43,
     "topics": [],
     "maturity": "foundation",
     "pushed_at": "2026-09-11T00:29:30Z",
@@ -4657,7 +4657,7 @@
       "visibility"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-15T18:28:01Z",
+    "pushed_at": "2026-12-16T03:48:38Z",
     "created_at": "2024-02-20T17:20:36Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -4665,7 +4665,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 7720,
+    "size_kb": 7784,
     "watchers": 55
   },
   {
@@ -5702,7 +5702,7 @@
     "open_issues": 0,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-13T14:52:35Z",
+    "pushed_at": "2026-12-16T12:04:00Z",
     "created_at": "2024-01-22T12:25:40Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -6258,7 +6258,7 @@
     "open_issues": 0,
     "topics": [],
     "maturity": "incubator",
-    "pushed_at": "2026-12-14T12:50:04Z",
+    "pushed_at": "2026-12-15T21:09:55Z",
     "created_at": "2026-12-15T19:51:23Z",
     "archived": false,
     "license": "BSD-3-Clause",
@@ -6266,7 +6266,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 2708,
+    "size_kb": 2724,
     "watchers": 0
   },
   {
