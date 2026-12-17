@@ -1,32 +1,26 @@
 [
   {
     "org": "OWASP",
-    "repo": "threat-dragon",
-    "full_name": "OWASP/threat-dragon",
-    "url": "https://github.com/OWASP/threat-dragon",
-    "description": "An open source threat modeling tool from OWASP",
+    "repo": "www-project-artificial-intelligence-vulnerability-scoring-system",
+    "full_name": "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system",
+    "url": "https://github.com/OWASP/www-project-artificial-intelligence-vulnerability-scoring-system",
+    "description": "OWASP Foundation web repository",
     "language": "JavaScript",
-    "stars": 1726,
-    "forks": 419,
-    "open_issues": 101,
-    "topics": [
-      "owasp",
-      "owasp-threat-dragon",
-      "sdlc",
-      "threat-dragon",
-      "threat-modeling"
-    ],
+    "stars": 87,
+    "forks": 37,
+    "open_issues": 0,
+    "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-16T12:35:27Z",
-    "created_at": "2020-06-02T12:37:47Z",
+    "pushed_at": "2026-12-17T01:48:01Z",
+    "created_at": "2025-04-27T14:44:53Z",
     "archived": false,
-    "license": "Apache-2.0",
+    "license": "NOASSERTION",
     "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 162758,
-    "watchers": 1726
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 40316,
+    "watchers": 87
   },
   {
     "org": "OWASP",
@@ -46,7 +40,7 @@
       "owasp"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-16T09:52:59Z",
+    "pushed_at": "2026-12-16T19:28:11Z",
     "created_at": "2026-04-24T18:04:34Z",
     "archived": false,
     "license": "MIT",
@@ -54,8 +48,37 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 8000,
+    "size_kb": 8005,
     "watchers": 5
+  },
+  {
+    "org": "OWASP",
+    "repo": "threat-dragon",
+    "full_name": "OWASP/threat-dragon",
+    "url": "https://github.com/OWASP/threat-dragon",
+    "description": "An open source threat modeling tool from OWASP",
+    "language": "JavaScript",
+    "stars": 1727,
+    "forks": 419,
+    "open_issues": 101,
+    "topics": [
+      "owasp",
+      "owasp-threat-dragon",
+      "sdlc",
+      "threat-dragon",
+      "threat-modeling"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-16T12:35:27Z",
+    "created_at": "2020-06-02T12:37:47Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 162761,
+    "watchers": 1727
   },
   {
     "org": "OWASP",
@@ -97,9 +120,9 @@
     "url": "https://github.com/OWASP/CheatSheetSeries",
     "description": "The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.",
     "language": "JavaScript",
-    "stars": 34496,
-    "forks": 4842,
-    "open_issues": 24,
+    "stars": 34507,
+    "forks": 4846,
+    "open_issues": 29,
     "topics": [
       "application-security",
       "appsec",
@@ -119,7 +142,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 3039545,
-    "watchers": 34496
+    "watchers": 34507
   },
   {
     "org": "OWASP",
@@ -150,29 +173,6 @@
     "has_projects": true,
     "size_kb": 21997,
     "watchers": 12
-  },
-  {
-    "org": "OWASP",
-    "repo": "www-project-artificial-intelligence-vulnerability-scoring-system",
-    "full_name": "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system",
-    "url": "https://github.com/OWASP/www-project-artificial-intelligence-vulnerability-scoring-system",
-    "description": "OWASP Foundation web repository",
-    "language": "JavaScript",
-    "stars": 87,
-    "forks": 37,
-    "open_issues": 0,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-12T22:12:45Z",
-    "created_at": "2025-04-27T14:44:53Z",
-    "archived": false,
-    "license": "NOASSERTION",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 40290,
-    "watchers": 87
   },
   {
     "org": "OWASP",
@@ -782,7 +782,7 @@
       "yarn-plugin"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-16T03:00:15Z",
+    "pushed_at": "2026-12-16T18:37:35Z",
     "created_at": "2022-06-25T06:08:00Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -1308,7 +1308,7 @@
     "description": "A GitHub Action for running the ZAP Full scan ",
     "language": "JavaScript",
     "stars": 391,
-    "forks": 74,
+    "forks": 75,
     "open_issues": 10,
     "topics": [
       "actions",
@@ -1557,13 +1557,38 @@
   },
   {
     "org": "GenAI-Security-Project",
+    "repo": "translations",
+    "full_name": "GenAI-Security-Project/translations",
+    "url": "https://github.com/GenAI-Security-Project/translations",
+    "description": "OWASP GenAI Security Project translation pipeline: registry, drafts, review, and released PDFs (public content repo — private during build-out)",
+    "language": "JavaScript",
+    "stars": 3,
+    "forks": 4,
+    "open_issues": 25,
+    "topics": [
+      "incubator"
+    ],
+    "maturity": "incubator",
+    "pushed_at": "2026-12-17T03:25:36Z",
+    "created_at": "2026-09-19T23:12:56Z",
+    "archived": false,
+    "license": null,
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 42497,
+    "watchers": 3
+  },
+  {
+    "org": "GenAI-Security-Project",
     "repo": "crosswalk",
     "full_name": "GenAI-Security-Project/crosswalk",
     "url": "https://github.com/GenAI-Security-Project/crosswalk",
     "description": null,
     "language": "JavaScript",
-    "stars": 42,
-    "forks": 24,
+    "stars": 44,
+    "forks": 26,
     "open_issues": 26,
     "topics": [
       "agentic-ai",
@@ -1579,7 +1604,7 @@
       "mapping"
     ],
     "maturity": "incubator",
-    "pushed_at": "2026-12-14T20:05:55Z",
+    "pushed_at": "2026-12-17T03:25:33Z",
     "created_at": "2026-03-31T02:02:55Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -1587,33 +1612,8 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 10104,
-    "watchers": 42
-  },
-  {
-    "org": "GenAI-Security-Project",
-    "repo": "translations",
-    "full_name": "GenAI-Security-Project/translations",
-    "url": "https://github.com/GenAI-Security-Project/translations",
-    "description": "OWASP GenAI Security Project translation pipeline: registry, drafts, review, and released PDFs (public content repo — private during build-out)",
-    "language": "JavaScript",
-    "stars": 3,
-    "forks": 4,
-    "open_issues": 24,
-    "topics": [
-      "incubator"
-    ],
-    "maturity": "incubator",
-    "pushed_at": "2026-11-25T16:47:40Z",
-    "created_at": "2026-09-19T23:12:56Z",
-    "archived": false,
-    "license": null,
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 42495,
-    "watchers": 3
+    "size_kb": 10107,
+    "watchers": 44
   },
   {
     "org": "GenAI-Security-Project",
@@ -1622,7 +1622,7 @@
     "url": "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10",
     "description": "OWASP Top 10 for Large Language Model Applications",
     "language": "JavaScript",
-    "stars": 205,
+    "stars": 206,
     "forks": 59,
     "open_issues": 67,
     "topics": [],
@@ -1636,7 +1636,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 12052,
-    "watchers": 205
+    "watchers": 206
   },
   {
     "org": "owasp-oasis",

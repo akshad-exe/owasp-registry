@@ -237,8 +237,8 @@
     "description": ".NET library to consume and produce CycloneDX Software Bill of Materials (SBOM)",
     "language": "C#",
     "stars": 30,
-    "forks": 40,
-    "open_issues": 42,
+    "forks": 41,
+    "open_issues": 43,
     "topics": [
       "bill-of-materials",
       "bom",

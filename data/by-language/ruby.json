@@ -996,14 +996,14 @@
     "language": "Ruby",
     "stars": 29,
     "forks": 57,
-    "open_issues": 38,
+    "open_issues": 35,
     "topics": [
       "cyclonedx",
       "registry",
       "taxonomy"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-12T10:01:52Z",
+    "pushed_at": "2026-12-16T14:44:36Z",
     "created_at": "2021-09-03T03:45:07Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -1011,7 +1011,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 314,
+    "size_kb": 315,
     "watchers": 29
   },
   {

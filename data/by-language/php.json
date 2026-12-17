@@ -30,7 +30,7 @@
     "description": "The Secure Coding Dojo is a platform for delivering secure coding knowledge.",
     "language": "PHP",
     "stars": 616,
-    "forks": 162,
+    "forks": 163,
     "open_issues": 13,
     "topics": [
       "owasp",
@@ -377,7 +377,7 @@
     "description": "ZAP add-on containing the web-backdoors and attack files from FuzzDB",
     "language": "PHP",
     "stars": 20,
-    "forks": 13,
+    "forks": 14,
     "open_issues": 0,
     "topics": [
       "zap-plugin",
@@ -404,7 +404,7 @@
     "language": "PHP",
     "stars": 11,
     "forks": 36,
-    "open_issues": 15,
+    "open_issues": 20,
     "topics": [
       "apache",
       "appsec",
