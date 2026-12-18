@@ -199,7 +199,7 @@
     "description": "CycloneDX CLI tool for SBOM analysis, merging, diffs and format conversions.",
     "language": "C#",
     "stars": 571,
-    "forks": 87,
+    "forks": 86,
     "open_issues": 131,
     "topics": [
       "bill-of-materials",

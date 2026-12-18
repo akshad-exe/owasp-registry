@@ -7,7 +7,7 @@
     "description": "Open SAMMY codebase",
     "language": "PHP",
     "stars": 30,
-    "forks": 17,
+    "forks": 18,
     "open_issues": 7,
     "topics": [],
     "maturity": "flagship",
@@ -29,7 +29,7 @@
     "url": "https://github.com/OWASP/SecureCodingDojo",
     "description": "The Secure Coding Dojo is a platform for delivering secure coding knowledge.",
     "language": "PHP",
-    "stars": 616,
+    "stars": 617,
     "forks": 163,
     "open_issues": 13,
     "topics": [
@@ -47,7 +47,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 384469,
-    "watchers": 616
+    "watchers": 617
   },
   {
     "org": "OWASP",
@@ -79,7 +79,7 @@
     "url": "https://github.com/OWASP/OWASPWebGoatPHP",
     "description": "A deliberately vulnerable web application for learning web application security.",
     "language": "PHP",
-    "stars": 169,
+    "stars": 170,
     "forks": 250,
     "open_issues": 6,
     "topics": [],
@@ -93,7 +93,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 5840,
-    "watchers": 169
+    "watchers": 170
   },
   {
     "org": "OWASP",

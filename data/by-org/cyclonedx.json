@@ -1,6 +1,42 @@
 [
   {
     "org": "CycloneDX",
+    "repo": "cyclonedx-gradle-plugin",
+    "full_name": "CycloneDX/cyclonedx-gradle-plugin",
+    "url": "https://github.com/CycloneDX/cyclonedx-gradle-plugin",
+    "description": "Creates CycloneDX Software Bill of Materials (SBOM) from Gradle projects",
+    "language": "Java",
+    "stars": 244,
+    "forks": 109,
+    "open_issues": 93,
+    "topics": [
+      "bill-of-materials",
+      "bom",
+      "cyclonedx",
+      "gradle",
+      "gradle-plugin",
+      "owasp",
+      "package-url",
+      "purl",
+      "sbom",
+      "sbom-generator",
+      "software-bill-of-materials",
+      "spdx"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-18T06:31:54Z",
+    "created_at": "2018-05-30T14:52:05Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "master",
+    "has_discussions": true,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 2070,
+    "watchers": 244
+  },
+  {
+    "org": "CycloneDX",
     "repo": "cyclonedx-core-java",
     "full_name": "CycloneDX/cyclonedx-core-java",
     "url": "https://github.com/CycloneDX/cyclonedx-core-java",
@@ -34,7 +70,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 32235,
+    "size_kb": 32240,
     "watchers": 125
   },
   {
@@ -76,7 +112,7 @@
     "language": "XSLT",
     "stars": 596,
     "forks": 104,
-    "open_issues": 250,
+    "open_issues": 254,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -176,48 +212,12 @@
   },
   {
     "org": "CycloneDX",
-    "repo": "cyclonedx-gradle-plugin",
-    "full_name": "CycloneDX/cyclonedx-gradle-plugin",
-    "url": "https://github.com/CycloneDX/cyclonedx-gradle-plugin",
-    "description": "Creates CycloneDX Software Bill of Materials (SBOM) from Gradle projects",
-    "language": "Java",
-    "stars": 244,
-    "forks": 109,
-    "open_issues": 99,
-    "topics": [
-      "bill-of-materials",
-      "bom",
-      "cyclonedx",
-      "gradle",
-      "gradle-plugin",
-      "owasp",
-      "package-url",
-      "purl",
-      "sbom",
-      "sbom-generator",
-      "software-bill-of-materials",
-      "spdx"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-16T14:15:35Z",
-    "created_at": "2018-05-30T14:52:05Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "master",
-    "has_discussions": true,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 1973,
-    "watchers": 244
-  },
-  {
-    "org": "CycloneDX",
     "repo": "cyclonedx-rust-cargo",
     "full_name": "CycloneDX/cyclonedx-rust-cargo",
     "url": "https://github.com/CycloneDX/cyclonedx-rust-cargo",
     "description": "Creates CycloneDX Software Bill of Materials (SBOM) from Rust (Cargo) projects",
     "language": "Rust",
-    "stars": 189,
+    "stars": 190,
     "forks": 76,
     "open_issues": 55,
     "topics": [
@@ -249,7 +249,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 3313,
-    "watchers": 189
+    "watchers": 190
   },
   {
     "org": "CycloneDX",
@@ -259,8 +259,8 @@
     "description": "Data and schema powering the worlds largest collection of SBOM/xBOM products, projects, and services",
     "language": "HTML",
     "stars": 31,
-    "forks": 159,
-    "open_issues": 51,
+    "forks": 161,
+    "open_issues": 53,
     "topics": [
       "aibom",
       "cbom",
@@ -296,7 +296,7 @@
     "url": "https://github.com/CycloneDX/cyclonedx-python-lib",
     "description": "Functionality and DataModels of OWASP CycloneDX for Python",
     "language": "Python",
-    "stars": 122,
+    "stars": 123,
     "forks": 85,
     "open_issues": 67,
     "topics": [
@@ -330,7 +330,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 4293,
-    "watchers": 122
+    "watchers": 123
   },
   {
     "org": "CycloneDX",
@@ -605,7 +605,7 @@
     "url": "https://github.com/CycloneDX/cyclonedx-python",
     "description": "CycloneDX Software Bill of Materials (SBOM) generator for Python projects and environments",
     "language": "Python",
-    "stars": 412,
+    "stars": 413,
     "forks": 114,
     "open_issues": 36,
     "topics": [
@@ -639,7 +639,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 5423,
-    "watchers": 412
+    "watchers": 413
   },
   {
     "org": "CycloneDX",
@@ -690,7 +690,7 @@
     "url": "https://github.com/CycloneDX/sbom-utility",
     "description": "Utility that provides an API platform for validating, querying and managing BOM data",
     "language": "Go",
-    "stars": 173,
+    "stars": 174,
     "forks": 31,
     "open_issues": 41,
     "topics": [
@@ -724,7 +724,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 17899,
-    "watchers": 173
+    "watchers": 174
   },
   {
     "org": "CycloneDX",
@@ -1004,7 +1004,7 @@
     "description": "CycloneDX CLI tool for SBOM analysis, merging, diffs and format conversions.",
     "language": "C#",
     "stars": 571,
-    "forks": 87,
+    "forks": 86,
     "open_issues": 131,
     "topics": [
       "bill-of-materials",

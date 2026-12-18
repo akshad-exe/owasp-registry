@@ -7,7 +7,7 @@
     "description": "O-Saft  - OWASP SSL advanced forensic tool",
     "language": "Perl",
     "stars": 390,
-    "forks": 87,
+    "forks": 88,
     "open_issues": 12,
     "topics": [
       "certificate",
@@ -65,7 +65,7 @@
     "url": "https://github.com/owasp-modsecurity/ModSecurity-nginx",
     "description": "ModSecurity v3 Nginx Connector",
     "language": "Perl",
-    "stars": 1869,
+    "stars": 1870,
     "forks": 313,
     "open_issues": 75,
     "topics": [
@@ -86,7 +86,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1953,
-    "watchers": 1869
+    "watchers": 1870
   },
   {
     "org": "owasp-modsecurity",
@@ -172,7 +172,7 @@
     "language": "Perl",
     "stars": 89,
     "forks": 11,
-    "open_issues": 4,
+    "open_issues": 5,
     "topics": [
       "coraza-waf",
       "nginx"
