@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find Contributions — OWASP Registry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --bg: #0d1117; --bg-elevated: #161b22; --border: #30363d; --fg: #e6edf3; --fg-muted: #8b949e; --accent: #58a6ff; --success: #3fb950; --warning: #d29922; --card: #161b22; }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--fg); line-height: 1.6; min-height: 100vh; }
+    .container { max-width: 1000px; margin: 0 auto; padding: 2rem; }
+    header { margin-bottom: 2rem; }
+    h1 { font-size: 2rem; font-weight: 700; }
+    .back { display: inline-block; margin-bottom: 1rem; color: var(--accent); text-decoration: none; font-size: 0.9rem; }
+    .back:hover { text-decoration: underline; }
+    .tabs { display: flex; gap: 0.5rem; margin-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+    .tab { padding: 0.75rem 1.5rem; background: none; border: none; color: var(--fg-muted); font-family: inherit; font-size: 0.9rem; font-weight: 500; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; transition: all 0.2s; }
+    .tab:hover { color: var(--fg); }
+    .tab.active { color: var(--accent); border-bottom-color: var(--accent); }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; animation: fadeIn 0.2s; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+    .repo-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem; margin-bottom: 1rem; transition: border-color 0.2s; }
+    .repo-card:hover { border-color: var(--accent); }
+    .repo-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.75rem; }
+    .repo-title { font-size: 1rem; font-weight: 600; }
+    .repo-title a { color: var(--accent); text-decoration: none; font-family: 'JetBrains Mono', monospace; }
+    .repo-title a:hover { text-decoration: underline; }
+    .badges { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .badge { padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.65rem; font-weight: 700; }
+    .badge-gfi { background: rgba(63,185,80,0.2); color: var(--success); border: 1px solid var(--success); }
+    .badge-hw { background: rgba(210,153,34,0.2); color: var(--warning); border: 1px solid var(--warning); }
+    .badge-maturity { background: var(--bg); color: var(--fg-muted); border: 1px solid var(--border); }
+    .repo-meta { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 0.75rem; font-size: 0.8rem; color: var(--fg-muted); }
+    .repo-meta span { display: flex; align-items: center; gap: 0.35rem; }
+    .repo-meta strong { color: var(--fg); font-family: 'JetBrains Mono', monospace; }
+    .repo-desc { color: var(--fg-muted); font-size: 0.85rem; margin-bottom: 0.75rem; }
+    .repo-topics { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.75rem; }
+    .topic { font-size: 0.65rem; padding: 0.15rem 0.5rem; background: var(--bg); border: 1px solid var(--border); border-radius: 3px; color: var(--fg-muted); }
+    .repo-actions { display: flex; gap: 0.75rem; }
+    .btn { padding: 0.5rem 1rem; border-radius: 6px; font-size: 0.8rem; font-weight: 500; text-decoration: none; transition: all 0.2s; }
+    .btn-primary { background: var(--accent); color: var(--bg); }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary { background: var(--bg-elevated); color: var(--fg); border: 1px solid var(--border); }
+    .btn-secondary:hover { border-color: var(--accent); }
+    .empty { text-align: center; padding: 3rem; color: var(--fg-muted); }
+    footer { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border); color: var(--fg-muted); font-size: 0.85rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a href="index.html" class="back">← Back to Registry</a>
+      <h1>Find Contributions</h1>
+      <p style="color: var(--fg-muted); margin-top: 0.5rem;">Repositories actively welcoming new contributors</p>
+    </header>
+
+    <div class="tabs">
+      <button class="tab active" data-tab="gfi">Good First Issues (0)</button>
+      <button class="tab" data-tab="hw">Help Wanted (0)</button>
+      <button class="tab" data-tab="fresh">Recently Active (0)</button>
+    </div>
+
+    <div id="gfi" class="tab-panel active">
+      <div class="empty">No repositories with "good first issue" labels found</div>
+    </div>
+    <div id="hw" class="tab-panel">
+      <div class="empty">No repositories with "help wanted" labels found</div>
+    </div>
+    <div id="fresh" class="tab-panel">
+      <div class="empty">No recently active repositories with contribution labels</div>
+    </div>
+
+    <footer>
+      <p>Data refreshed daily via GitHub Actions • <a href="https://github.com/akshad-exe/owasp-registry" target="_blank" rel="noopener" style="color: var(--accent);">Source</a></p>
+    </footer>
+  </div>
+
+  <script>
+    document.querySelectorAll('.tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+        document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+        tab.classList.add('active');
+        document.getElementById(tab.dataset.tab).classList.add('active');
+      });
+    });
+
+    function renderCard(r) {
+      return `
+        <div class="repo-card">
+          <div class="repo-header">
+            <div class="repo-title"><a href="${r.url}" target="_blank" rel="noopener">${r.org}/${r.repo}</a></div>
+            <div class="badges">
+              ${r.good_first_issues > 0 ? `<span class="badge badge-gfi">${r.good_first_issues} Good First Issues</span>` : ''}
+              ${r.help_wanted > 0 ? `<span class="badge badge-hw">${r.help_wanted} Help Wanted</span>` : ''}
+              <span class="badge badge-maturity">${r.maturity}</span>
+            </div>
+          </div>
+          <div class="repo-meta">
+            <span>★ <strong>${r.stars}</strong></span>
+            <span>🍴 <strong>${r.forks}</strong></span>
+            <span>${r.language || '—'}</span>
+            <span>${r.recent_activity_days < 999 ? `🕒 ${r.recent_activity_days}d ago` : '🕒 stale'}</span>
+            <span>${r.has_contributing ? '📝 CONTRIBUTING.md' : ''}</span>
+          </div>
+          <p class="repo-desc">${r.description || 'No description'}</p>
+          <div class="repo-topics">
+            ${r.topics.slice(0, 6).map(t => `<span class="topic">${t}</span>`).join('')}
+          </div>
+          <div class="repo-actions">
+            <a href="${r.url}" target="_blank" rel="noopener" class="btn btn-primary">View Repository</a>
+            <a href="${r.url}/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22" target="_blank" rel="noopener" class="btn btn-secondary">Good First Issues</a>
+            <a href="${r.url}/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22" target="_blank" rel="noopener" class="btn btn-secondary">Help Wanted</a>
+          </div>
+        </div>
+      `;
+    }
+  </script>
+</body>
+</html>
