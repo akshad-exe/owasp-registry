@@ -6,8 +6,8 @@
     "url": "https://github.com/juice-shop/pwning-juice-shop",
     "description": "Antora/Asciidoc content for Bjoern Kimminich's free eBook \"Pwning OWASP Juice Shop\"",
     "language": "Handlebars",
-    "stars": 248,
-    "forks": 164,
+    "stars": 250,
+    "forks": 165,
     "open_issues": 6,
     "topics": [
       "antora",
@@ -29,6 +29,6 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 172110,
-    "watchers": 248
+    "watchers": 250
   }
 ]

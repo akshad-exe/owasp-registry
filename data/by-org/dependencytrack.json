@@ -8,14 +8,14 @@
     "language": "Vue",
     "stars": 190,
     "forks": 290,
-    "open_issues": 213,
+    "open_issues": 210,
     "topics": [
       "front-end",
       "vue",
       "vuejs"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-18T01:22:36Z",
+    "pushed_at": "2026-12-18T11:45:43Z",
     "created_at": "2019-10-23T19:50:03Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -23,7 +23,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 35843,
+    "size_kb": 36183,
     "watchers": 190
   },
   {
@@ -33,9 +33,9 @@
     "url": "https://github.com/DependencyTrack/dependency-track",
     "description": "Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.",
     "language": "Java",
-    "stars": 4632,
-    "forks": 905,
-    "open_issues": 933,
+    "stars": 4636,
+    "forks": 909,
+    "open_issues": 934,
     "topics": [
       "appsec",
       "bill-of-materials",
@@ -67,7 +67,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 144639,
-    "watchers": 4632
+    "watchers": 4636
   },
   {
     "org": "DependencyTrack",
@@ -77,7 +77,7 @@
     "description": "Go client library for OWASP Dependency-Track",
     "language": "Go",
     "stars": 40,
-    "forks": 33,
+    "forks": 32,
     "open_issues": 10,
     "topics": [
       "bom",
@@ -131,7 +131,7 @@
     "description": "Helm Charts for Dependency-Track",
     "language": "Go Template",
     "stars": 88,
-    "forks": 59,
+    "forks": 60,
     "open_issues": 17,
     "topics": [],
     "maturity": "flagship",

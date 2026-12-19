@@ -1,43 +1,14 @@
 [
   {
     "org": "OWASP",
-    "repo": "OWASP-CRT",
-    "full_name": "OWASP/OWASP-CRT",
-    "url": "https://github.com/OWASP/OWASP-CRT",
-    "description": "An automated tool to verify contributions and generate verifiable credentials for OWASP community members.",
-    "language": "JavaScript",
-    "stars": 6,
-    "forks": 18,
-    "open_issues": 2,
-    "topics": [
-      "automation",
-      "certificates",
-      "community-recognition",
-      "credentials",
-      "owasp"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-17T20:41:06Z",
-    "created_at": "2026-04-24T18:04:34Z",
-    "archived": false,
-    "license": "MIT",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 8008,
-    "watchers": 6
-  },
-  {
-    "org": "OWASP",
     "repo": "CheatSheetSeries",
     "full_name": "OWASP/CheatSheetSeries",
     "url": "https://github.com/OWASP/CheatSheetSeries",
     "description": "The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.",
     "language": "JavaScript",
-    "stars": 34522,
-    "forks": 4848,
-    "open_issues": 29,
+    "stars": 34540,
+    "forks": 4850,
+    "open_issues": 24,
     "topics": [
       "application-security",
       "appsec",
@@ -48,7 +19,7 @@
       "security"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-17T14:45:12Z",
+    "pushed_at": "2026-12-19T07:09:13Z",
     "created_at": "2018-12-21T14:26:43Z",
     "archived": false,
     "license": "CC-BY-SA-4.0",
@@ -56,8 +27,37 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 3020864,
-    "watchers": 34522
+    "size_kb": 3028092,
+    "watchers": 34540
+  },
+  {
+    "org": "OWASP",
+    "repo": "OWASP-CRT",
+    "full_name": "OWASP/OWASP-CRT",
+    "url": "https://github.com/OWASP/OWASP-CRT",
+    "description": "An automated tool to verify contributions and generate verifiable credentials for OWASP community members.",
+    "language": "JavaScript",
+    "stars": 6,
+    "forks": 19,
+    "open_issues": 3,
+    "topics": [
+      "automation",
+      "certificates",
+      "community-recognition",
+      "credentials",
+      "owasp"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-19T00:36:01Z",
+    "created_at": "2026-04-24T18:04:34Z",
+    "archived": false,
+    "license": "MIT",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 8012,
+    "watchers": 6
   },
   {
     "org": "OWASP",
@@ -122,8 +122,8 @@
     "url": "https://github.com/OWASP/threat-dragon",
     "description": "An open source threat modeling tool from OWASP",
     "language": "JavaScript",
-    "stars": 1729,
-    "forks": 419,
+    "stars": 1731,
+    "forks": 418,
     "open_issues": 101,
     "topics": [
       "owasp",
@@ -142,7 +142,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 162761,
-    "watchers": 1729
+    "watchers": 1731
   },
   {
     "org": "OWASP",
@@ -766,7 +766,7 @@
     "language": "JavaScript",
     "stars": 28,
     "forks": 11,
-    "open_issues": 36,
+    "open_issues": 38,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -782,7 +782,7 @@
       "yarn-plugin"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-16T18:37:35Z",
+    "pushed_at": "2026-12-19T03:28:47Z",
     "created_at": "2022-06-25T06:08:00Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -790,7 +790,7 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 9498,
+    "size_kb": 9502,
     "watchers": 28
   },
   {
@@ -802,7 +802,7 @@
     "language": "JavaScript",
     "stars": 154,
     "forks": 32,
-    "open_issues": 27,
+    "open_issues": 28,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -1157,7 +1157,7 @@
       "hugo"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-15T23:15:43Z",
+    "pushed_at": "2026-12-19T01:29:58Z",
     "created_at": "2020-06-15T01:28:01Z",
     "archived": false,
     "license": null,

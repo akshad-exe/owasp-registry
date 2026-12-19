@@ -7,8 +7,8 @@
     "description": "OWASP VulnerableApp Project: Break it. Scan it. Reproduce it. Benchmark against it. Improve it.",
     "language": "Java",
     "stars": 488,
-    "forks": 859,
-    "open_issues": 112,
+    "forks": 860,
+    "open_issues": 113,
     "topics": [
       "appsec",
       "benchmark",
@@ -30,7 +30,7 @@
       "zaproxy"
     ],
     "maturity": "production",
-    "pushed_at": "2026-12-18T07:33:02Z",
+    "pushed_at": "2026-12-19T05:48:39Z",
     "created_at": "2019-09-07T06:49:05Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -38,7 +38,7 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 165429,
+    "size_kb": 165580,
     "watchers": 488
   },
   {

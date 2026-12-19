@@ -1,7 +1,7 @@
 {
   "total_orgs": 18,
   "total_repos": 1880,
-  "total_stars": 238852,
+  "total_stars": 238974,
   "languages": 41,
   "by_maturity": {
     "flagship": 11,
@@ -16,11 +16,11 @@
     },
     {
       "lang": "Unknown",
-      "count": 283
+      "count": 282
     },
     {
       "lang": "Python",
-      "count": 150
+      "count": 151
     },
     {
       "lang": "Java",
@@ -36,7 +36,7 @@
     },
     {
       "lang": "TypeScript",
-      "count": 38
+      "count": 39
     },
     {
       "lang": "Go",
@@ -51,5 +51,5 @@
       "count": 20
     }
   ],
-  "fetched_at": "2026-12-18T07:35:38.118Z"
+  "fetched_at": "2026-12-19T07:17:32.595Z"
 }

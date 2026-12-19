@@ -1,12 +1,46 @@
 [
   {
     "org": "GenAI-Security-Project",
+    "repo": "agent-control-standard",
+    "full_name": "GenAI-Security-Project/agent-control-standard",
+    "url": "https://github.com/GenAI-Security-Project/agent-control-standard",
+    "description": "The open standard for runtime agent control — declarative hooks, policy enforcement, and observability across AI agent frameworks.",
+    "language": "Python",
+    "stars": 311,
+    "forks": 107,
+    "open_issues": 309,
+    "topics": [
+      "agent-safety",
+      "ai-agents",
+      "governance",
+      "middleware",
+      "observability",
+      "open-standard",
+      "opentelemetry",
+      "owasp",
+      "policy-enforcement",
+      "runtime-control"
+    ],
+    "maturity": "incubator",
+    "pushed_at": "2026-12-18T16:37:24Z",
+    "created_at": "2026-04-10T22:30:37Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "integration",
+    "has_discussions": true,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 115228,
+    "watchers": 311
+  },
+  {
+    "org": "GenAI-Security-Project",
     "repo": "GenAI-Red-Team-Lab",
     "full_name": "GenAI-Security-Project/GenAI-Red-Team-Lab",
     "url": "https://github.com/GenAI-Security-Project/GenAI-Red-Team-Lab",
     "description": "Provides a collection of sandboxes, exploitation code, and tutorials that exemplifies GenAI Red Teaming exercises. It aims to help security researchers and developers test, probe, and evaluate the safety and security of GenAI-based applications.",
     "language": "Python",
-    "stars": 90,
+    "stars": 91,
     "forks": 57,
     "open_issues": 14,
     "topics": [],
@@ -20,7 +54,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 7320,
-    "watchers": 90
+    "watchers": 91
   },
   {
     "org": "GenAI-Security-Project",
@@ -52,7 +86,7 @@
     "url": "https://github.com/GenAI-Security-Project/GenAI-Threat-Intelligence-Initiative",
     "description": "Github Location for the GenAI Security Project's Threat Intelligence Initiative",
     "language": "HTML",
-    "stars": 8,
+    "stars": 9,
     "forks": 4,
     "open_issues": 3,
     "topics": [],
@@ -66,7 +100,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1016,
-    "watchers": 8
+    "watchers": 9
   },
   {
     "org": "GenAI-Security-Project",
@@ -127,40 +161,6 @@
     "has_projects": false,
     "size_kb": 10108,
     "watchers": 44
-  },
-  {
-    "org": "GenAI-Security-Project",
-    "repo": "agent-control-standard",
-    "full_name": "GenAI-Security-Project/agent-control-standard",
-    "url": "https://github.com/GenAI-Security-Project/agent-control-standard",
-    "description": "The open standard for runtime agent control — declarative hooks, policy enforcement, and observability across AI agent frameworks.",
-    "language": "Python",
-    "stars": 310,
-    "forks": 107,
-    "open_issues": 309,
-    "topics": [
-      "agent-safety",
-      "ai-agents",
-      "governance",
-      "middleware",
-      "observability",
-      "open-standard",
-      "opentelemetry",
-      "owasp",
-      "policy-enforcement",
-      "runtime-control"
-    ],
-    "maturity": "incubator",
-    "pushed_at": "2026-12-17T08:54:22Z",
-    "created_at": "2026-04-10T22:30:37Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "integration",
-    "has_discussions": true,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 115215,
-    "watchers": 310
   },
   {
     "org": "GenAI-Security-Project",
@@ -229,9 +229,9 @@
     "url": "https://github.com/GenAI-Security-Project/finbot-ctf",
     "description": null,
     "language": "Python",
-    "stars": 142,
-    "forks": 94,
-    "open_issues": 468,
+    "stars": 144,
+    "forks": 95,
+    "open_issues": 474,
     "topics": [],
     "maturity": "incubator",
     "pushed_at": "2026-12-16T16:53:15Z",
@@ -243,7 +243,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 11918,
-    "watchers": 142
+    "watchers": 144
   },
   {
     "org": "GenAI-Security-Project",

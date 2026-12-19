@@ -251,7 +251,7 @@
     "url": "https://github.com/CycloneDX/cyclonedx-php-composer",
     "description": "Create CycloneDX Software Bill of Materials (SBOM) from PHP Composer projects",
     "language": "PHP",
-    "stars": 92,
+    "stars": 93,
     "forks": 7,
     "open_issues": 22,
     "topics": [
@@ -282,7 +282,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 1667,
-    "watchers": 92
+    "watchers": 93
   },
   {
     "org": "CycloneDX",

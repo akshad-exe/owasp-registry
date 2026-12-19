@@ -7,8 +7,8 @@
     "description": "The AI Security Verification Standard (AISVS) focuses on providing developers, architects, and security professionals with a structured checklist to verify the security of AI-driven applications.",
     "language": null,
     "stars": 667,
-    "forks": 184,
-    "open_issues": 24,
+    "forks": 185,
+    "open_issues": 27,
     "topics": [
       "aisecurity"
     ],
@@ -164,29 +164,6 @@
     "has_projects": true,
     "size_kb": 20594,
     "watchers": 49
-  },
-  {
-    "org": "OWASP",
-    "repo": "Oolong",
-    "full_name": "OWASP/Oolong",
-    "url": "https://github.com/OWASP/Oolong",
-    "description": null,
-    "language": null,
-    "stars": 0,
-    "forks": 1,
-    "open_issues": 0,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-05T18:49:11Z",
-    "created_at": "2026-12-05T18:45:05Z",
-    "archived": false,
-    "license": "MIT",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 2,
-    "watchers": 0
   },
   {
     "org": "OWASP",
@@ -398,7 +375,7 @@
     "url": "https://github.com/OWASP/oasis",
     "description": null,
     "language": null,
-    "stars": 27,
+    "stars": 29,
     "forks": 2,
     "open_issues": 0,
     "topics": [],
@@ -412,7 +389,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 299,
-    "watchers": 27
+    "watchers": 29
   },
   {
     "org": "OWASP",
@@ -3327,7 +3304,7 @@
     "description": "OWASP PHP Security Project - THIS PROJECT IS INACTIVE AND MAY CONTAIN SECURITY FLAWS",
     "language": null,
     "stars": 199,
-    "forks": 54,
+    "forks": 53,
     "open_issues": 8,
     "topics": [],
     "maturity": "flagship",
@@ -3581,7 +3558,7 @@
     "language": null,
     "stars": 3,
     "forks": 2,
-    "open_issues": 30,
+    "open_issues": 31,
     "topics": [],
     "maturity": "foundation",
     "pushed_at": "2026-09-11T00:29:30Z",
@@ -4657,7 +4634,7 @@
       "visibility"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-18T03:27:05Z",
+    "pushed_at": "2026-12-19T04:08:12Z",
     "created_at": "2024-02-20T17:20:36Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -4665,7 +4642,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 7821,
+    "size_kb": 7871,
     "watchers": 55
   },
   {
@@ -4917,7 +4894,7 @@
     "url": "https://github.com/coreruleset/referer-hardening-plugin",
     "description": null,
     "language": null,
-    "stars": 2,
+    "stars": 3,
     "forks": 1,
     "open_issues": 1,
     "topics": [],
@@ -4931,7 +4908,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 101,
-    "watchers": 2
+    "watchers": 3
   },
   {
     "org": "coreruleset",
@@ -5702,7 +5679,7 @@
     "open_issues": 0,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-16T12:04:00Z",
+    "pushed_at": "2026-12-18T16:57:41Z",
     "created_at": "2024-01-22T12:25:40Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -5710,7 +5687,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 187,
+    "size_kb": 196,
     "watchers": 2
   },
   {
@@ -6667,7 +6644,7 @@
     "url": "https://github.com/owasp-oasis/project-overview",
     "description": "General project information.",
     "language": null,
-    "stars": 40,
+    "stars": 42,
     "forks": 3,
     "open_issues": 1,
     "topics": [],
@@ -6681,6 +6658,6 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 394,
-    "watchers": 40
+    "watchers": 42
   }
 ]

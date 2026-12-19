@@ -1,34 +1,6 @@
 [
   {
     "org": "OWASP",
-    "repo": "TCASVS",
-    "full_name": "OWASP/TCASVS",
-    "url": "https://github.com/OWASP/TCASVS",
-    "description": "OWASP Thick Client Application Security Verification Standard",
-    "language": "TeX",
-    "stars": 34,
-    "forks": 5,
-    "open_issues": 10,
-    "topics": [
-      "asvs",
-      "masvs",
-      "owasp",
-      "samm"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-17T20:26:02Z",
-    "created_at": "2024-01-10T21:47:49Z",
-    "archived": false,
-    "license": "CC-BY-SA-4.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 752,
-    "watchers": 34
-  },
-  {
-    "org": "OWASP",
     "repo": "cumulus",
     "full_name": "OWASP/cumulus",
     "url": "https://github.com/OWASP/cumulus",
