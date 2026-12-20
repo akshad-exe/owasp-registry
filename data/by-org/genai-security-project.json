@@ -7,7 +7,7 @@
     "description": "The open standard for runtime agent control — declarative hooks, policy enforcement, and observability across AI agent frameworks.",
     "language": "Python",
     "stars": 311,
-    "forks": 107,
+    "forks": 108,
     "open_issues": 309,
     "topics": [
       "agent-safety",
@@ -110,8 +110,8 @@
     "description": "OWASP GenAI Security Project translation pipeline: registry, drafts, review, and released PDFs (public content repo — private during build-out)",
     "language": "JavaScript",
     "stars": 3,
-    "forks": 4,
-    "open_issues": 24,
+    "forks": 5,
+    "open_issues": 25,
     "topics": [
       "incubator"
     ],
@@ -169,7 +169,7 @@
     "url": "https://github.com/GenAI-Security-Project/GenAI-Security-Advisor",
     "description": "AI agent/skill grounded in the OWASP GenAI Security Project's published research (LLM Top 10, Agentic Top 10, Data Security risks, and related resources)",
     "language": "Python",
-    "stars": 19,
+    "stars": 18,
     "forks": 3,
     "open_issues": 5,
     "topics": [],
@@ -183,7 +183,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 20822,
-    "watchers": 19
+    "watchers": 18
   },
   {
     "org": "GenAI-Security-Project",
@@ -230,8 +230,8 @@
     "description": null,
     "language": "Python",
     "stars": 144,
-    "forks": 95,
-    "open_issues": 474,
+    "forks": 97,
+    "open_issues": 476,
     "topics": [],
     "maturity": "incubator",
     "pushed_at": "2026-12-16T16:53:15Z",
@@ -254,7 +254,7 @@
     "language": "Python",
     "stars": 28,
     "forks": 20,
-    "open_issues": 54,
+    "open_issues": 55,
     "topics": [],
     "maturity": "incubator",
     "pushed_at": "2026-12-04T15:19:10Z",

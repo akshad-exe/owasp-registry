@@ -53,8 +53,8 @@
     "description": "ZAP Add-ons",
     "language": "Java",
     "stars": 961,
-    "forks": 833,
-    "open_issues": 99,
+    "forks": 834,
+    "open_issues": 100,
     "topics": [
       "appsec",
       "dast",
@@ -131,8 +131,8 @@
     "description": "The source of ZAP website",
     "language": "HTML",
     "stars": 83,
-    "forks": 138,
-    "open_issues": 38,
+    "forks": 139,
+    "open_issues": 39,
     "topics": [
       "appsec",
       "dast",
@@ -209,9 +209,9 @@
     "url": "https://github.com/zaproxy/zaproxy",
     "description": "The ZAP by Checkmarx Core project",
     "language": "Java",
-    "stars": 16515,
-    "forks": 2772,
-    "open_issues": 905,
+    "stars": 16518,
+    "forks": 2773,
+    "open_issues": 906,
     "topics": [
       "appsec",
       "dast",
@@ -233,7 +233,7 @@
     "has_wiki": true,
     "has_projects": false,
     "size_kb": 202611,
-    "watchers": 16515
+    "watchers": 16518
   },
   {
     "org": "zaproxy",

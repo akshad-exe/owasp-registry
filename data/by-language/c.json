@@ -108,7 +108,7 @@
     "url": "https://github.com/OWASP/igoat",
     "description": "OWASP iGoat - A Learning Tool for iOS App Pentesting and Security by Swaroop Yermalkar",
     "language": "C",
-    "stars": 461,
+    "stars": 462,
     "forks": 111,
     "open_issues": 4,
     "topics": [],
@@ -122,7 +122,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 119708,
-    "watchers": 461
+    "watchers": 462
   },
   {
     "org": "OWASP",
