@@ -1,43 +1,13 @@
 [
   {
     "org": "OWASP",
-    "repo": "DecodeBox",
-    "full_name": "OWASP/DecodeBox",
-    "url": "https://github.com/OWASP/DecodeBox",
-    "description": "Encode. Decode. Identify.",
-    "language": "TypeScript",
-    "stars": 23,
-    "forks": 24,
-    "open_issues": 13,
-    "topics": [
-      "ctf",
-      "decoding",
-      "encoding",
-      "forensics",
-      "owasp",
-      "security"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-20T00:23:24Z",
-    "created_at": "2026-10-18T23:52:08Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 3312,
-    "watchers": 23
-  },
-  {
-    "org": "OWASP",
     "repo": "cve-lite-cli",
     "full_name": "OWASP/cve-lite-cli",
     "url": "https://github.com/OWASP/cve-lite-cli",
     "description": "Fast, developer-friendly dependency vulnerability scanner for JavaScript, TypeScript and Python: local lockfile and requirements scanning, OSV matching, direct vs transitive visibility, --fix, SBOMs, and practical remediation guidance.",
     "language": "TypeScript",
-    "stars": 836,
-    "forks": 250,
+    "stars": 839,
+    "forks": 252,
     "open_issues": 204,
     "topics": [
       "appsec",
@@ -62,7 +32,7 @@
       "vulnerability-scanner"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-19T22:48:03Z",
+    "pushed_at": "2026-12-20T22:31:19Z",
     "created_at": "2026-03-27T21:27:59Z",
     "archived": false,
     "license": "MIT",
@@ -70,8 +40,38 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 33130,
-    "watchers": 836
+    "size_kb": 33285,
+    "watchers": 839
+  },
+  {
+    "org": "OWASP",
+    "repo": "DecodeBox",
+    "full_name": "OWASP/DecodeBox",
+    "url": "https://github.com/OWASP/DecodeBox",
+    "description": "Encode. Decode. Identify.",
+    "language": "TypeScript",
+    "stars": 24,
+    "forks": 26,
+    "open_issues": 7,
+    "topics": [
+      "ctf",
+      "decoding",
+      "encoding",
+      "forensics",
+      "owasp",
+      "security"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-20T21:13:45Z",
+    "created_at": "2026-10-18T23:52:08Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 5387,
+    "watchers": 24
   },
   {
     "org": "OWASP",
@@ -105,7 +105,7 @@
     "language": "TypeScript",
     "stars": 36,
     "forks": 37,
-    "open_issues": 44,
+    "open_issues": 45,
     "topics": [
       "capture-the-flag",
       "ctf",
@@ -195,7 +195,7 @@
     "url": "https://github.com/OWASP/www-project-threatatlas",
     "description": "OWASP ThreatAtlas is a collaborative platform for community-driven threat modeling. ",
     "language": "TypeScript",
-    "stars": 126,
+    "stars": 127,
     "forks": 35,
     "open_issues": 4,
     "topics": [],
@@ -209,7 +209,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 2086,
-    "watchers": 126
+    "watchers": 127
   },
   {
     "org": "OWASP",
@@ -641,7 +641,7 @@
       "hacktoberfest"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-19T12:12:35Z",
+    "pushed_at": "2026-12-20T12:12:29Z",
     "created_at": "2021-04-29T16:02:21Z",
     "archived": false,
     "license": "MIT",
@@ -649,7 +649,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 11533,
+    "size_kb": 11534,
     "watchers": 4
   },
   {
@@ -659,8 +659,8 @@
     "url": "https://github.com/juice-shop/juice-shop",
     "description": "OWASP Juice Shop: Probably the most modern and sophisticated insecure web application",
     "language": "TypeScript",
-    "stars": 14820,
-    "forks": 21470,
+    "stars": 14826,
+    "forks": 21478,
     "open_issues": 3,
     "topics": [
       "application-security",
@@ -686,7 +686,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 323030,
-    "watchers": 14820
+    "watchers": 14826
   },
   {
     "org": "juice-shop",
@@ -870,7 +870,7 @@
     "open_issues": 3,
     "topics": [],
     "maturity": "production",
-    "pushed_at": "2026-12-20T00:41:09Z",
+    "pushed_at": "2026-12-21T00:34:32Z",
     "created_at": "2021-08-25T02:36:26Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -878,7 +878,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 5252,
+    "size_kb": 5232,
     "watchers": 3
   },
   {
@@ -979,7 +979,7 @@
     "open_issues": 17,
     "topics": [],
     "maturity": "incubator",
-    "pushed_at": "2026-12-20T01:48:16Z",
+    "pushed_at": "2026-12-21T06:16:41Z",
     "created_at": "2026-04-29T18:29:37Z",
     "archived": false,
     "license": null,
@@ -987,7 +987,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 3548,
+    "size_kb": 3567,
     "watchers": 5
   },
   {

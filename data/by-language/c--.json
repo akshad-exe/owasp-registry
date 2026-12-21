@@ -6,9 +6,9 @@
     "url": "https://github.com/owasp-modsecurity/ModSecurity",
     "description": "ModSecurity is an open source, cross platform web application firewall (WAF) engine for Apache, IIS and Nginx. It has a robust event-based programming language which provides protection from a range of attacks against web applications and allows for HTTP traffic monitoring, logging and real-time analysis.",
     "language": "C++",
-    "stars": 9922,
+    "stars": 9925,
     "forks": 1773,
-    "open_issues": 354,
+    "open_issues": 353,
     "topics": [
       "apache",
       "apache2",
@@ -17,7 +17,7 @@
       "waf"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-19T22:45:27Z",
+    "pushed_at": "2026-12-20T13:54:58Z",
     "created_at": "2011-02-02T14:57:01Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -25,8 +25,8 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 79623,
-    "watchers": 9922
+    "size_kb": 79625,
+    "watchers": 9925
   },
   {
     "org": "owasp-oasis",

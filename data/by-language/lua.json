@@ -6,7 +6,7 @@
     "url": "https://github.com/coreruleset/body-decompress-plugin",
     "description": "This is a plugin that brings on-the-fly decompression of RESPONSE_BODY to CRS.",
     "language": "Lua",
-    "stars": 1,
+    "stars": 2,
     "forks": 5,
     "open_issues": 1,
     "topics": [],
@@ -20,7 +20,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 82,
-    "watchers": 1
+    "watchers": 2
   },
   {
     "org": "coreruleset",

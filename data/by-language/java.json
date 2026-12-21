@@ -29,8 +29,8 @@
     "url": "https://github.com/OWASP/crAPI",
     "description": "completely ridiculous API (crAPI)",
     "language": "Java",
-    "stars": 1686,
-    "forks": 713,
+    "stars": 1688,
+    "forks": 714,
     "open_issues": 34,
     "topics": [
       "api",
@@ -48,7 +48,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 9528,
-    "watchers": 1686
+    "watchers": 1688
   },
   {
     "org": "OWASP",
@@ -137,8 +137,8 @@
     "url": "https://github.com/OWASP/SecurityShepherd",
     "description": "Web and mobile application security training platform",
     "language": "Java",
-    "stars": 1474,
-    "forks": 540,
+    "stars": 1475,
+    "forks": 541,
     "open_issues": 152,
     "topics": [],
     "maturity": "flagship",
@@ -151,7 +151,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 199435,
-    "watchers": 1474
+    "watchers": 1475
   },
   {
     "org": "OWASP",
@@ -308,7 +308,7 @@
     "description": null,
     "language": "Java",
     "stars": 3,
-    "forks": 1,
+    "forks": 2,
     "open_issues": 0,
     "topics": [],
     "maturity": "flagship",
@@ -330,7 +330,7 @@
     "url": "https://github.com/OWASP/OdTM",
     "description": "OWASP Ontology-driven Threat Modelling framework",
     "language": "Java",
-    "stars": 46,
+    "stars": 47,
     "forks": 16,
     "open_issues": 1,
     "topics": [
@@ -349,7 +349,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 3257,
-    "watchers": 46
+    "watchers": 47
   },
   {
     "org": "OWASP",
@@ -381,7 +381,7 @@
     "url": "https://github.com/OWASP/MASTG-Hacking-Playground",
     "description": null,
     "language": "Java",
-    "stars": 713,
+    "stars": 714,
     "forks": 177,
     "open_issues": 10,
     "topics": [],
@@ -395,7 +395,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 78089,
-    "watchers": 713
+    "watchers": 714
   },
   {
     "org": "OWASP",
@@ -612,6 +612,44 @@
   },
   {
     "org": "CycloneDX",
+    "repo": "cyclonedx-core-java",
+    "full_name": "CycloneDX/cyclonedx-core-java",
+    "url": "https://github.com/CycloneDX/cyclonedx-core-java",
+    "description": "CycloneDX SBOM Model and Utils for Creating and Validating BOMs",
+    "language": "Java",
+    "stars": 126,
+    "forks": 103,
+    "open_issues": 50,
+    "topics": [
+      "bill-of-materials",
+      "bom",
+      "cyclonedx",
+      "library",
+      "mbom",
+      "obom",
+      "owasp",
+      "package-url",
+      "purl",
+      "saasbom",
+      "sbom",
+      "software-bill-of-materials",
+      "spdx",
+      "vex"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-21T07:37:14Z",
+    "created_at": "2018-05-30T22:50:46Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "master",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 32240,
+    "watchers": 126
+  },
+  {
+    "org": "CycloneDX",
     "repo": "cyclonedx-gradle-plugin",
     "full_name": "CycloneDX/cyclonedx-gradle-plugin",
     "url": "https://github.com/CycloneDX/cyclonedx-gradle-plugin",
@@ -645,44 +683,6 @@
     "has_projects": false,
     "size_kb": 2070,
     "watchers": 245
-  },
-  {
-    "org": "CycloneDX",
-    "repo": "cyclonedx-core-java",
-    "full_name": "CycloneDX/cyclonedx-core-java",
-    "url": "https://github.com/CycloneDX/cyclonedx-core-java",
-    "description": "CycloneDX SBOM Model and Utils for Creating and Validating BOMs",
-    "language": "Java",
-    "stars": 126,
-    "forks": 102,
-    "open_issues": 48,
-    "topics": [
-      "bill-of-materials",
-      "bom",
-      "cyclonedx",
-      "library",
-      "mbom",
-      "obom",
-      "owasp",
-      "package-url",
-      "purl",
-      "saasbom",
-      "sbom",
-      "software-bill-of-materials",
-      "spdx",
-      "vex"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-17T07:21:36Z",
-    "created_at": "2018-05-30T22:50:46Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "master",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 32240,
-    "watchers": 126
   },
   {
     "org": "CycloneDX",
@@ -938,9 +938,9 @@
     "url": "https://github.com/DependencyTrack/dependency-track",
     "description": "Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.",
     "language": "Java",
-    "stars": 4640,
-    "forks": 910,
-    "open_issues": 937,
+    "stars": 4642,
+    "forks": 909,
+    "open_issues": 939,
     "topics": [
       "appsec",
       "bill-of-materials",
@@ -963,7 +963,7 @@
       "vulnerability-detection"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-19T17:04:55Z",
+    "pushed_at": "2026-12-21T08:08:40Z",
     "created_at": "2013-07-16T19:16:43Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -971,8 +971,8 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 144794,
-    "watchers": 4640
+    "size_kb": 144693,
+    "watchers": 4642
   },
   {
     "org": "DependencyTrack",
@@ -1183,7 +1183,7 @@
     "language": "Java",
     "stars": 961,
     "forks": 834,
-    "open_issues": 100,
+    "open_issues": 101,
     "topics": [
       "appsec",
       "dast",
@@ -1214,7 +1214,7 @@
     "description": "ZAP Admin",
     "language": "Java",
     "stars": 35,
-    "forks": 24,
+    "forks": 23,
     "open_issues": 1,
     "topics": [],
     "maturity": "flagship",
@@ -1236,9 +1236,9 @@
     "url": "https://github.com/zaproxy/zaproxy",
     "description": "The ZAP by Checkmarx Core project",
     "language": "Java",
-    "stars": 16518,
-    "forks": 2773,
-    "open_issues": 906,
+    "stars": 16527,
+    "forks": 2777,
+    "open_issues": 908,
     "topics": [
       "appsec",
       "dast",
@@ -1260,7 +1260,7 @@
     "has_wiki": true,
     "has_projects": false,
     "size_kb": 202611,
-    "watchers": 16518
+    "watchers": 16527
   },
   {
     "org": "zaproxy",
@@ -1390,7 +1390,7 @@
     "language": "Java",
     "stars": 276,
     "forks": 154,
-    "open_issues": 133,
+    "open_issues": 134,
     "topics": [
       "appsec",
       "hacktoberfest",
@@ -1518,7 +1518,7 @@
     "description": "OWASP VulnerableApp Project: Break it. Scan it. Reproduce it. Benchmark against it. Improve it.",
     "language": "Java",
     "stars": 488,
-    "forks": 861,
+    "forks": 860,
     "open_issues": 113,
     "topics": [
       "appsec",
@@ -1541,7 +1541,7 @@
       "zaproxy"
     ],
     "maturity": "production",
-    "pushed_at": "2026-12-20T07:03:17Z",
+    "pushed_at": "2026-12-21T07:17:16Z",
     "created_at": "2019-09-07T06:49:05Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -1549,7 +1549,7 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 166795,
+    "size_kb": 167181,
     "watchers": 488
   },
   {

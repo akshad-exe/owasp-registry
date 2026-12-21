@@ -13,7 +13,7 @@
       "hacktoberfest"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-19T12:12:35Z",
+    "pushed_at": "2026-12-20T12:12:29Z",
     "created_at": "2021-04-29T16:02:21Z",
     "archived": false,
     "license": "MIT",
@@ -21,7 +21,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 11533,
+    "size_kb": 11534,
     "watchers": 4
   },
   {
@@ -31,8 +31,8 @@
     "url": "https://github.com/juice-shop/juice-shop",
     "description": "OWASP Juice Shop: Probably the most modern and sophisticated insecure web application",
     "language": "TypeScript",
-    "stars": 14820,
-    "forks": 21470,
+    "stars": 14826,
+    "forks": 21478,
     "open_issues": 3,
     "topics": [
       "application-security",
@@ -58,7 +58,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 323030,
-    "watchers": 14820
+    "watchers": 14826
   },
   {
     "org": "juice-shop",
