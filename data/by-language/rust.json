@@ -38,7 +38,7 @@
     "url": "https://github.com/CycloneDX/cyclonedx-rust-cargo",
     "description": "Creates CycloneDX Software Bill of Materials (SBOM) from Rust (Cargo) projects",
     "language": "Rust",
-    "stars": 191,
+    "stars": 192,
     "forks": 77,
     "open_issues": 57,
     "topics": [
@@ -61,7 +61,7 @@
       "vex"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-15T16:43:07Z",
+    "pushed_at": "2026-12-21T09:59:50Z",
     "created_at": "2019-05-21T20:48:15Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -69,8 +69,8 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 3313,
-    "watchers": 191
+    "size_kb": 3249,
+    "watchers": 192
   },
   {
     "org": "zaproxy",

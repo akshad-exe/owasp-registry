@@ -6,8 +6,8 @@
     "url": "https://github.com/OWASP/cve-lite-cli",
     "description": "Fast, developer-friendly dependency vulnerability scanner for JavaScript, TypeScript and Python: local lockfile and requirements scanning, OSV matching, direct vs transitive visibility, --fix, SBOMs, and practical remediation guidance.",
     "language": "TypeScript",
-    "stars": 839,
-    "forks": 252,
+    "stars": 841,
+    "forks": 253,
     "open_issues": 204,
     "topics": [
       "appsec",
@@ -32,7 +32,7 @@
       "vulnerability-scanner"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-20T22:31:19Z",
+    "pushed_at": "2026-12-22T06:10:15Z",
     "created_at": "2026-03-27T21:27:59Z",
     "archived": false,
     "license": "MIT",
@@ -40,8 +40,39 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 33285,
-    "watchers": 839
+    "size_kb": 33238,
+    "watchers": 841
+  },
+  {
+    "org": "OWASP",
+    "repo": "owasp-ctf-in-a-box",
+    "full_name": "OWASP/owasp-ctf-in-a-box",
+    "url": "https://github.com/OWASP/owasp-ctf-in-a-box",
+    "description": "Self-hosted OWASP CTF kit: one box, one free GitHub org, no cloud dependencies",
+    "language": "TypeScript",
+    "stars": 36,
+    "forks": 37,
+    "open_issues": 42,
+    "topics": [
+      "capture-the-flag",
+      "ctf",
+      "docker-compose",
+      "owasp-ctf",
+      "secure-coding",
+      "security-education",
+      "self-hosted"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-21T23:21:44Z",
+    "created_at": "2026-08-14T00:55:46Z",
+    "archived": false,
+    "license": "MIT",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 17201,
+    "watchers": 36
   },
   {
     "org": "OWASP",
@@ -52,7 +83,7 @@
     "language": "TypeScript",
     "stars": 24,
     "forks": 26,
-    "open_issues": 7,
+    "open_issues": 13,
     "topics": [
       "ctf",
       "decoding",
@@ -62,7 +93,7 @@
       "security"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-20T21:13:45Z",
+    "pushed_at": "2026-12-21T17:43:43Z",
     "created_at": "2026-10-18T23:52:08Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -70,7 +101,7 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 5387,
+    "size_kb": 5743,
     "watchers": 24
   },
   {
@@ -85,7 +116,7 @@
     "open_issues": 18,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-19T15:37:38Z",
+    "pushed_at": "2026-12-21T12:41:45Z",
     "created_at": "2024-07-17T14:35:23Z",
     "archived": false,
     "license": "CC-BY-SA-4.0",
@@ -93,39 +124,8 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 134877,
+    "size_kb": 136715,
     "watchers": 13
-  },
-  {
-    "org": "OWASP",
-    "repo": "owasp-ctf-in-a-box",
-    "full_name": "OWASP/owasp-ctf-in-a-box",
-    "url": "https://github.com/OWASP/owasp-ctf-in-a-box",
-    "description": "Self-hosted OWASP CTF kit: one box, one free GitHub org, no cloud dependencies",
-    "language": "TypeScript",
-    "stars": 36,
-    "forks": 37,
-    "open_issues": 45,
-    "topics": [
-      "capture-the-flag",
-      "ctf",
-      "docker-compose",
-      "owasp-ctf",
-      "secure-coding",
-      "security-education",
-      "self-hosted"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-19T11:54:08Z",
-    "created_at": "2026-08-14T00:55:46Z",
-    "archived": false,
-    "license": "MIT",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 17996,
-    "watchers": 36
   },
   {
     "org": "OWASP",
@@ -134,7 +134,7 @@
     "url": "https://github.com/OWASP/Oolong",
     "description": "OWASP Oolong - lightweight TEA server - implementation of Transparency Exchange API",
     "language": "TypeScript",
-    "stars": 3,
+    "stars": 4,
     "forks": 1,
     "open_issues": 0,
     "topics": [
@@ -156,7 +156,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 663,
-    "watchers": 3
+    "watchers": 4
   },
   {
     "org": "OWASP",
@@ -195,8 +195,8 @@
     "url": "https://github.com/OWASP/www-project-threatatlas",
     "description": "OWASP ThreatAtlas is a collaborative platform for community-driven threat modeling. ",
     "language": "TypeScript",
-    "stars": 127,
-    "forks": 35,
+    "stars": 128,
+    "forks": 36,
     "open_issues": 4,
     "topics": [],
     "maturity": "flagship",
@@ -209,7 +209,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 2086,
-    "watchers": 127
+    "watchers": 128
   },
   {
     "org": "OWASP",
@@ -629,38 +629,13 @@
   },
   {
     "org": "juice-shop",
-    "repo": "juicy-statistics",
-    "full_name": "juice-shop/juicy-statistics",
-    "url": "https://github.com/juice-shop/juicy-statistics",
-    "description": "Scripts to collect statistics about OWASP Juice Shop",
-    "language": "TypeScript",
-    "stars": 4,
-    "forks": 17,
-    "open_issues": 0,
-    "topics": [
-      "hacktoberfest"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-20T12:12:29Z",
-    "created_at": "2021-04-29T16:02:21Z",
-    "archived": false,
-    "license": "MIT",
-    "default_branch": "master",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 11534,
-    "watchers": 4
-  },
-  {
-    "org": "juice-shop",
     "repo": "juice-shop",
     "full_name": "juice-shop/juice-shop",
     "url": "https://github.com/juice-shop/juice-shop",
     "description": "OWASP Juice Shop: Probably the most modern and sophisticated insecure web application",
     "language": "TypeScript",
-    "stars": 14826,
-    "forks": 21478,
+    "stars": 14839,
+    "forks": 21496,
     "open_issues": 3,
     "topics": [
       "application-security",
@@ -677,7 +652,7 @@
       "vulnerable"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-19T07:11:24Z",
+    "pushed_at": "2026-12-21T12:48:45Z",
     "created_at": "2014-09-19T14:53:06Z",
     "archived": false,
     "license": "MIT",
@@ -685,8 +660,33 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 323030,
-    "watchers": 14826
+    "size_kb": 323031,
+    "watchers": 14839
+  },
+  {
+    "org": "juice-shop",
+    "repo": "juicy-statistics",
+    "full_name": "juice-shop/juicy-statistics",
+    "url": "https://github.com/juice-shop/juicy-statistics",
+    "description": "Scripts to collect statistics about OWASP Juice Shop",
+    "language": "TypeScript",
+    "stars": 4,
+    "forks": 17,
+    "open_issues": 0,
+    "topics": [
+      "hacktoberfest"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-21T12:14:08Z",
+    "created_at": "2021-04-29T16:02:21Z",
+    "archived": false,
+    "license": "MIT",
+    "default_branch": "master",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 11536,
+    "watchers": 4
   },
   {
     "org": "juice-shop",
@@ -821,10 +821,10 @@
     "language": "TypeScript",
     "stars": 37,
     "forks": 15,
-    "open_issues": 12,
+    "open_issues": 13,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-18T13:49:22Z",
+    "pushed_at": "2026-12-21T13:24:45Z",
     "created_at": "2022-05-20T16:47:48Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -832,7 +832,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 9605,
+    "size_kb": 9609,
     "watchers": 37
   },
   {
@@ -979,7 +979,7 @@
     "open_issues": 17,
     "topics": [],
     "maturity": "incubator",
-    "pushed_at": "2026-12-21T06:16:41Z",
+    "pushed_at": "2026-12-21T19:59:50Z",
     "created_at": "2026-04-29T18:29:37Z",
     "archived": false,
     "license": null,
@@ -987,7 +987,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 3567,
+    "size_kb": 3622,
     "watchers": 5
   },
   {

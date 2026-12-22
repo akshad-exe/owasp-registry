@@ -1,6 +1,31 @@
 [
   {
     "org": "GenAI-Security-Project",
+    "repo": "translations",
+    "full_name": "GenAI-Security-Project/translations",
+    "url": "https://github.com/GenAI-Security-Project/translations",
+    "description": "OWASP GenAI Security Project translation pipeline: registry, drafts, review, and released PDFs (public content repo — private during build-out)",
+    "language": "JavaScript",
+    "stars": 3,
+    "forks": 5,
+    "open_issues": 29,
+    "topics": [
+      "incubator"
+    ],
+    "maturity": "incubator",
+    "pushed_at": "2026-12-22T00:00:15Z",
+    "created_at": "2026-09-19T23:12:56Z",
+    "archived": false,
+    "license": null,
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 42531,
+    "watchers": 3
+  },
+  {
+    "org": "GenAI-Security-Project",
     "repo": "agent-control-standard",
     "full_name": "GenAI-Security-Project/agent-control-standard",
     "url": "https://github.com/GenAI-Security-Project/agent-control-standard",
@@ -8,7 +33,7 @@
     "language": "Python",
     "stars": 312,
     "forks": 108,
-    "open_issues": 304,
+    "open_issues": 306,
     "topics": [
       "agent-safety",
       "ai-agents",
@@ -22,7 +47,7 @@
       "runtime-control"
     ],
     "maturity": "incubator",
-    "pushed_at": "2026-12-21T08:11:07Z",
+    "pushed_at": "2026-12-21T14:22:20Z",
     "created_at": "2026-04-10T22:30:37Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -30,7 +55,7 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 115235,
+    "size_kb": 115442,
     "watchers": 312
   },
   {
@@ -77,9 +102,9 @@
     "url": "https://github.com/GenAI-Security-Project/finbot-ctf",
     "description": null,
     "language": "Python",
-    "stars": 145,
-    "forks": 103,
-    "open_issues": 486,
+    "stars": 146,
+    "forks": 108,
+    "open_issues": 495,
     "topics": [],
     "maturity": "incubator",
     "pushed_at": "2026-12-21T01:40:51Z",
@@ -91,7 +116,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 11913,
-    "watchers": 145
+    "watchers": 146
   },
   {
     "org": "GenAI-Security-Project",
@@ -101,8 +126,8 @@
     "description": null,
     "language": "JavaScript",
     "stars": 44,
-    "forks": 27,
-    "open_issues": 30,
+    "forks": 28,
+    "open_issues": 35,
     "topics": [
       "agentic-ai",
       "framework",
@@ -196,31 +221,6 @@
     "has_projects": true,
     "size_kb": 1016,
     "watchers": 10
-  },
-  {
-    "org": "GenAI-Security-Project",
-    "repo": "translations",
-    "full_name": "GenAI-Security-Project/translations",
-    "url": "https://github.com/GenAI-Security-Project/translations",
-    "description": "OWASP GenAI Security Project translation pipeline: registry, drafts, review, and released PDFs (public content repo — private during build-out)",
-    "language": "JavaScript",
-    "stars": 3,
-    "forks": 5,
-    "open_issues": 30,
-    "topics": [
-      "incubator"
-    ],
-    "maturity": "incubator",
-    "pushed_at": "2026-12-17T17:10:29Z",
-    "created_at": "2026-09-19T23:12:56Z",
-    "archived": false,
-    "license": null,
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 42498,
-    "watchers": 3
   },
   {
     "org": "GenAI-Security-Project",

@@ -61,7 +61,7 @@
     "url": "https://github.com/OWASP/www-project-smart-contract-security-testing-guide",
     "description": "OWASP Foundation web repository",
     "language": "TeX",
-    "stars": 6,
+    "stars": 8,
     "forks": 7,
     "open_issues": 0,
     "topics": [],
@@ -75,7 +75,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1931,
-    "watchers": 6
+    "watchers": 8
   },
   {
     "org": "OWASP",
