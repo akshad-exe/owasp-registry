@@ -29,9 +29,9 @@
     "url": "https://github.com/OWASP/wstg",
     "description": "The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.",
     "language": "CSS",
-    "stars": 10723,
-    "forks": 1788,
-    "open_issues": 11,
+    "stars": 10730,
+    "forks": 1789,
+    "open_issues": 15,
     "topics": [
       "application-security",
       "appsec",
@@ -55,7 +55,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 31140,
-    "watchers": 10723
+    "watchers": 10730
   },
   {
     "org": "OWASP",

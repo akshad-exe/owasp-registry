@@ -994,9 +994,9 @@
     "url": "https://github.com/CycloneDX/cyclonedx-property-taxonomy",
     "description": "A taxonomy of all official CycloneDX property namespaces and names",
     "language": "Ruby",
-    "stars": 29,
-    "forks": 57,
-    "open_issues": 36,
+    "stars": 30,
+    "forks": 58,
+    "open_issues": 38,
     "topics": [
       "cyclonedx",
       "registry",
@@ -1012,7 +1012,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 317,
-    "watchers": 29
+    "watchers": 30
   },
   {
     "org": "CycloneDX",

@@ -7,7 +7,7 @@
     "description": "Helm Charts for Dependency-Track",
     "language": "Go Template",
     "stars": 88,
-    "forks": 60,
+    "forks": 59,
     "open_issues": 18,
     "topics": [],
     "maturity": "flagship",

@@ -102,7 +102,7 @@
     "url": "https://github.com/OWASP/Vulnerable-Web-Application",
     "description": "OWASP Vulnerable Web Application Project https://github.com/hummingbirdscyber ",
     "language": "PHP",
-    "stars": 425,
+    "stars": 426,
     "forks": 523,
     "open_issues": 11,
     "topics": [
@@ -127,7 +127,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 875,
-    "watchers": 425
+    "watchers": 426
   },
   {
     "org": "OWASP",

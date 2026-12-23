@@ -75,9 +75,9 @@
     "url": "https://github.com/OWASP/AISVS",
     "description": "The AI Security Verification Standard (AISVS) focuses on providing developers, architects, and security professionals with a structured checklist to verify the security of AI-driven applications.",
     "language": null,
-    "stars": 670,
+    "stars": 671,
     "forks": 190,
-    "open_issues": 11,
+    "open_issues": 13,
     "topics": [
       "aisecurity"
     ],
@@ -91,7 +91,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 30058,
-    "watchers": 670
+    "watchers": 671
   },
   {
     "org": "OWASP",
@@ -126,7 +126,7 @@
     "url": "https://github.com/OWASP/CTEM-Blueprint",
     "description": null,
     "language": null,
-    "stars": 5,
+    "stars": 7,
     "forks": 2,
     "open_issues": 9,
     "topics": [],
@@ -140,7 +140,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 143,
-    "watchers": 5
+    "watchers": 7
   },
   {
     "org": "OWASP",
@@ -326,7 +326,7 @@
     "url": "https://github.com/OWASP/OWASP-Top-10-Neocloud-and-AI-Data-Center-Security-Risks",
     "description": "Top 10 Neocloud and AI Data Center Security Risks",
     "language": null,
-    "stars": 54,
+    "stars": 55,
     "forks": 8,
     "open_issues": 5,
     "topics": [
@@ -343,7 +343,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 10232,
-    "watchers": 54
+    "watchers": 55
   },
   {
     "org": "OWASP",
@@ -375,7 +375,7 @@
     "url": "https://github.com/OWASP/oasis",
     "description": null,
     "language": null,
-    "stars": 29,
+    "stars": 31,
     "forks": 2,
     "open_issues": 0,
     "topics": [],
@@ -389,7 +389,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 299,
-    "watchers": 29
+    "watchers": 31
   },
   {
     "org": "OWASP",
@@ -4634,7 +4634,7 @@
       "visibility"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-22T03:24:51Z",
+    "pushed_at": "2026-12-23T06:51:08Z",
     "created_at": "2024-02-20T17:20:36Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -4642,7 +4642,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 7763,
+    "size_kb": 7768,
     "watchers": 55
   },
   {
@@ -6644,7 +6644,7 @@
     "url": "https://github.com/owasp-oasis/project-overview",
     "description": "General project information.",
     "language": null,
-    "stars": 42,
+    "stars": 44,
     "forks": 3,
     "open_issues": 1,
     "topics": [],
@@ -6658,7 +6658,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 394,
-    "watchers": 42
+    "watchers": 44
   },
   {
     "org": "owasp-oasis",

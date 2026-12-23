@@ -6,9 +6,9 @@
     "url": "https://github.com/owasp-noir/noir",
     "description": "Hunt every Endpoint in your code, expose Shadow APIs, map the Attack Surface.",
     "language": "Crystal",
-    "stars": 1683,
+    "stars": 1684,
     "forks": 235,
-    "open_issues": 9,
+    "open_issues": 10,
     "topics": [
       "api-security",
       "attack-surfaces",
@@ -23,7 +23,7 @@
       "shadow-api"
     ],
     "maturity": "incubator",
-    "pushed_at": "2026-12-21T22:03:48Z",
+    "pushed_at": "2026-12-23T06:42:05Z",
     "created_at": "2022-03-05T14:19:30Z",
     "archived": false,
     "license": "MIT",
@@ -31,8 +31,8 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": false,
-    "size_kb": 208981,
-    "watchers": 1683
+    "size_kb": 209806,
+    "watchers": 1684
   },
   {
     "org": "owasp-noir",

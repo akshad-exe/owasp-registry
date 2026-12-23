@@ -67,7 +67,7 @@
     "language": "Perl",
     "stars": 1871,
     "forks": 313,
-    "open_issues": 70,
+    "open_issues": 82,
     "topics": [
       "libmodsecurity",
       "modsecurity",
@@ -172,7 +172,7 @@
     "language": "Perl",
     "stars": 88,
     "forks": 11,
-    "open_issues": 4,
+    "open_issues": 3,
     "topics": [
       "coraza-waf",
       "nginx"

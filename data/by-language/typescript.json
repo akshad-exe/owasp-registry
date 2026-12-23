@@ -6,9 +6,9 @@
     "url": "https://github.com/OWASP/cve-lite-cli",
     "description": "Fast, developer-friendly dependency vulnerability scanner for JavaScript, TypeScript and Python: local lockfile and requirements scanning, OSV matching, direct vs transitive visibility, --fix, SBOMs, and practical remediation guidance.",
     "language": "TypeScript",
-    "stars": 841,
-    "forks": 253,
-    "open_issues": 204,
+    "stars": 846,
+    "forks": 258,
+    "open_issues": 212,
     "topics": [
       "appsec",
       "cve",
@@ -32,7 +32,7 @@
       "vulnerability-scanner"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-22T06:10:15Z",
+    "pushed_at": "2026-12-23T02:14:54Z",
     "created_at": "2026-03-27T21:27:59Z",
     "archived": false,
     "license": "MIT",
@@ -40,8 +40,38 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 33238,
-    "watchers": 841
+    "size_kb": 33365,
+    "watchers": 846
+  },
+  {
+    "org": "OWASP",
+    "repo": "GitHub-Workflow-Updater-Extension",
+    "full_name": "OWASP/GitHub-Workflow-Updater-Extension",
+    "url": "https://github.com/OWASP/GitHub-Workflow-Updater-Extension",
+    "description": "Pin, lock and update your github actions, from within vscode (and forks)",
+    "language": "TypeScript",
+    "stars": 5,
+    "forks": 4,
+    "open_issues": 2,
+    "topics": [
+      "github-actions",
+      "github-actions-lockfiles",
+      "security",
+      "security-tools",
+      "version-pinning",
+      "vscode-extension"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-22T22:04:26Z",
+    "created_at": "2026-04-24T21:17:42Z",
+    "archived": false,
+    "license": "MIT",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 234,
+    "watchers": 5
   },
   {
     "org": "OWASP",
@@ -50,9 +80,9 @@
     "url": "https://github.com/OWASP/owasp-ctf-in-a-box",
     "description": "Self-hosted OWASP CTF kit: one box, one free GitHub org, no cloud dependencies",
     "language": "TypeScript",
-    "stars": 36,
+    "stars": 37,
     "forks": 37,
-    "open_issues": 42,
+    "open_issues": 45,
     "topics": [
       "capture-the-flag",
       "ctf",
@@ -72,7 +102,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 17201,
-    "watchers": 36
+    "watchers": 37
   },
   {
     "org": "OWASP",
@@ -82,8 +112,8 @@
     "description": "Encode. Decode. Identify.",
     "language": "TypeScript",
     "stars": 24,
-    "forks": 26,
-    "open_issues": 13,
+    "forks": 27,
+    "open_issues": 16,
     "topics": [
       "ctf",
       "decoding",
@@ -160,36 +190,6 @@
   },
   {
     "org": "OWASP",
-    "repo": "GitHub-Workflow-Updater-Extension",
-    "full_name": "OWASP/GitHub-Workflow-Updater-Extension",
-    "url": "https://github.com/OWASP/GitHub-Workflow-Updater-Extension",
-    "description": "Pin, lock and update your github actions, from within vscode (and forks)",
-    "language": "TypeScript",
-    "stars": 5,
-    "forks": 4,
-    "open_issues": 2,
-    "topics": [
-      "github-actions",
-      "github-actions-lockfiles",
-      "security",
-      "security-tools",
-      "version-pinning",
-      "vscode-extension"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-15T22:04:22Z",
-    "created_at": "2026-04-24T21:17:42Z",
-    "archived": false,
-    "license": "MIT",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 233,
-    "watchers": 5
-  },
-  {
-    "org": "OWASP",
     "repo": "www-project-threatatlas",
     "full_name": "OWASP/www-project-threatatlas",
     "url": "https://github.com/OWASP/www-project-threatatlas",
@@ -242,7 +242,7 @@
     "description": "A TypeScript package that provides AI-powered agents for Application Security (AppSec) tasks, built on top of the frontier models.",
     "language": "TypeScript",
     "stars": 23,
-    "forks": 6,
+    "forks": 7,
     "open_issues": 0,
     "topics": [
       "ai-agent",
@@ -634,8 +634,8 @@
     "url": "https://github.com/juice-shop/juice-shop",
     "description": "OWASP Juice Shop: Probably the most modern and sophisticated insecure web application",
     "language": "TypeScript",
-    "stars": 14839,
-    "forks": 21496,
+    "stars": 14849,
+    "forks": 21511,
     "open_issues": 3,
     "topics": [
       "application-security",
@@ -652,7 +652,7 @@
       "vulnerable"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-21T12:48:45Z",
+    "pushed_at": "2026-12-22T20:50:04Z",
     "created_at": "2014-09-19T14:53:06Z",
     "archived": false,
     "license": "MIT",
@@ -660,8 +660,8 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 323031,
-    "watchers": 14839
+    "size_kb": 323036,
+    "watchers": 14849
   },
   {
     "org": "juice-shop",
@@ -677,7 +677,7 @@
       "hacktoberfest"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-21T12:14:08Z",
+    "pushed_at": "2026-12-22T12:13:16Z",
     "created_at": "2021-04-29T16:02:21Z",
     "archived": false,
     "license": "MIT",
@@ -685,7 +685,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 11536,
+    "size_kb": 11703,
     "watchers": 4
   },
   {
@@ -754,8 +754,8 @@
     "description": "Tool to export Juice Shop challenges and hints in data format compatible with CTFd, RootTheBox or FBCTF",
     "language": "TypeScript",
     "stars": 485,
-    "forks": 138,
-    "open_issues": 6,
+    "forks": 139,
+    "open_issues": 8,
     "topics": [
       "24pullrequests",
       "application-security",
@@ -824,7 +824,7 @@
     "open_issues": 13,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-21T13:24:45Z",
+    "pushed_at": "2026-12-22T14:52:47Z",
     "created_at": "2022-05-20T16:47:48Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -832,7 +832,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 9609,
+    "size_kb": 9431,
     "watchers": 37
   },
   {
@@ -867,10 +867,10 @@
     "language": "TypeScript",
     "stars": 3,
     "forks": 6,
-    "open_issues": 3,
+    "open_issues": 4,
     "topics": [],
     "maturity": "production",
-    "pushed_at": "2026-12-21T00:34:32Z",
+    "pushed_at": "2026-12-23T04:25:22Z",
     "created_at": "2021-08-25T02:36:26Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -878,7 +878,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 5232,
+    "size_kb": 5233,
     "watchers": 3
   },
   {
@@ -979,7 +979,7 @@
     "open_issues": 17,
     "topics": [],
     "maturity": "incubator",
-    "pushed_at": "2026-12-21T19:59:50Z",
+    "pushed_at": "2026-12-22T21:49:18Z",
     "created_at": "2026-04-29T18:29:37Z",
     "archived": false,
     "license": null,
@@ -987,7 +987,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 3622,
+    "size_kb": 3647,
     "watchers": 5
   },
   {
