@@ -11,7 +11,7 @@
     "open_issues": 6,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-16T08:13:50Z",
+    "pushed_at": "2026-12-23T08:13:37Z",
     "created_at": "2026-10-19T00:27:31Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -123,7 +123,7 @@
     "language": "Go",
     "stars": 124,
     "forks": 54,
-    "open_issues": 50,
+    "open_issues": 51,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -322,7 +322,7 @@
     "url": "https://github.com/owasp-amass/amass",
     "description": "In-depth attack surface mapping and asset discovery",
     "language": "Go",
-    "stars": 15668,
+    "stars": 15680,
     "forks": 2236,
     "open_issues": 272,
     "topics": [
@@ -341,7 +341,7 @@
       "subdomain"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-23T07:08:21Z",
+    "pushed_at": "2026-12-24T06:58:31Z",
     "created_at": "2018-07-10T16:05:08Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -349,8 +349,8 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 402436,
-    "watchers": 15668
+    "size_kb": 402422,
+    "watchers": 15680
   },
   {
     "org": "owasp-amass",
@@ -371,7 +371,7 @@
       "vulnerability-management"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-23T06:20:45Z",
+    "pushed_at": "2026-12-24T04:56:32Z",
     "created_at": "2023-05-09T13:49:01Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -379,7 +379,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 1623,
+    "size_kb": 1819,
     "watchers": 30
   },
   {
@@ -394,7 +394,7 @@
     "open_issues": 1,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-23T06:20:43Z",
+    "pushed_at": "2026-12-24T02:07:07Z",
     "created_at": "2023-05-09T13:44:31Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -402,7 +402,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 777,
+    "size_kb": 961,
     "watchers": 70
   },
   {
@@ -459,6 +459,34 @@
     "has_projects": true,
     "size_kb": 12,
     "watchers": 1
+  },
+  {
+    "org": "coreruleset",
+    "repo": "project-seaweed",
+    "full_name": "coreruleset/project-seaweed",
+    "url": "https://github.com/coreruleset/project-seaweed",
+    "description": "Testing CVEs against CRS",
+    "language": "Go",
+    "stars": 9,
+    "forks": 2,
+    "open_issues": 2,
+    "topics": [
+      "core-rule-set",
+      "cve-scanning",
+      "owasp",
+      "waf"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-24T03:05:41Z",
+    "created_at": "2022-08-29T17:39:27Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 1256,
+    "watchers": 9
   },
   {
     "org": "coreruleset",
@@ -535,34 +563,6 @@
     "has_projects": true,
     "size_kb": 1732,
     "watchers": 194
-  },
-  {
-    "org": "coreruleset",
-    "repo": "project-seaweed",
-    "full_name": "coreruleset/project-seaweed",
-    "url": "https://github.com/coreruleset/project-seaweed",
-    "description": "Testing CVEs against CRS",
-    "language": "Go",
-    "stars": 9,
-    "forks": 2,
-    "open_issues": 2,
-    "topics": [
-      "core-rule-set",
-      "cve-scanning",
-      "owasp",
-      "waf"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-18T03:56:41Z",
-    "created_at": "2022-08-29T17:39:27Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 1256,
-    "watchers": 9
   },
   {
     "org": "coreruleset",
@@ -692,14 +692,47 @@
   },
   {
     "org": "corazawaf",
+    "repo": "coraza-caddy",
+    "full_name": "corazawaf/coraza-caddy",
+    "url": "https://github.com/corazawaf/coraza-caddy",
+    "description": "OWASP Coraza middleware for Caddy. It provides Web Application Firewall capabilities",
+    "language": "Go",
+    "stars": 721,
+    "forks": 78,
+    "open_issues": 11,
+    "topics": [
+      "caddy",
+      "caddyserver",
+      "coreruleset",
+      "go",
+      "golang",
+      "owasp",
+      "security",
+      "waf",
+      "webapplicationfirewall"
+    ],
+    "maturity": "production",
+    "pushed_at": "2026-12-24T03:26:47Z",
+    "created_at": "2021-06-21T02:01:19Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 13330,
+    "watchers": 721
+  },
+  {
+    "org": "corazawaf",
     "repo": "coraza",
     "full_name": "corazawaf/coraza",
     "url": "https://github.com/corazawaf/coraza",
     "description": "OWASP Coraza WAF is a golang modsecurity compatible web application firewall library",
     "language": "Go",
-    "stars": 4135,
+    "stars": 4138,
     "forks": 412,
-    "open_issues": 148,
+    "open_issues": 149,
     "topics": [
       "coraza",
       "coraza-waf",
@@ -715,7 +748,7 @@
       "web-application-firewall"
     ],
     "maturity": "production",
-    "pushed_at": "2026-12-23T06:42:41Z",
+    "pushed_at": "2026-12-24T02:53:21Z",
     "created_at": "2020-05-27T17:06:51Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -724,40 +757,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 32669,
-    "watchers": 4135
-  },
-  {
-    "org": "corazawaf",
-    "repo": "coraza-caddy",
-    "full_name": "corazawaf/coraza-caddy",
-    "url": "https://github.com/corazawaf/coraza-caddy",
-    "description": "OWASP Coraza middleware for Caddy. It provides Web Application Firewall capabilities",
-    "language": "Go",
-    "stars": 720,
-    "forks": 78,
-    "open_issues": 11,
-    "topics": [
-      "caddy",
-      "caddyserver",
-      "coreruleset",
-      "go",
-      "golang",
-      "owasp",
-      "security",
-      "waf",
-      "webapplicationfirewall"
-    ],
-    "maturity": "production",
-    "pushed_at": "2026-12-23T05:53:06Z",
-    "created_at": "2021-06-21T02:01:19Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 13527,
-    "watchers": 720
+    "watchers": 4138
   },
   {
     "org": "corazawaf",
@@ -768,10 +768,10 @@
     "language": "Go",
     "stars": 4,
     "forks": 2,
-    "open_issues": 8,
+    "open_issues": 4,
     "topics": [],
     "maturity": "production",
-    "pushed_at": "2026-12-23T04:47:40Z",
+    "pushed_at": "2026-12-24T00:15:45Z",
     "created_at": "2025-06-25T11:32:23Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -779,8 +779,31 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 147,
+    "size_kb": 150,
     "watchers": 4
+  },
+  {
+    "org": "corazawaf",
+    "repo": "coraza-wasilibs",
+    "full_name": "corazawaf/coraza-wasilibs",
+    "url": "https://github.com/corazawaf/coraza-wasilibs",
+    "description": null,
+    "language": "Go",
+    "stars": 6,
+    "forks": 3,
+    "open_issues": 1,
+    "topics": [],
+    "maturity": "production",
+    "pushed_at": "2026-12-23T22:58:53Z",
+    "created_at": "2023-01-27T08:44:15Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 707,
+    "watchers": 6
   },
   {
     "org": "corazawaf",
@@ -799,7 +822,7 @@
       "website"
     ],
     "maturity": "production",
-    "pushed_at": "2026-12-23T04:29:25Z",
+    "pushed_at": "2026-12-23T11:36:52Z",
     "created_at": "2021-08-23T19:22:58Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -807,31 +830,8 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 12078,
+    "size_kb": 12158,
     "watchers": 10
-  },
-  {
-    "org": "corazawaf",
-    "repo": "coraza-wasilibs",
-    "full_name": "corazawaf/coraza-wasilibs",
-    "url": "https://github.com/corazawaf/coraza-wasilibs",
-    "description": null,
-    "language": "Go",
-    "stars": 6,
-    "forks": 3,
-    "open_issues": 4,
-    "topics": [],
-    "maturity": "production",
-    "pushed_at": "2026-12-23T04:25:19Z",
-    "created_at": "2023-01-27T08:44:15Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 652,
-    "watchers": 6
   },
   {
     "org": "corazawaf",
@@ -869,7 +869,7 @@
     "url": "https://github.com/corazawaf/coraza-coreruleset",
     "description": "Wrapper library to consume CRS in coraza without including files",
     "language": "Go",
-    "stars": 65,
+    "stars": 66,
     "forks": 9,
     "open_issues": 3,
     "topics": [],
@@ -883,7 +883,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 2520,
-    "watchers": 65
+    "watchers": 66
   },
   {
     "org": "corazawaf",
@@ -921,7 +921,7 @@
     "url": "https://github.com/corazawaf/coraza-proxy-wasm",
     "description": "proxy-wasm filter based on Coraza WAF",
     "language": "Go",
-    "stars": 228,
+    "stars": 229,
     "forks": 54,
     "open_issues": 58,
     "topics": [
@@ -943,7 +943,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 15893,
-    "watchers": 228
+    "watchers": 229
   },
   {
     "org": "corazawaf",

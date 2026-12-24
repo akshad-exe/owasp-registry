@@ -75,7 +75,7 @@
     "url": "https://github.com/OWASP/AISVS",
     "description": "The AI Security Verification Standard (AISVS) focuses on providing developers, architects, and security professionals with a structured checklist to verify the security of AI-driven applications.",
     "language": null,
-    "stars": 671,
+    "stars": 672,
     "forks": 190,
     "open_issues": 13,
     "topics": [
@@ -91,7 +91,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 30058,
-    "watchers": 671
+    "watchers": 672
   },
   {
     "org": "OWASP",
@@ -128,7 +128,7 @@
     "language": null,
     "stars": 7,
     "forks": 2,
-    "open_issues": 9,
+    "open_issues": 10,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-12-13T16:15:34Z",
@@ -288,8 +288,8 @@
     "description": "OWASP MCP Security Testing Guide",
     "language": null,
     "stars": 75,
-    "forks": 36,
-    "open_issues": 23,
+    "forks": 37,
+    "open_issues": 24,
     "topics": [
       "mcp",
       "mcp-apps",
@@ -4634,7 +4634,7 @@
       "visibility"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-23T06:51:08Z",
+    "pushed_at": "2026-12-24T06:38:20Z",
     "created_at": "2024-02-20T17:20:36Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -4642,7 +4642,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 7768,
+    "size_kb": 7844,
     "watchers": 55
   },
   {
@@ -4746,7 +4746,7 @@
     "language": null,
     "stars": 46,
     "forks": 12,
-    "open_issues": 11,
+    "open_issues": 12,
     "topics": [
       "crs",
       "crs-plugin",
@@ -5679,7 +5679,7 @@
     "open_issues": 0,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-21T20:17:22Z",
+    "pushed_at": "2026-12-23T23:12:41Z",
     "created_at": "2024-01-22T12:25:40Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -5687,7 +5687,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 238,
+    "size_kb": 255,
     "watchers": 2
   },
   {

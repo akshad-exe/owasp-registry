@@ -7,8 +7,8 @@
     "description": "OWASP VulnerableApp Project: Break it. Scan it. Reproduce it. Benchmark against it. Improve it.",
     "language": "Java",
     "stars": 488,
-    "forks": 862,
-    "open_issues": 113,
+    "forks": 863,
+    "open_issues": 117,
     "topics": [
       "appsec",
       "benchmark",
@@ -30,7 +30,7 @@
       "zaproxy"
     ],
     "maturity": "production",
-    "pushed_at": "2026-12-23T06:42:44Z",
+    "pushed_at": "2026-12-24T07:50:09Z",
     "created_at": "2019-09-07T06:49:05Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -38,7 +38,7 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 167928,
+    "size_kb": 167929,
     "watchers": 488
   },
   {
@@ -48,7 +48,7 @@
     "url": "https://github.com/SasanLabs/LLMForge",
     "description": "LLMForge is probably the most modern AI vulnerability lab for OWASP VulnerableApp — real-LLM-backed labs for prompt injection, LLM-orchestrated BOLA, and RAG attacks.",
     "language": "Python",
-    "stars": 20,
+    "stars": 21,
     "forks": 9,
     "open_issues": 12,
     "topics": [
@@ -77,7 +77,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 422,
-    "watchers": 20
+    "watchers": 21
   },
   {
     "org": "SasanLabs",

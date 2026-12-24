@@ -26,7 +26,7 @@
       "vulnerability-management"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-23T07:08:57Z",
+    "pushed_at": "2026-12-24T06:58:33Z",
     "created_at": "2024-10-15T00:19:12Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -34,7 +34,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 45217,
+    "size_kb": 46381,
     "watchers": 5
   },
   {
@@ -44,7 +44,7 @@
     "url": "https://github.com/owasp-amass/amass",
     "description": "In-depth attack surface mapping and asset discovery",
     "language": "Go",
-    "stars": 15668,
+    "stars": 15680,
     "forks": 2236,
     "open_issues": 272,
     "topics": [
@@ -63,7 +63,7 @@
       "subdomain"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-23T07:08:21Z",
+    "pushed_at": "2026-12-24T06:58:31Z",
     "created_at": "2018-07-10T16:05:08Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -71,8 +71,8 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 402436,
-    "watchers": 15668
+    "size_kb": 402422,
+    "watchers": 15680
   },
   {
     "org": "owasp-amass",
@@ -97,7 +97,7 @@
       "visibility"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-23T06:51:08Z",
+    "pushed_at": "2026-12-24T06:38:20Z",
     "created_at": "2024-02-20T17:20:36Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -105,7 +105,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 7768,
+    "size_kb": 7844,
     "watchers": 55
   },
   {
@@ -127,7 +127,7 @@
       "vulnerability-management"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-23T06:20:45Z",
+    "pushed_at": "2026-12-24T04:56:32Z",
     "created_at": "2023-05-09T13:49:01Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -135,7 +135,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 1623,
+    "size_kb": 1819,
     "watchers": 30
   },
   {
@@ -150,7 +150,7 @@
     "open_issues": 1,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-23T06:20:43Z",
+    "pushed_at": "2026-12-24T02:07:07Z",
     "created_at": "2023-05-09T13:44:31Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -158,7 +158,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 777,
+    "size_kb": 961,
     "watchers": 70
   },
   {

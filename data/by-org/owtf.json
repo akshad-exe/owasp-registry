@@ -7,8 +7,8 @@
     "description": "Offensive Web Testing Framework (OWTF), is a framework which tries to unite great tools and make pen testing more efficient http://owtf.org https://twitter.com/owtfp",
     "language": "Python",
     "stars": 1982,
-    "forks": 501,
-    "open_issues": 163,
+    "forks": 502,
+    "open_issues": 164,
     "topics": [
       "framework",
       "kali-linux",
@@ -61,7 +61,7 @@
     "url": "https://github.com/owtf/online-passive-scanner",
     "description": "A passive online scanner from OWTF",
     "language": "HTML",
-    "stars": 16,
+    "stars": 17,
     "forks": 10,
     "open_issues": 0,
     "topics": [
@@ -82,7 +82,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 3510,
-    "watchers": 16
+    "watchers": 17
   },
   {
     "org": "owtf",
@@ -647,7 +647,7 @@
     "url": "https://github.com/owtf/wafbypasser",
     "description": null,
     "language": "Python",
-    "stars": 81,
+    "stars": 82,
     "forks": 41,
     "open_issues": 0,
     "topics": [
@@ -668,7 +668,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 200,
-    "watchers": 81
+    "watchers": 82
   },
   {
     "org": "owtf",
