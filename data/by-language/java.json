@@ -1,6 +1,29 @@
 [
   {
     "org": "OWASP",
+    "repo": "SecurityShepherd",
+    "full_name": "OWASP/SecurityShepherd",
+    "url": "https://github.com/OWASP/SecurityShepherd",
+    "description": "Web and mobile application security training platform",
+    "language": "Java",
+    "stars": 1475,
+    "forks": 541,
+    "open_issues": 152,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-24T19:55:45Z",
+    "created_at": "2013-11-09T15:57:16Z",
+    "archived": false,
+    "license": "GPL-3.0",
+    "default_branch": "dev",
+    "has_discussions": true,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 199465,
+    "watchers": 1475
+  },
+  {
+    "org": "OWASP",
     "repo": "owasp-java-encoder",
     "full_name": "OWASP/owasp-java-encoder",
     "url": "https://github.com/OWASP/owasp-java-encoder",
@@ -22,7 +45,7 @@
       "xss"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-23T01:32:01Z",
+    "pushed_at": "2026-12-24T09:31:39Z",
     "created_at": "2015-03-30T00:16:37Z",
     "archived": false,
     "license": "BSD-3-Clause",
@@ -30,7 +53,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 2798,
+    "size_kb": 2807,
     "watchers": 554
   },
   {
@@ -55,29 +78,6 @@
     "has_projects": true,
     "size_kb": 30739,
     "watchers": 961
-  },
-  {
-    "org": "OWASP",
-    "repo": "SecurityShepherd",
-    "full_name": "OWASP/SecurityShepherd",
-    "url": "https://github.com/OWASP/SecurityShepherd",
-    "description": "Web and mobile application security training platform",
-    "language": "Java",
-    "stars": 1475,
-    "forks": 541,
-    "open_issues": 153,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-23T00:53:25Z",
-    "created_at": "2013-11-09T15:57:16Z",
-    "archived": false,
-    "license": "GPL-3.0",
-    "default_branch": "dev",
-    "has_discussions": true,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 199439,
-    "watchers": 1475
   },
   {
     "org": "OWASP",
@@ -109,8 +109,8 @@
     "url": "https://github.com/OWASP/crAPI",
     "description": "completely ridiculous API (crAPI)",
     "language": "Java",
-    "stars": 1693,
-    "forks": 716,
+    "stars": 1694,
+    "forks": 717,
     "open_issues": 34,
     "topics": [
       "api",
@@ -128,7 +128,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 9528,
-    "watchers": 1693
+    "watchers": 1694
   },
   {
     "org": "OWASP",
@@ -618,8 +618,8 @@
     "description": "Creates CycloneDX Software Bill of Materials (SBOM) from Maven projects",
     "language": "Java",
     "stars": 392,
-    "forks": 115,
-    "open_issues": 109,
+    "forks": 116,
+    "open_issues": 110,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -639,7 +639,7 @@
       "vex"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-23T14:09:26Z",
+    "pushed_at": "2026-12-24T11:32:08Z",
     "created_at": "2017-06-04T04:33:47Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -658,8 +658,8 @@
     "description": "CycloneDX SBOM Model and Utils for Creating and Validating BOMs",
     "language": "Java",
     "stars": 126,
-    "forks": 104,
-    "open_issues": 52,
+    "forks": 105,
+    "open_issues": 53,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -938,9 +938,9 @@
     "url": "https://github.com/DependencyTrack/dependency-track",
     "description": "Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.",
     "language": "Java",
-    "stars": 4661,
-    "forks": 913,
-    "open_issues": 945,
+    "stars": 4666,
+    "forks": 917,
+    "open_issues": 947,
     "topics": [
       "appsec",
       "bill-of-materials",
@@ -972,7 +972,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 144950,
-    "watchers": 4661
+    "watchers": 4666
   },
   {
     "org": "DependencyTrack",
@@ -1153,6 +1153,38 @@
   },
   {
     "org": "zaproxy",
+    "repo": "zap-extensions",
+    "full_name": "zaproxy/zap-extensions",
+    "url": "https://github.com/zaproxy/zap-extensions",
+    "description": "ZAP Add-ons",
+    "language": "Java",
+    "stars": 962,
+    "forks": 837,
+    "open_issues": 104,
+    "topics": [
+      "appsec",
+      "dast",
+      "hacktoberfest",
+      "opensource",
+      "security",
+      "security-scanner",
+      "zap",
+      "zaproxy"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-24T12:08:07Z",
+    "created_at": "2015-05-07T09:17:13Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": false,
+    "size_kb": 1047809,
+    "watchers": 962
+  },
+  {
+    "org": "zaproxy",
     "repo": "zap-admin",
     "full_name": "zaproxy/zap-admin",
     "url": "https://github.com/zaproxy/zap-admin",
@@ -1204,8 +1236,8 @@
     "url": "https://github.com/zaproxy/zaproxy",
     "description": "The ZAP by Checkmarx Core project",
     "language": "Java",
-    "stars": 16557,
-    "forks": 2787,
+    "stars": 16566,
+    "forks": 2789,
     "open_issues": 910,
     "topics": [
       "appsec",
@@ -1228,39 +1260,7 @@
     "has_wiki": true,
     "has_projects": false,
     "size_kb": 202618,
-    "watchers": 16557
-  },
-  {
-    "org": "zaproxy",
-    "repo": "zap-extensions",
-    "full_name": "zaproxy/zap-extensions",
-    "url": "https://github.com/zaproxy/zap-extensions",
-    "description": "ZAP Add-ons",
-    "language": "Java",
-    "stars": 961,
-    "forks": 837,
-    "open_issues": 104,
-    "topics": [
-      "appsec",
-      "dast",
-      "hacktoberfest",
-      "opensource",
-      "security",
-      "security-scanner",
-      "zap",
-      "zaproxy"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-23T15:57:24Z",
-    "created_at": "2015-05-07T09:17:13Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": false,
-    "size_kb": 1047799,
-    "watchers": 961
+    "watchers": 16566
   },
   {
     "org": "zaproxy",
@@ -1518,7 +1518,7 @@
     "description": "OWASP VulnerableApp Project: Break it. Scan it. Reproduce it. Benchmark against it. Improve it.",
     "language": "Java",
     "stars": 488,
-    "forks": 863,
+    "forks": 866,
     "open_issues": 117,
     "topics": [
       "appsec",
@@ -1541,7 +1541,7 @@
       "zaproxy"
     ],
     "maturity": "production",
-    "pushed_at": "2026-12-24T07:50:09Z",
+    "pushed_at": "2026-12-25T08:05:49Z",
     "created_at": "2019-09-07T06:49:05Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -1549,7 +1549,7 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 167929,
+    "size_kb": 168410,
     "watchers": 488
   },
   {

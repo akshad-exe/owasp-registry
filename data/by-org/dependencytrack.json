@@ -7,8 +7,8 @@
     "description": "Frontend UI for Dependency-Track",
     "language": "Vue",
     "stars": 192,
-    "forks": 289,
-    "open_issues": 217,
+    "forks": 290,
+    "open_issues": 219,
     "topics": [
       "front-end",
       "vue",
@@ -33,9 +33,9 @@
     "url": "https://github.com/DependencyTrack/dependency-track",
     "description": "Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.",
     "language": "Java",
-    "stars": 4661,
-    "forks": 913,
-    "open_issues": 945,
+    "stars": 4666,
+    "forks": 917,
+    "open_issues": 947,
     "topics": [
       "appsec",
       "bill-of-materials",
@@ -67,7 +67,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 144950,
-    "watchers": 4661
+    "watchers": 4666
   },
   {
     "org": "DependencyTrack",
