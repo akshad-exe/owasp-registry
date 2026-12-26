@@ -6,9 +6,9 @@
     "url": "https://github.com/OWASP/cve-lite-cli",
     "description": "Fast, developer-friendly dependency vulnerability scanner for JavaScript, TypeScript and Python: local lockfile and requirements scanning, OSV matching, direct vs transitive visibility, --fix, SBOMs, and practical remediation guidance.",
     "language": "TypeScript",
-    "stars": 846,
-    "forks": 268,
-    "open_issues": 250,
+    "stars": 845,
+    "forks": 269,
+    "open_issues": 258,
     "topics": [
       "appsec",
       "cve",
@@ -32,7 +32,7 @@
       "vulnerability-scanner"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-24T16:56:15Z",
+    "pushed_at": "2026-12-25T21:03:00Z",
     "created_at": "2026-03-27T21:27:59Z",
     "archived": false,
     "license": "MIT",
@@ -40,8 +40,8 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 32137,
-    "watchers": 846
+    "size_kb": 32257,
+    "watchers": 845
   },
   {
     "org": "OWASP",
@@ -52,7 +52,7 @@
     "language": "TypeScript",
     "stars": 24,
     "forks": 29,
-    "open_issues": 26,
+    "open_issues": 29,
     "topics": [
       "ctf",
       "decoding",
@@ -80,7 +80,7 @@
     "url": "https://github.com/OWASP/owasp-ctf-in-a-box",
     "description": "Self-hosted OWASP CTF kit: one box, one free GitHub org, no cloud dependencies",
     "language": "TypeScript",
-    "stars": 40,
+    "stars": 41,
     "forks": 40,
     "open_issues": 51,
     "topics": [
@@ -102,7 +102,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 17229,
-    "watchers": 40
+    "watchers": 41
   },
   {
     "org": "OWASP",
@@ -365,6 +365,48 @@
   },
   {
     "org": "CycloneDX",
+    "repo": "cyclonedx-esbuild",
+    "full_name": "CycloneDX/cyclonedx-esbuild",
+    "url": "https://github.com/CycloneDX/cyclonedx-esbuild",
+    "description": "Create CycloneDX Software Bill of Materials (SBOM) from projects built with esbuild or Bun.",
+    "language": "TypeScript",
+    "stars": 6,
+    "forks": 5,
+    "open_issues": 30,
+    "topics": [
+      "bill-of-materials",
+      "bom",
+      "bun-build",
+      "bun-plugin",
+      "cyclonedx",
+      "esbuild",
+      "esbuild-plugin",
+      "hacktoberfest",
+      "javascript",
+      "mbom",
+      "owasp",
+      "package-url",
+      "purl",
+      "sbom",
+      "sbom-generator",
+      "sbom-tool",
+      "software-bill-of-materials",
+      "spdx"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-26T01:02:26Z",
+    "created_at": "2024-03-20T13:48:10Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 624,
+    "watchers": 6
+  },
+  {
+    "org": "CycloneDX",
     "repo": "cyclonedx-webpack-plugin",
     "full_name": "CycloneDX/cyclonedx-webpack-plugin",
     "url": "https://github.com/CycloneDX/cyclonedx-webpack-plugin",
@@ -445,48 +487,6 @@
     "has_projects": false,
     "size_kb": 4582,
     "watchers": 28
-  },
-  {
-    "org": "CycloneDX",
-    "repo": "cyclonedx-esbuild",
-    "full_name": "CycloneDX/cyclonedx-esbuild",
-    "url": "https://github.com/CycloneDX/cyclonedx-esbuild",
-    "description": "Create CycloneDX Software Bill of Materials (SBOM) from projects built with esbuild or Bun.",
-    "language": "TypeScript",
-    "stars": 6,
-    "forks": 5,
-    "open_issues": 30,
-    "topics": [
-      "bill-of-materials",
-      "bom",
-      "bun-build",
-      "bun-plugin",
-      "cyclonedx",
-      "esbuild",
-      "esbuild-plugin",
-      "hacktoberfest",
-      "javascript",
-      "mbom",
-      "owasp",
-      "package-url",
-      "purl",
-      "sbom",
-      "sbom-generator",
-      "sbom-tool",
-      "software-bill-of-materials",
-      "spdx"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-19T01:02:31Z",
-    "created_at": "2024-03-20T13:48:10Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 624,
-    "watchers": 6
   },
   {
     "org": "CycloneDX",
@@ -641,7 +641,7 @@
       "hacktoberfest"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-24T12:14:04Z",
+    "pushed_at": "2026-12-25T12:13:40Z",
     "created_at": "2021-04-29T16:02:21Z",
     "archived": false,
     "license": "MIT",
@@ -649,7 +649,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 11301,
+    "size_kb": 11302,
     "watchers": 4
   },
   {
@@ -692,8 +692,8 @@
     "url": "https://github.com/juice-shop/juice-shop",
     "description": "OWASP Juice Shop: Probably the most modern and sophisticated insecure web application",
     "language": "TypeScript",
-    "stars": 14871,
-    "forks": 21528,
+    "stars": 14884,
+    "forks": 21535,
     "open_issues": 3,
     "topics": [
       "application-security",
@@ -719,7 +719,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 323036,
-    "watchers": 14871
+    "watchers": 14884
   },
   {
     "org": "juice-shop",
@@ -870,7 +870,7 @@
     "open_issues": 4,
     "topics": [],
     "maturity": "production",
-    "pushed_at": "2026-12-25T01:54:37Z",
+    "pushed_at": "2026-12-26T00:34:41Z",
     "created_at": "2021-08-25T02:36:26Z",
     "archived": false,
     "license": "Apache-2.0",

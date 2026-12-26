@@ -1,14 +1,60 @@
 [
   {
     "org": "OWASP",
+    "repo": "www-project-api-security-testing-framework",
+    "full_name": "OWASP/www-project-api-security-testing-framework",
+    "url": "https://github.com/OWASP/www-project-api-security-testing-framework",
+    "description": "OWASP Foundation web repository",
+    "language": "Java",
+    "stars": 166,
+    "forks": 54,
+    "open_issues": 28,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-26T04:56:04Z",
+    "created_at": "2025-03-01T01:08:32Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 1436,
+    "watchers": 166
+  },
+  {
+    "org": "OWASP",
+    "repo": "java-html-sanitizer",
+    "full_name": "OWASP/java-html-sanitizer",
+    "url": "https://github.com/OWASP/java-html-sanitizer",
+    "description": "Takes third-party HTML and produces HTML that is safe to embed in your web application.  Fast and easy to configure.",
+    "language": "Java",
+    "stars": 961,
+    "forks": 239,
+    "open_issues": 2,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-26T04:48:29Z",
+    "created_at": "2015-04-27T16:26:27Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 29604,
+    "watchers": 961
+  },
+  {
+    "org": "OWASP",
     "repo": "SecurityShepherd",
     "full_name": "OWASP/SecurityShepherd",
     "url": "https://github.com/OWASP/SecurityShepherd",
     "description": "Web and mobile application security training platform",
     "language": "Java",
     "stars": 1475,
-    "forks": 541,
-    "open_issues": 152,
+    "forks": 542,
+    "open_issues": 153,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-12-24T19:55:45Z",
@@ -58,59 +104,13 @@
   },
   {
     "org": "OWASP",
-    "repo": "java-html-sanitizer",
-    "full_name": "OWASP/java-html-sanitizer",
-    "url": "https://github.com/OWASP/java-html-sanitizer",
-    "description": "Takes third-party HTML and produces HTML that is safe to embed in your web application.  Fast and easy to configure.",
-    "language": "Java",
-    "stars": 961,
-    "forks": 239,
-    "open_issues": 2,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-23T01:05:51Z",
-    "created_at": "2015-04-27T16:26:27Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 30739,
-    "watchers": 961
-  },
-  {
-    "org": "OWASP",
-    "repo": "www-project-api-security-testing-framework",
-    "full_name": "OWASP/www-project-api-security-testing-framework",
-    "url": "https://github.com/OWASP/www-project-api-security-testing-framework",
-    "description": "OWASP Foundation web repository",
-    "language": "Java",
-    "stars": 166,
-    "forks": 54,
-    "open_issues": 27,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-22T02:06:42Z",
-    "created_at": "2025-03-01T01:08:32Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 1398,
-    "watchers": 166
-  },
-  {
-    "org": "OWASP",
     "repo": "crAPI",
     "full_name": "OWASP/crAPI",
     "url": "https://github.com/OWASP/crAPI",
     "description": "completely ridiculous API (crAPI)",
     "language": "Java",
-    "stars": 1694,
-    "forks": 717,
+    "stars": 1695,
+    "forks": 718,
     "open_issues": 34,
     "topics": [
       "api",
@@ -128,7 +128,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 9528,
-    "watchers": 1694
+    "watchers": 1695
   },
   {
     "org": "OWASP",
@@ -381,8 +381,8 @@
     "url": "https://github.com/OWASP/MASTG-Hacking-Playground",
     "description": null,
     "language": "Java",
-    "stars": 714,
-    "forks": 177,
+    "stars": 715,
+    "forks": 176,
     "open_issues": 10,
     "topics": [],
     "maturity": "flagship",
@@ -395,7 +395,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 78089,
-    "watchers": 714
+    "watchers": 715
   },
   {
     "org": "OWASP",
@@ -405,7 +405,7 @@
     "description": "OWASP WebScarab",
     "language": "Java",
     "stars": 614,
-    "forks": 221,
+    "forks": 219,
     "open_issues": 1,
     "topics": [],
     "maturity": "flagship",
@@ -450,7 +450,7 @@
     "url": "https://github.com/OWASP/url-classifier",
     "description": "Declarative syntax for defining sets of URLs.  No need for error-prone regexs.",
     "language": "Java",
-    "stars": 20,
+    "stars": 19,
     "forks": 5,
     "open_issues": 1,
     "topics": [],
@@ -464,7 +464,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 223,
-    "watchers": 20
+    "watchers": 19
   },
   {
     "org": "OWASP",
@@ -473,7 +473,7 @@
     "url": "https://github.com/OWASP/lapse-plus",
     "description": "LAPSE+ is a security scanner, based on the white box analysis of code for detecting vulnerabilities in Java EE Applications. ",
     "language": "Java",
-    "stars": 26,
+    "stars": 25,
     "forks": 14,
     "open_issues": 1,
     "topics": [
@@ -493,7 +493,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 88,
-    "watchers": 26
+    "watchers": 25
   },
   {
     "org": "OWASP",
@@ -525,7 +525,7 @@
     "url": "https://github.com/OWASP/owasp-java-validator",
     "description": null,
     "language": "Java",
-    "stars": 9,
+    "stars": 8,
     "forks": 6,
     "open_issues": 0,
     "topics": [],
@@ -539,7 +539,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 108,
-    "watchers": 9
+    "watchers": 8
   },
   {
     "org": "OWASP",
@@ -548,7 +548,7 @@
     "url": "https://github.com/OWASP/WebSpa",
     "description": "A Java web knocking tool for sending a single HTTP/S request to your web server in order to authorise the execution of a premeditated Operating System (O/S) command.",
     "language": "Java",
-    "stars": 15,
+    "stars": 14,
     "forks": 6,
     "open_issues": 0,
     "topics": [],
@@ -562,7 +562,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 6449,
-    "watchers": 15
+    "watchers": 14
   },
   {
     "org": "OWASP",
@@ -571,7 +571,7 @@
     "url": "https://github.com/OWASP/OWASP-GoatDroid-Project",
     "description": "OWASP GoatDroid is a fully functional and self-contained training environment for educating developers and testers on Android security. GoatDroid requires minimal dependencies and is ideal for both Android beginners as well as more advanced users. The project currently includes two applications: FourGoats, a location-based social network, and Herd Financial, a mobile banking application. There are also several feature that greatly simplify usage within a training environment or for absolute beginners who want a good introduction to working with the Android platform. Download the built version here: https://github.com/jackMannino/OWASP-GoatDroid-Project/downloads",
     "language": "Java",
-    "stars": 28,
+    "stars": 27,
     "forks": 12,
     "open_issues": 1,
     "topics": [],
@@ -585,7 +585,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 12691,
-    "watchers": 28
+    "watchers": 27
   },
   {
     "org": "OWASP",
@@ -938,9 +938,9 @@
     "url": "https://github.com/DependencyTrack/dependency-track",
     "description": "Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.",
     "language": "Java",
-    "stars": 4666,
-    "forks": 917,
-    "open_issues": 947,
+    "stars": 4667,
+    "forks": 918,
+    "open_issues": 950,
     "topics": [
       "appsec",
       "bill-of-materials",
@@ -972,7 +972,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 144950,
-    "watchers": 4666
+    "watchers": 4667
   },
   {
     "org": "DependencyTrack",
@@ -1158,9 +1158,9 @@
     "url": "https://github.com/zaproxy/zap-extensions",
     "description": "ZAP Add-ons",
     "language": "Java",
-    "stars": 962,
+    "stars": 963,
     "forks": 837,
-    "open_issues": 104,
+    "open_issues": 103,
     "topics": [
       "appsec",
       "dast",
@@ -1172,7 +1172,7 @@
       "zaproxy"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-24T12:08:07Z",
+    "pushed_at": "2026-12-25T09:22:05Z",
     "created_at": "2015-05-07T09:17:13Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -1180,8 +1180,8 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": false,
-    "size_kb": 1047809,
-    "watchers": 962
+    "size_kb": 1047814,
+    "watchers": 963
   },
   {
     "org": "zaproxy",
@@ -1236,8 +1236,8 @@
     "url": "https://github.com/zaproxy/zaproxy",
     "description": "The ZAP by Checkmarx Core project",
     "language": "Java",
-    "stars": 16566,
-    "forks": 2789,
+    "stars": 16577,
+    "forks": 2793,
     "open_issues": 910,
     "topics": [
       "appsec",
@@ -1260,7 +1260,7 @@
     "has_wiki": true,
     "has_projects": false,
     "size_kb": 202618,
-    "watchers": 16566
+    "watchers": 16577
   },
   {
     "org": "zaproxy",
@@ -1518,7 +1518,7 @@
     "description": "OWASP VulnerableApp Project: Break it. Scan it. Reproduce it. Benchmark against it. Improve it.",
     "language": "Java",
     "stars": 488,
-    "forks": 866,
+    "forks": 868,
     "open_issues": 117,
     "topics": [
       "appsec",
@@ -1541,7 +1541,7 @@
       "zaproxy"
     ],
     "maturity": "production",
-    "pushed_at": "2026-12-25T08:05:49Z",
+    "pushed_at": "2026-12-26T08:00:10Z",
     "created_at": "2019-09-07T06:49:05Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -1549,7 +1549,7 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 168410,
+    "size_kb": 168416,
     "watchers": 488
   },
   {

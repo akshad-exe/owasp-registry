@@ -52,7 +52,7 @@
     "url": "https://github.com/OWASP/SAMM-TOOL",
     "description": null,
     "language": "C#",
-    "stars": 14,
+    "stars": 13,
     "forks": 12,
     "open_issues": 1,
     "topics": [],
@@ -66,7 +66,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 65798,
-    "watchers": 14
+    "watchers": 13
   },
   {
     "org": "OWASP",
@@ -75,7 +75,7 @@
     "url": "https://github.com/OWASP/SafeNuGet",
     "description": "MsBuild task to warn about insecure NuGet libraries",
     "language": "C#",
-    "stars": 96,
+    "stars": 95,
     "forks": 18,
     "open_issues": 10,
     "topics": [],
@@ -89,7 +89,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 63,
-    "watchers": 96
+    "watchers": 95
   },
   {
     "org": "OWASP",
@@ -98,7 +98,7 @@
     "url": "https://github.com/OWASP/WebGoat.NET",
     "description": "OWASP WebGoat.NET",
     "language": "C#",
-    "stars": 73,
+    "stars": 72,
     "forks": 77,
     "open_issues": 9,
     "topics": [],
@@ -112,7 +112,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 10409,
-    "watchers": 73
+    "watchers": 72
   },
   {
     "org": "CycloneDX",

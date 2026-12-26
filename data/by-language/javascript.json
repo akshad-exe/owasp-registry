@@ -1,14 +1,43 @@
 [
   {
     "org": "OWASP",
+    "repo": "OWASP-CRT",
+    "full_name": "OWASP/OWASP-CRT",
+    "url": "https://github.com/OWASP/OWASP-CRT",
+    "description": "An automated tool to verify contributions and generate verifiable credentials for OWASP community members.",
+    "language": "JavaScript",
+    "stars": 6,
+    "forks": 20,
+    "open_issues": 4,
+    "topics": [
+      "automation",
+      "certificates",
+      "community-recognition",
+      "credentials",
+      "owasp"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-26T06:16:49Z",
+    "created_at": "2026-04-24T18:04:34Z",
+    "archived": false,
+    "license": "MIT",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 8033,
+    "watchers": 6
+  },
+  {
+    "org": "OWASP",
     "repo": "CheatSheetSeries",
     "full_name": "OWASP/CheatSheetSeries",
     "url": "https://github.com/OWASP/CheatSheetSeries",
     "description": "The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.",
     "language": "JavaScript",
-    "stars": 34630,
-    "forks": 4864,
-    "open_issues": 28,
+    "stars": 34640,
+    "forks": 4861,
+    "open_issues": 20,
     "topics": [
       "application-security",
       "appsec",
@@ -19,7 +48,7 @@
       "security"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-25T08:23:58Z",
+    "pushed_at": "2026-12-26T04:16:33Z",
     "created_at": "2018-12-21T14:26:43Z",
     "archived": false,
     "license": "CC-BY-SA-4.0",
@@ -27,8 +56,8 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 3119600,
-    "watchers": 34630
+    "size_kb": 3134349,
+    "watchers": 34640
   },
   {
     "org": "OWASP",
@@ -65,43 +94,14 @@
   },
   {
     "org": "OWASP",
-    "repo": "OWASP-CRT",
-    "full_name": "OWASP/OWASP-CRT",
-    "url": "https://github.com/OWASP/OWASP-CRT",
-    "description": "An automated tool to verify contributions and generate verifiable credentials for OWASP community members.",
-    "language": "JavaScript",
-    "stars": 6,
-    "forks": 20,
-    "open_issues": 4,
-    "topics": [
-      "automation",
-      "certificates",
-      "community-recognition",
-      "credentials",
-      "owasp"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-24T22:57:28Z",
-    "created_at": "2026-04-24T18:04:34Z",
-    "archived": false,
-    "license": "MIT",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 8031,
-    "watchers": 6
-  },
-  {
-    "org": "OWASP",
     "repo": "www-project-artificial-intelligence-vulnerability-scoring-system",
     "full_name": "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system",
     "url": "https://github.com/OWASP/www-project-artificial-intelligence-vulnerability-scoring-system",
     "description": "OWASP Foundation web repository",
     "language": "JavaScript",
-    "stars": 93,
-    "forks": 49,
-    "open_issues": 24,
+    "stars": 94,
+    "forks": 50,
+    "open_issues": 30,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-12-24T17:13:55Z",
@@ -113,7 +113,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 49070,
-    "watchers": 93
+    "watchers": 94
   },
   {
     "org": "OWASP",
@@ -122,8 +122,8 @@
     "url": "https://github.com/OWASP/threat-dragon",
     "description": "An open source threat modeling tool from OWASP",
     "language": "JavaScript",
-    "stars": 1735,
-    "forks": 416,
+    "stars": 1737,
+    "forks": 415,
     "open_issues": 102,
     "topics": [
       "owasp",
@@ -142,7 +142,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 162649,
-    "watchers": 1735
+    "watchers": 1737
   },
   {
     "org": "OWASP",
@@ -572,7 +572,7 @@
     "url": "https://github.com/OWASP/samm",
     "description": "SAMM stands for Software Assurance Maturity Model.",
     "language": "JavaScript",
-    "stars": 399,
+    "stars": 398,
     "forks": 123,
     "open_issues": 0,
     "topics": [
@@ -590,7 +590,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 489344,
-    "watchers": 399
+    "watchers": 398
   },
   {
     "org": "OWASP",
@@ -622,7 +622,7 @@
     "url": "https://github.com/OWASP/passfault",
     "description": "OWASP Passfault evaluates passwords and enforces password policy in a completely different way.",
     "language": "JavaScript",
-    "stars": 180,
+    "stars": 179,
     "forks": 87,
     "open_issues": 28,
     "topics": [],
@@ -636,7 +636,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 237097,
-    "watchers": 180
+    "watchers": 179
   },
   {
     "org": "OWASP",
@@ -668,7 +668,7 @@
     "url": "https://github.com/OWASP/Maturity-Models",
     "description": "Node application to help managing Maturity Models like the ones created by BSIMM and OpenSAMM",
     "language": "JavaScript",
-    "stars": 192,
+    "stars": 191,
     "forks": 51,
     "open_issues": 53,
     "topics": [],
@@ -682,7 +682,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 392,
-    "watchers": 192
+    "watchers": 191
   },
   {
     "org": "OWASP",
@@ -718,7 +718,7 @@
     "url": "https://github.com/OWASP/open-swamp",
     "description": "SWAMP open source",
     "language": "JavaScript",
-    "stars": 4,
+    "stars": 3,
     "forks": 6,
     "open_issues": 0,
     "topics": [],
@@ -732,7 +732,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 258745,
-    "watchers": 4
+    "watchers": 3
   },
   {
     "org": "OWASP",
@@ -741,7 +741,7 @@
     "url": "https://github.com/OWASP/AppSec-Browser-Bundle",
     "description": "The OWASP AppSec Browser Bundle is an open source Linux based penetration testing browser bundle built over Mozilla Firefox. It comes pre-configured with security tools for spidering, advanced web searching, fingerprinting, anonymous browsing, web server scanning, fuzzing, report generating and more.",
     "language": "JavaScript",
-    "stars": 98,
+    "stars": 97,
     "forks": 34,
     "open_issues": 1,
     "topics": [],
@@ -755,7 +755,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 80484,
-    "watchers": 98
+    "watchers": 97
   },
   {
     "org": "CycloneDX",
@@ -782,7 +782,7 @@
       "yarn-plugin"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-25T00:13:10Z",
+    "pushed_at": "2026-12-25T12:53:38Z",
     "created_at": "2022-06-25T06:08:00Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -1157,7 +1157,7 @@
       "hugo"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-23T11:29:58Z",
+    "pushed_at": "2026-12-26T02:35:35Z",
     "created_at": "2020-06-15T01:28:01Z",
     "archived": false,
     "license": null,
@@ -1557,6 +1557,41 @@
   },
   {
     "org": "GenAI-Security-Project",
+    "repo": "crosswalk",
+    "full_name": "GenAI-Security-Project/crosswalk",
+    "url": "https://github.com/GenAI-Security-Project/crosswalk",
+    "description": null,
+    "language": "JavaScript",
+    "stars": 44,
+    "forks": 29,
+    "open_issues": 38,
+    "topics": [
+      "agentic-ai",
+      "framework",
+      "framework-mapping",
+      "genai",
+      "genaisecurity",
+      "llm",
+      "llm-agents",
+      "llm-evaluation",
+      "llm-security",
+      "llm-tools",
+      "mapping"
+    ],
+    "maturity": "incubator",
+    "pushed_at": "2026-12-26T00:34:34Z",
+    "created_at": "2026-03-31T02:02:55Z",
+    "archived": false,
+    "license": "NOASSERTION",
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 7844,
+    "watchers": 44
+  },
+  {
+    "org": "GenAI-Security-Project",
     "repo": "translations",
     "full_name": "GenAI-Security-Project/translations",
     "url": "https://github.com/GenAI-Security-Project/translations",
@@ -1564,7 +1599,7 @@
     "language": "JavaScript",
     "stars": 3,
     "forks": 5,
-    "open_issues": 29,
+    "open_issues": 28,
     "topics": [
       "incubator"
     ],
@@ -1582,47 +1617,12 @@
   },
   {
     "org": "GenAI-Security-Project",
-    "repo": "crosswalk",
-    "full_name": "GenAI-Security-Project/crosswalk",
-    "url": "https://github.com/GenAI-Security-Project/crosswalk",
-    "description": null,
-    "language": "JavaScript",
-    "stars": 44,
-    "forks": 28,
-    "open_issues": 35,
-    "topics": [
-      "agentic-ai",
-      "framework",
-      "framework-mapping",
-      "genai",
-      "genaisecurity",
-      "llm",
-      "llm-agents",
-      "llm-evaluation",
-      "llm-security",
-      "llm-tools",
-      "mapping"
-    ],
-    "maturity": "incubator",
-    "pushed_at": "2026-12-20T20:34:59Z",
-    "created_at": "2026-03-31T02:02:55Z",
-    "archived": false,
-    "license": "NOASSERTION",
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 7826,
-    "watchers": 44
-  },
-  {
-    "org": "GenAI-Security-Project",
     "repo": "GenAI-LLM-Top10",
     "full_name": "GenAI-Security-Project/GenAI-LLM-Top10",
     "url": "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10",
     "description": "OWASP Top 10 for Large Language Model Applications",
     "language": "JavaScript",
-    "stars": 210,
+    "stars": 212,
     "forks": 61,
     "open_issues": 75,
     "topics": [],
@@ -1636,7 +1636,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 12052,
-    "watchers": 210
+    "watchers": 212
   },
   {
     "org": "owasp-oasis",

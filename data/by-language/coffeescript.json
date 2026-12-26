@@ -6,7 +6,7 @@
     "url": "https://github.com/OWASP/Maturity-Models-UI",
     "description": "UI for the Maturity-Models project",
     "language": "CoffeeScript",
-    "stars": 7,
+    "stars": 6,
     "forks": 4,
     "open_issues": 2,
     "topics": [],
@@ -20,7 +20,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 475,
-    "watchers": 7
+    "watchers": 6
   },
   {
     "org": "OWASP",
@@ -29,7 +29,7 @@
     "url": "https://github.com/OWASP/Maturity-Models-API",
     "description": "Repo to hold the API backend files for the Maturity-Models project",
     "language": "CoffeeScript",
-    "stars": 3,
+    "stars": 2,
     "forks": 4,
     "open_issues": 1,
     "topics": [],
@@ -43,7 +43,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 152,
-    "watchers": 3
+    "watchers": 2
   },
   {
     "org": "OWASP",

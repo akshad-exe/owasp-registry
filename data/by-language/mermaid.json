@@ -6,9 +6,9 @@
     "url": "https://github.com/OWASP/Robotics-Security-Testing-Guide",
     "description": null,
     "language": "Mermaid",
-    "stars": 3,
+    "stars": 4,
     "forks": 3,
-    "open_issues": 2,
+    "open_issues": 5,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-12-20T12:19:39Z",
@@ -20,6 +20,6 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 255,
-    "watchers": 3
+    "watchers": 4
   }
 ]

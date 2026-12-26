@@ -971,7 +971,7 @@
     "url": "https://github.com/OWASP/owasp-esapi-ruby",
     "description": "The Owasp Esapi Ruby is a port for outstanding release quality Owasp Esapi project to the Ruby programming language. The idea is to build a Ruby gem (the standard ruby library archive format) containing the Esapi concepts implemented in Ruby classes so people using Ruby in their Rails application can have security into them.",
     "language": "Ruby",
-    "stars": 4,
+    "stars": 3,
     "forks": 2,
     "open_issues": 0,
     "topics": [],
@@ -985,7 +985,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 445,
-    "watchers": 4
+    "watchers": 3
   },
   {
     "org": "CycloneDX",
@@ -995,8 +995,8 @@
     "description": "A taxonomy of all official CycloneDX property namespaces and names",
     "language": "Ruby",
     "stars": 30,
-    "forks": 58,
-    "open_issues": 38,
+    "forks": 59,
+    "open_issues": 39,
     "topics": [
       "cyclonedx",
       "registry",

@@ -6,7 +6,7 @@
     "url": "https://github.com/OWASP/API-Security",
     "description": "OWASP API Security Project",
     "language": "Dockerfile",
-    "stars": 2438,
+    "stars": 2439,
     "forks": 432,
     "open_issues": 21,
     "topics": [
@@ -26,7 +26,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 48227,
-    "watchers": 2438
+    "watchers": 2439
   },
   {
     "org": "OWASP",
@@ -58,7 +58,7 @@
     "url": "https://github.com/OWASP/sonarqube",
     "description": "OWASP SonarQube Project",
     "language": "Dockerfile",
-    "stars": 111,
+    "stars": 110,
     "forks": 59,
     "open_issues": 8,
     "topics": [],
@@ -72,7 +72,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 53,
-    "watchers": 111
+    "watchers": 110
   },
   {
     "org": "coreruleset",

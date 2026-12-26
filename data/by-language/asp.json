@@ -6,7 +6,7 @@
     "url": "https://github.com/OWASP/DotNet_ANSA",
     "description": ".NET ASP.NET Security Analyser - Consolidation of multiple ASP.NET OWASP tools",
     "language": "ASP",
-    "stars": 15,
+    "stars": 14,
     "forks": 9,
     "open_issues": 1,
     "topics": [],
@@ -20,6 +20,6 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1615,
-    "watchers": 15
+    "watchers": 14
   }
 ]
