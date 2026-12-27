@@ -322,9 +322,9 @@
     "url": "https://github.com/owasp-amass/amass",
     "description": "In-depth attack surface mapping and asset discovery",
     "language": "Go",
-    "stars": 15683,
+    "stars": 15684,
     "forks": 2234,
-    "open_issues": 148,
+    "open_issues": 123,
     "topics": [
       "attack-surfaces",
       "dns",
@@ -341,7 +341,7 @@
       "subdomain"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-26T07:14:34Z",
+    "pushed_at": "2026-12-27T06:16:18Z",
     "created_at": "2018-07-10T16:05:08Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -349,8 +349,8 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 404293,
-    "watchers": 15683
+    "size_kb": 404689,
+    "watchers": 15684
   },
   {
     "org": "owasp-amass",
@@ -371,7 +371,7 @@
       "vulnerability-management"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-26T04:57:59Z",
+    "pushed_at": "2026-12-27T05:50:45Z",
     "created_at": "2023-05-09T13:49:01Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -379,7 +379,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 1840,
+    "size_kb": 1852,
     "watchers": 30
   },
   {
@@ -462,6 +462,34 @@
   },
   {
     "org": "coreruleset",
+    "repo": "project-seaweed",
+    "full_name": "coreruleset/project-seaweed",
+    "url": "https://github.com/coreruleset/project-seaweed",
+    "description": "Testing CVEs against CRS",
+    "language": "Go",
+    "stars": 9,
+    "forks": 2,
+    "open_issues": 3,
+    "topics": [
+      "core-rule-set",
+      "cve-scanning",
+      "owasp",
+      "waf"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-27T01:36:37Z",
+    "created_at": "2022-08-29T17:39:27Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 1257,
+    "watchers": 9
+  },
+  {
+    "org": "coreruleset",
     "repo": "go-ftw",
     "full_name": "coreruleset/go-ftw",
     "url": "https://github.com/coreruleset/go-ftw",
@@ -486,34 +514,6 @@
     "has_projects": true,
     "size_kb": 1734,
     "watchers": 194
-  },
-  {
-    "org": "coreruleset",
-    "repo": "project-seaweed",
-    "full_name": "coreruleset/project-seaweed",
-    "url": "https://github.com/coreruleset/project-seaweed",
-    "description": "Testing CVEs against CRS",
-    "language": "Go",
-    "stars": 9,
-    "forks": 2,
-    "open_issues": 3,
-    "topics": [
-      "core-rule-set",
-      "cve-scanning",
-      "owasp",
-      "waf"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-24T03:05:41Z",
-    "created_at": "2022-08-29T17:39:27Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 1256,
-    "watchers": 9
   },
   {
     "org": "coreruleset",
@@ -782,9 +782,9 @@
     "url": "https://github.com/corazawaf/coraza",
     "description": "OWASP Coraza WAF is a golang modsecurity compatible web application firewall library",
     "language": "Go",
-    "stars": 4145,
-    "forks": 412,
-    "open_issues": 150,
+    "stars": 4149,
+    "forks": 415,
+    "open_issues": 153,
     "topics": [
       "coraza",
       "coraza-waf",
@@ -809,7 +809,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 32685,
-    "watchers": 4145
+    "watchers": 4149
   },
   {
     "org": "corazawaf",

@@ -140,9 +140,9 @@
     "url": "https://github.com/corazawaf/coraza",
     "description": "OWASP Coraza WAF is a golang modsecurity compatible web application firewall library",
     "language": "Go",
-    "stars": 4145,
-    "forks": 412,
-    "open_issues": 150,
+    "stars": 4149,
+    "forks": 415,
+    "open_issues": 153,
     "topics": [
       "coraza",
       "coraza-waf",
@@ -167,7 +167,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 32685,
-    "watchers": 4145
+    "watchers": 4149
   },
   {
     "org": "corazawaf",

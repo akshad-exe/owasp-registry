@@ -11,7 +11,7 @@
     "open_issues": 0,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-26T07:00:18Z",
+    "pushed_at": "2026-12-27T07:55:38Z",
     "created_at": "2026-10-05T15:12:18Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -19,7 +19,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 404702,
+    "size_kb": 404910,
     "watchers": 6
   },
   {
@@ -34,7 +34,7 @@
     "open_issues": 21,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-26T05:16:12Z",
+    "pushed_at": "2026-12-27T05:16:04Z",
     "created_at": "2019-07-01T15:50:57Z",
     "archived": false,
     "license": "CC-BY-SA-4.0",
@@ -42,8 +42,54 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 223148,
+    "size_kb": 223214,
     "watchers": 672
+  },
+  {
+    "org": "OWASP",
+    "repo": "www-project-ai-security-and-privacy-guide",
+    "full_name": "OWASP/www-project-ai-security-and-privacy-guide",
+    "url": "https://github.com/OWASP/www-project-ai-security-and-privacy-guide",
+    "description": "OWASP Foundation Web Respository",
+    "language": "HTML",
+    "stars": 447,
+    "forks": 164,
+    "open_issues": 74,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-26T23:47:05Z",
+    "created_at": "2023-01-25T16:58:18Z",
+    "archived": false,
+    "license": null,
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 94264,
+    "watchers": 447
+  },
+  {
+    "org": "OWASP",
+    "repo": "german-owasp-day",
+    "full_name": "OWASP/german-owasp-day",
+    "url": "https://github.com/OWASP/german-owasp-day",
+    "description": "German OWASP Day conference site & presentation archive",
+    "language": "HTML",
+    "stars": 24,
+    "forks": 19,
+    "open_issues": 5,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-26T14:27:36Z",
+    "created_at": "2017-07-04T12:57:13Z",
+    "archived": false,
+    "license": null,
+    "default_branch": "master",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 344554,
+    "watchers": 24
   },
   {
     "org": "OWASP",
@@ -75,7 +121,7 @@
     "url": "https://github.com/OWASP/wrongsecrets",
     "description": "Vulnerable app with examples showing how to not use secrets",
     "language": "HTML",
-    "stars": 1488,
+    "stars": 1489,
     "forks": 678,
     "open_issues": 18,
     "topics": [
@@ -110,30 +156,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 193249,
-    "watchers": 1488
-  },
-  {
-    "org": "OWASP",
-    "repo": "www-project-ai-security-and-privacy-guide",
-    "full_name": "OWASP/www-project-ai-security-and-privacy-guide",
-    "url": "https://github.com/OWASP/www-project-ai-security-and-privacy-guide",
-    "description": "OWASP Foundation Web Respository",
-    "language": "HTML",
-    "stars": 447,
-    "forks": 164,
-    "open_issues": 87,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-24T15:59:42Z",
-    "created_at": "2023-01-25T16:58:18Z",
-    "archived": false,
-    "license": null,
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 94523,
-    "watchers": 447
+    "watchers": 1489
   },
   {
     "org": "OWASP",
@@ -367,36 +390,13 @@
   },
   {
     "org": "OWASP",
-    "repo": "german-owasp-day",
-    "full_name": "OWASP/german-owasp-day",
-    "url": "https://github.com/OWASP/german-owasp-day",
-    "description": "German OWASP Day conference site & presentation archive",
-    "language": "HTML",
-    "stars": 24,
-    "forks": 19,
-    "open_issues": 5,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-14T21:16:04Z",
-    "created_at": "2017-07-04T12:57:13Z",
-    "archived": false,
-    "license": null,
-    "default_branch": "master",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 341568,
-    "watchers": 24
-  },
-  {
-    "org": "OWASP",
     "repo": "www-project-agentic-skills-top-10",
     "full_name": "OWASP/www-project-agentic-skills-top-10",
     "url": "https://github.com/OWASP/www-project-agentic-skills-top-10",
     "description": "OWASP Foundation web repository",
     "language": "HTML",
-    "stars": 557,
-    "forks": 135,
+    "stars": 560,
+    "forks": 136,
     "open_issues": 65,
     "topics": [],
     "maturity": "flagship",
@@ -409,7 +409,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 56347,
-    "watchers": 557
+    "watchers": 560
   },
   {
     "org": "OWASP",
@@ -553,9 +553,9 @@
     "url": "https://github.com/OWASP/ASVS",
     "description": "Application Security Verification Standard",
     "language": "HTML",
-    "stars": 3927,
+    "stars": 3931,
     "forks": 883,
-    "open_issues": 115,
+    "open_issues": 116,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-12-08T10:49:39Z",
@@ -567,7 +567,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 165168,
-    "watchers": 3927
+    "watchers": 3931
   },
   {
     "org": "OWASP",
@@ -760,8 +760,8 @@
     "url": "https://github.com/OWASP/www-project-web-security-testing-guide",
     "description": "The Web Security Testing Guide (WSTG) Project produces the premier cybersecurity testing resource for web application developers and security professionals.",
     "language": "HTML",
-    "stars": 643,
-    "forks": 256,
+    "stars": 645,
+    "forks": 258,
     "open_issues": 1,
     "topics": [
       "owasp",
@@ -778,7 +778,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 39395,
-    "watchers": 643
+    "watchers": 645
   },
   {
     "org": "OWASP",
@@ -787,7 +787,7 @@
     "url": "https://github.com/OWASP/www-project-kubernetes-top-ten",
     "description": "OWASP Foundation Web Respository",
     "language": "HTML",
-    "stars": 625,
+    "stars": 624,
     "forks": 103,
     "open_issues": 3,
     "topics": [
@@ -805,7 +805,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 87966,
-    "watchers": 625
+    "watchers": 624
   },
   {
     "org": "OWASP",
@@ -1952,8 +1952,8 @@
     "url": "https://github.com/OWASP/Top10",
     "description": "Official OWASP Top 10 Document Repository",
     "language": "HTML",
-    "stars": 6800,
-    "forks": 1206,
+    "stars": 6803,
+    "forks": 1205,
     "open_issues": 86,
     "topics": [],
     "maturity": "flagship",
@@ -1966,7 +1966,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 287357,
-    "watchers": 6800
+    "watchers": 6803
   },
   {
     "org": "OWASP",
@@ -5844,7 +5844,7 @@
     "url": "https://github.com/OWASP/www-project-top-ten",
     "description": "OWASP Foundation Web Respository",
     "language": "HTML",
-    "stars": 1463,
+    "stars": 1464,
     "forks": 280,
     "open_issues": 42,
     "topics": [],
@@ -5858,7 +5858,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1339,
-    "watchers": 1463
+    "watchers": 1464
   },
   {
     "org": "OWASP",
@@ -6466,7 +6466,7 @@
     "description": "OWASP Foundation Web Respository",
     "language": "HTML",
     "stars": 13,
-    "forks": 5,
+    "forks": 6,
     "open_issues": 2,
     "topics": [],
     "maturity": "flagship",
@@ -14109,7 +14109,7 @@
     "url": "https://github.com/OWASP/NodeGoat",
     "description": "The OWASP NodeGoat project provides an environment to learn how OWASP Top 10 security risks apply to web applications developed using Node.js and how to effectively address them.",
     "language": "HTML",
-    "stars": 2095,
+    "stars": 2096,
     "forks": 3373,
     "open_issues": 121,
     "topics": [
@@ -14132,7 +14132,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 9227,
-    "watchers": 2095
+    "watchers": 2096
   },
   {
     "org": "OWASP",
@@ -16133,29 +16133,6 @@
     "has_projects": true,
     "size_kb": 240,
     "watchers": 1
-  },
-  {
-    "org": "OWASP",
-    "repo": "www-chapter-chennai-institute-of-technology",
-    "full_name": "OWASP/www-chapter-chennai-institute-of-technology",
-    "url": "https://github.com/OWASP/www-chapter-chennai-institute-of-technology",
-    "description": "OWASP Foundation Web Respository",
-    "language": "HTML",
-    "stars": 4,
-    "forks": 4,
-    "open_issues": 1,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2023-09-25T18:56:04Z",
-    "created_at": "2023-01-31T16:17:58Z",
-    "archived": false,
-    "license": null,
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 1032,
-    "watchers": 4
   },
   {
     "org": "OWASP",
@@ -23875,7 +23852,7 @@
     "language": "HTML",
     "stars": 31,
     "forks": 176,
-    "open_issues": 70,
+    "open_issues": 72,
     "topics": [
       "aibom",
       "cbom",
@@ -23893,7 +23870,7 @@
       "vex"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-15T10:19:57Z",
+    "pushed_at": "2026-12-26T16:21:46Z",
     "created_at": "2024-12-19T18:42:49Z",
     "archived": false,
     "license": "CC-BY-SA-4.0",
@@ -23901,7 +23878,7 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 971,
+    "size_kb": 776,
     "watchers": 31
   },
   {
@@ -24073,7 +24050,7 @@
       "vulnerability-management"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-26T07:14:36Z",
+    "pushed_at": "2026-12-27T05:54:11Z",
     "created_at": "2024-10-15T00:19:12Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -24081,7 +24058,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 46521,
+    "size_kb": 46299,
     "watchers": 5
   },
   {

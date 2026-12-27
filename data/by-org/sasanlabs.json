@@ -8,7 +8,7 @@
     "language": "Java",
     "stars": 488,
     "forks": 868,
-    "open_issues": 117,
+    "open_issues": 118,
     "topics": [
       "appsec",
       "benchmark",
@@ -30,7 +30,7 @@
       "zaproxy"
     ],
     "maturity": "production",
-    "pushed_at": "2026-12-26T08:00:10Z",
+    "pushed_at": "2026-12-27T07:38:40Z",
     "created_at": "2019-09-07T06:49:05Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -38,7 +38,7 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 168416,
+    "size_kb": 168901,
     "watchers": 488
   },
   {

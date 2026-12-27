@@ -1,14 +1,37 @@
 [
   {
     "org": "GenAI-Security-Project",
+    "repo": "finbot-ctf",
+    "full_name": "GenAI-Security-Project/finbot-ctf",
+    "url": "https://github.com/GenAI-Security-Project/finbot-ctf",
+    "description": null,
+    "language": "Python",
+    "stars": 149,
+    "forks": 122,
+    "open_issues": 548,
+    "topics": [],
+    "maturity": "incubator",
+    "pushed_at": "2026-12-26T15:06:07Z",
+    "created_at": "2025-09-29T22:39:11Z",
+    "archived": false,
+    "license": "NOASSERTION",
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 11700,
+    "watchers": 149
+  },
+  {
+    "org": "GenAI-Security-Project",
     "repo": "crosswalk",
     "full_name": "GenAI-Security-Project/crosswalk",
     "url": "https://github.com/GenAI-Security-Project/crosswalk",
     "description": null,
     "language": "JavaScript",
     "stars": 44,
-    "forks": 29,
-    "open_issues": 38,
+    "forks": 30,
+    "open_issues": 40,
     "topics": [
       "agentic-ai",
       "framework",
@@ -33,29 +56,6 @@
     "has_projects": false,
     "size_kb": 7844,
     "watchers": 44
-  },
-  {
-    "org": "GenAI-Security-Project",
-    "repo": "finbot-ctf",
-    "full_name": "GenAI-Security-Project/finbot-ctf",
-    "url": "https://github.com/GenAI-Security-Project/finbot-ctf",
-    "description": null,
-    "language": "Python",
-    "stars": 149,
-    "forks": 118,
-    "open_issues": 532,
-    "topics": [],
-    "maturity": "incubator",
-    "pushed_at": "2026-12-25T23:28:04Z",
-    "created_at": "2025-09-29T22:39:11Z",
-    "archived": false,
-    "license": "NOASSERTION",
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 11940,
-    "watchers": 149
   },
   {
     "org": "GenAI-Security-Project",
@@ -101,9 +101,9 @@
     "url": "https://github.com/GenAI-Security-Project/agent-control-standard",
     "description": "The open standard for runtime agent control — declarative hooks, policy enforcement, and observability across AI agent frameworks.",
     "language": "Python",
-    "stars": 316,
+    "stars": 317,
     "forks": 109,
-    "open_issues": 310,
+    "open_issues": 311,
     "topics": [
       "agent-safety",
       "ai-agents",
@@ -126,7 +126,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 115457,
-    "watchers": 316
+    "watchers": 317
   },
   {
     "org": "GenAI-Security-Project",
@@ -160,7 +160,7 @@
     "url": "https://github.com/GenAI-Security-Project/GenAI-Red-Team-Lab",
     "description": "Provides a collection of sandboxes, exploitation code, and tutorials that exemplifies GenAI Red Teaming exercises. It aims to help security researchers and developers test, probe, and evaluate the safety and security of GenAI-based applications.",
     "language": "Python",
-    "stars": 94,
+    "stars": 95,
     "forks": 60,
     "open_issues": 15,
     "topics": [],
@@ -174,7 +174,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 7320,
-    "watchers": 94
+    "watchers": 95
   },
   {
     "org": "GenAI-Security-Project",
