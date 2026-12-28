@@ -1,6 +1,39 @@
 [
   {
     "org": "zaproxy",
+    "repo": "zaproxy-website",
+    "full_name": "zaproxy/zaproxy-website",
+    "url": "https://github.com/zaproxy/zaproxy-website",
+    "description": "The source of ZAP website",
+    "language": "HTML",
+    "stars": 83,
+    "forks": 139,
+    "open_issues": 43,
+    "topics": [
+      "appsec",
+      "dast",
+      "hacktoberfest",
+      "opensource",
+      "security",
+      "security-scanner",
+      "webappsec",
+      "website",
+      "zaproxy"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-28T08:19:55Z",
+    "created_at": "2020-01-27T10:06:19Z",
+    "archived": false,
+    "license": "MIT",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 106751,
+    "watchers": 83
+  },
+  {
+    "org": "zaproxy",
     "repo": "cla",
     "full_name": "zaproxy/cla",
     "url": "https://github.com/zaproxy/cla",
@@ -11,7 +44,7 @@
     "open_issues": 0,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-26T11:20:15Z",
+    "pushed_at": "2026-12-28T04:40:07Z",
     "created_at": "2024-01-22T12:25:40Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -19,7 +52,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 273,
+    "size_kb": 282,
     "watchers": 2
   },
   {
@@ -29,9 +62,9 @@
     "url": "https://github.com/zaproxy/zap-extensions",
     "description": "ZAP Add-ons",
     "language": "Java",
-    "stars": 963,
-    "forks": 838,
-    "open_issues": 107,
+    "stars": 964,
+    "forks": 839,
+    "open_issues": 113,
     "topics": [
       "appsec",
       "dast",
@@ -52,7 +85,7 @@
     "has_wiki": true,
     "has_projects": false,
     "size_kb": 1047814,
-    "watchers": 963
+    "watchers": 964
   },
   {
     "org": "zaproxy",
@@ -76,39 +109,6 @@
     "has_projects": false,
     "size_kb": 428237,
     "watchers": 20
-  },
-  {
-    "org": "zaproxy",
-    "repo": "zaproxy-website",
-    "full_name": "zaproxy/zaproxy-website",
-    "url": "https://github.com/zaproxy/zaproxy-website",
-    "description": "The source of ZAP website",
-    "language": "HTML",
-    "stars": 83,
-    "forks": 139,
-    "open_issues": 41,
-    "topics": [
-      "appsec",
-      "dast",
-      "hacktoberfest",
-      "opensource",
-      "security",
-      "security-scanner",
-      "webappsec",
-      "website",
-      "zaproxy"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-23T23:31:36Z",
-    "created_at": "2020-01-27T10:06:19Z",
-    "archived": false,
-    "license": "MIT",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 106751,
-    "watchers": 83
   },
   {
     "org": "zaproxy",
@@ -186,9 +186,9 @@
     "url": "https://github.com/zaproxy/zaproxy",
     "description": "The ZAP by Checkmarx Core project",
     "language": "Java",
-    "stars": 16581,
-    "forks": 2795,
-    "open_issues": 915,
+    "stars": 16588,
+    "forks": 2798,
+    "open_issues": 914,
     "topics": [
       "appsec",
       "dast",
@@ -210,7 +210,7 @@
     "has_wiki": true,
     "has_projects": false,
     "size_kb": 202618,
-    "watchers": 16581
+    "watchers": 16588
   },
   {
     "org": "zaproxy",
@@ -340,7 +340,7 @@
     "url": "https://github.com/zaproxy/action-full-scan",
     "description": "A GitHub Action for running the ZAP Full scan ",
     "language": "JavaScript",
-    "stars": 391,
+    "stars": 392,
     "forks": 75,
     "open_issues": 11,
     "topics": [
@@ -360,7 +360,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 3895,
-    "watchers": 391
+    "watchers": 392
   },
   {
     "org": "zaproxy",

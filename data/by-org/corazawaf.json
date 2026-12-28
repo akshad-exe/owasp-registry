@@ -14,7 +14,7 @@
       "nginx"
     ],
     "maturity": "production",
-    "pushed_at": "2026-12-26T01:57:00Z",
+    "pushed_at": "2026-12-28T03:32:08Z",
     "created_at": "2022-02-16T03:50:27Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -24,6 +24,29 @@
     "has_projects": false,
     "size_kb": 1127,
     "watchers": 88
+  },
+  {
+    "org": "corazawaf",
+    "repo": "coraza-playground",
+    "full_name": "corazawaf/coraza-playground",
+    "url": "https://github.com/corazawaf/coraza-playground",
+    "description": "Playground for coraza engine",
+    "language": "TypeScript",
+    "stars": 3,
+    "forks": 5,
+    "open_issues": 4,
+    "topics": [],
+    "maturity": "production",
+    "pushed_at": "2026-12-28T00:12:49Z",
+    "created_at": "2021-08-25T02:36:26Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 5234,
+    "watchers": 3
   },
   {
     "org": "corazawaf",
@@ -56,29 +79,6 @@
   },
   {
     "org": "corazawaf",
-    "repo": "coraza-playground",
-    "full_name": "corazawaf/coraza-playground",
-    "url": "https://github.com/corazawaf/coraza-playground",
-    "description": "Playground for coraza engine",
-    "language": "TypeScript",
-    "stars": 3,
-    "forks": 5,
-    "open_issues": 4,
-    "topics": [],
-    "maturity": "production",
-    "pushed_at": "2026-12-26T00:34:41Z",
-    "created_at": "2021-08-25T02:36:26Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 5234,
-    "watchers": 3
-  },
-  {
-    "org": "corazawaf",
     "repo": "charts",
     "full_name": "corazawaf/charts",
     "url": "https://github.com/corazawaf/charts",
@@ -107,9 +107,9 @@
     "url": "https://github.com/corazawaf/coraza-caddy",
     "description": "OWASP Coraza middleware for Caddy. It provides Web Application Firewall capabilities",
     "language": "Go",
-    "stars": 721,
+    "stars": 722,
     "forks": 79,
-    "open_issues": 12,
+    "open_issues": 13,
     "topics": [
       "caddy",
       "caddyserver",
@@ -131,7 +131,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 13330,
-    "watchers": 721
+    "watchers": 722
   },
   {
     "org": "corazawaf",
@@ -140,8 +140,8 @@
     "url": "https://github.com/corazawaf/coraza",
     "description": "OWASP Coraza WAF is a golang modsecurity compatible web application firewall library",
     "language": "Go",
-    "stars": 4149,
-    "forks": 415,
+    "stars": 4151,
+    "forks": 416,
     "open_issues": 153,
     "topics": [
       "coraza",
@@ -167,7 +167,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 32685,
-    "watchers": 4149
+    "watchers": 4151
   },
   {
     "org": "corazawaf",
@@ -330,7 +330,7 @@
     "url": "https://github.com/corazawaf/coraza-proxy-wasm",
     "description": "proxy-wasm filter based on Coraza WAF",
     "language": "Go",
-    "stars": 229,
+    "stars": 228,
     "forks": 54,
     "open_issues": 58,
     "topics": [
@@ -352,7 +352,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 15893,
-    "watchers": 229
+    "watchers": 228
   },
   {
     "org": "corazawaf",

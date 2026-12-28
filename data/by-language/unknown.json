@@ -29,9 +29,9 @@
     "url": "https://github.com/OWASP/AISVS",
     "description": "The AI Security Verification Standard (AISVS) focuses on providing developers, architects, and security professionals with a structured checklist to verify the security of AI-driven applications.",
     "language": null,
-    "stars": 677,
-    "forks": 192,
-    "open_issues": 15,
+    "stars": 678,
+    "forks": 193,
+    "open_issues": 20,
     "topics": [
       "aisecurity"
     ],
@@ -45,7 +45,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 30063,
-    "watchers": 677
+    "watchers": 678
   },
   {
     "org": "OWASP",
@@ -55,8 +55,8 @@
     "description": "OWASP AI Gateway Security Top 10: the ten most critical security risks in AI gateways and LLM proxies. Every risk is backed by a publicly disclosed vulnerability in a popular AI gateway.",
     "language": null,
     "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
+    "forks": 1,
+    "open_issues": 2,
     "topics": [
       "ai-gateway",
       "ai-security",
@@ -255,7 +255,7 @@
     "description": "The OWASP Developer Guide",
     "language": null,
     "stars": 2201,
-    "forks": 413,
+    "forks": 412,
     "open_issues": 12,
     "topics": [
       "owasp",
@@ -326,7 +326,7 @@
     "url": "https://github.com/OWASP/OCSD",
     "description": "OWASP Certified Secure-Software Developer",
     "language": null,
-    "stars": 52,
+    "stars": 53,
     "forks": 19,
     "open_issues": 42,
     "topics": [],
@@ -340,7 +340,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 20594,
-    "watchers": 52
+    "watchers": 53
   },
   {
     "org": "OWASP",
@@ -419,8 +419,8 @@
     "description": "OWASP MCP Security Testing Guide",
     "language": null,
     "stars": 75,
-    "forks": 38,
-    "open_issues": 29,
+    "forks": 39,
+    "open_issues": 30,
     "topics": [
       "mcp",
       "mcp-apps",
@@ -974,8 +974,8 @@
     "description": null,
     "language": null,
     "stars": 1,
-    "forks": 3,
-    "open_issues": 2,
+    "forks": 4,
+    "open_issues": 3,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-08-05T12:06:32Z",
@@ -1329,8 +1329,8 @@
     "license": "MIT",
     "default_branch": "main",
     "has_discussions": true,
-    "has_wiki": true,
-    "has_projects": true,
+    "has_wiki": false,
+    "has_projects": false,
     "size_kb": 1,
     "watchers": 2
   },
@@ -4739,7 +4739,7 @@
       "visibility"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-26T19:10:51Z",
+    "pushed_at": "2026-12-28T04:24:45Z",
     "created_at": "2024-02-20T17:20:36Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -4747,7 +4747,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 7963,
+    "size_kb": 7964,
     "watchers": 55
   },
   {
@@ -5784,7 +5784,7 @@
     "open_issues": 0,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-26T11:20:15Z",
+    "pushed_at": "2026-12-28T04:40:07Z",
     "created_at": "2024-01-22T12:25:40Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -5792,7 +5792,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 273,
+    "size_kb": 282,
     "watchers": 2
   },
   {

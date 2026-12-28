@@ -11,7 +11,7 @@
     "open_issues": 2,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-27T03:58:50Z",
+    "pushed_at": "2026-12-28T03:41:35Z",
     "created_at": "2015-04-27T16:26:27Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -19,7 +19,7 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 30056,
+    "size_kb": 30177,
     "watchers": 961
   },
   {
@@ -30,11 +30,11 @@
     "description": "Web and mobile application security training platform",
     "language": "Java",
     "stars": 1476,
-    "forks": 545,
+    "forks": 549,
     "open_issues": 178,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-27T00:43:47Z",
+    "pushed_at": "2026-12-27T23:30:13Z",
     "created_at": "2013-11-09T15:57:16Z",
     "archived": false,
     "license": "GPL-3.0",
@@ -42,7 +42,7 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 201085,
+    "size_kb": 201559,
     "watchers": 1476
   },
   {
@@ -109,9 +109,9 @@
     "url": "https://github.com/OWASP/crAPI",
     "description": "completely ridiculous API (crAPI)",
     "language": "Java",
-    "stars": 1697,
-    "forks": 719,
-    "open_issues": 34,
+    "stars": 1699,
+    "forks": 721,
+    "open_issues": 35,
     "topics": [
       "api",
       "apisecurity",
@@ -128,7 +128,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 9528,
-    "watchers": 1697
+    "watchers": 1699
   },
   {
     "org": "OWASP",
@@ -612,6 +612,44 @@
   },
   {
     "org": "CycloneDX",
+    "repo": "cyclonedx-core-java",
+    "full_name": "CycloneDX/cyclonedx-core-java",
+    "url": "https://github.com/CycloneDX/cyclonedx-core-java",
+    "description": "CycloneDX SBOM Model and Utils for Creating and Validating BOMs",
+    "language": "Java",
+    "stars": 126,
+    "forks": 105,
+    "open_issues": 54,
+    "topics": [
+      "bill-of-materials",
+      "bom",
+      "cyclonedx",
+      "library",
+      "mbom",
+      "obom",
+      "owasp",
+      "package-url",
+      "purl",
+      "saasbom",
+      "sbom",
+      "software-bill-of-materials",
+      "spdx",
+      "vex"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-28T07:38:50Z",
+    "created_at": "2018-05-30T22:50:46Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "master",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 32250,
+    "watchers": 126
+  },
+  {
+    "org": "CycloneDX",
     "repo": "cyclonedx-maven-plugin",
     "full_name": "CycloneDX/cyclonedx-maven-plugin",
     "url": "https://github.com/CycloneDX/cyclonedx-maven-plugin",
@@ -649,44 +687,6 @@
     "has_projects": false,
     "size_kb": 2417,
     "watchers": 392
-  },
-  {
-    "org": "CycloneDX",
-    "repo": "cyclonedx-core-java",
-    "full_name": "CycloneDX/cyclonedx-core-java",
-    "url": "https://github.com/CycloneDX/cyclonedx-core-java",
-    "description": "CycloneDX SBOM Model and Utils for Creating and Validating BOMs",
-    "language": "Java",
-    "stars": 126,
-    "forks": 105,
-    "open_issues": 53,
-    "topics": [
-      "bill-of-materials",
-      "bom",
-      "cyclonedx",
-      "library",
-      "mbom",
-      "obom",
-      "owasp",
-      "package-url",
-      "purl",
-      "saasbom",
-      "sbom",
-      "software-bill-of-materials",
-      "spdx",
-      "vex"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-21T07:37:14Z",
-    "created_at": "2018-05-30T22:50:46Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "master",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 32245,
-    "watchers": 126
   },
   {
     "org": "CycloneDX",
@@ -938,9 +938,9 @@
     "url": "https://github.com/DependencyTrack/dependency-track",
     "description": "Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.",
     "language": "Java",
-    "stars": 4668,
+    "stars": 4673,
     "forks": 918,
-    "open_issues": 951,
+    "open_issues": 954,
     "topics": [
       "appsec",
       "bill-of-materials",
@@ -963,7 +963,7 @@
       "vulnerability-detection"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-23T08:06:50Z",
+    "pushed_at": "2026-12-28T08:12:53Z",
     "created_at": "2013-07-16T19:16:43Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -971,8 +971,8 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 144950,
-    "watchers": 4668
+    "size_kb": 144968,
+    "watchers": 4673
   },
   {
     "org": "DependencyTrack",
@@ -1158,9 +1158,9 @@
     "url": "https://github.com/zaproxy/zap-extensions",
     "description": "ZAP Add-ons",
     "language": "Java",
-    "stars": 963,
-    "forks": 838,
-    "open_issues": 107,
+    "stars": 964,
+    "forks": 839,
+    "open_issues": 113,
     "topics": [
       "appsec",
       "dast",
@@ -1181,7 +1181,7 @@
     "has_wiki": true,
     "has_projects": false,
     "size_kb": 1047814,
-    "watchers": 963
+    "watchers": 964
   },
   {
     "org": "zaproxy",
@@ -1236,9 +1236,9 @@
     "url": "https://github.com/zaproxy/zaproxy",
     "description": "The ZAP by Checkmarx Core project",
     "language": "Java",
-    "stars": 16581,
-    "forks": 2795,
-    "open_issues": 915,
+    "stars": 16588,
+    "forks": 2798,
+    "open_issues": 914,
     "topics": [
       "appsec",
       "dast",
@@ -1260,7 +1260,7 @@
     "has_wiki": true,
     "has_projects": false,
     "size_kb": 202618,
-    "watchers": 16581
+    "watchers": 16588
   },
   {
     "org": "zaproxy",
@@ -1517,9 +1517,9 @@
     "url": "https://github.com/SasanLabs/VulnerableApp",
     "description": "OWASP VulnerableApp Project: Break it. Scan it. Reproduce it. Benchmark against it. Improve it.",
     "language": "Java",
-    "stars": 488,
-    "forks": 868,
-    "open_issues": 118,
+    "stars": 490,
+    "forks": 871,
+    "open_issues": 116,
     "topics": [
       "appsec",
       "benchmark",
@@ -1541,7 +1541,7 @@
       "zaproxy"
     ],
     "maturity": "production",
-    "pushed_at": "2026-12-27T07:38:40Z",
+    "pushed_at": "2026-12-28T09:06:00Z",
     "created_at": "2019-09-07T06:49:05Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -1549,8 +1549,8 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 168901,
-    "watchers": 488
+    "size_kb": 169289,
+    "watchers": 490
   },
   {
     "org": "SasanLabs",

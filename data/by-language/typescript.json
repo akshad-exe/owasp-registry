@@ -7,8 +7,8 @@
     "description": "Encode. Decode. Identify.",
     "language": "TypeScript",
     "stars": 24,
-    "forks": 30,
-    "open_issues": 17,
+    "forks": 33,
+    "open_issues": 25,
     "topics": [
       "ctf",
       "decoding",
@@ -18,7 +18,7 @@
       "security"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-27T07:29:07Z",
+    "pushed_at": "2026-12-27T18:56:19Z",
     "created_at": "2026-10-18T23:52:08Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -26,7 +26,7 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 6428,
+    "size_kb": 5859,
     "watchers": 24
   },
   {
@@ -37,8 +37,8 @@
     "description": "Fast, developer-friendly dependency vulnerability scanner for JavaScript, TypeScript and Python: local lockfile and requirements scanning, OSV matching, direct vs transitive visibility, --fix, SBOMs, and practical remediation guidance.",
     "language": "TypeScript",
     "stars": 847,
-    "forks": 268,
-    "open_issues": 252,
+    "forks": 269,
+    "open_issues": 281,
     "topics": [
       "appsec",
       "cve",
@@ -62,7 +62,7 @@
       "vulnerability-scanner"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-26T19:43:15Z",
+    "pushed_at": "2026-12-27T11:00:10Z",
     "created_at": "2026-03-27T21:27:59Z",
     "archived": false,
     "license": "MIT",
@@ -70,7 +70,7 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 32443,
+    "size_kb": 32469,
     "watchers": 847
   },
   {
@@ -82,7 +82,7 @@
     "language": "TypeScript",
     "stars": 41,
     "forks": 40,
-    "open_issues": 54,
+    "open_issues": 56,
     "topics": [
       "capture-the-flag",
       "ctf",
@@ -111,8 +111,8 @@
     "url": "https://github.com/OWASP/GitHub-Workflow-Updater-Extension",
     "description": "Pin, lock and update your github actions, from within vscode (and forks)",
     "language": "TypeScript",
-    "stars": 5,
-    "forks": 4,
+    "stars": 6,
+    "forks": 5,
     "open_issues": 2,
     "topics": [
       "github-actions",
@@ -132,7 +132,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 234,
-    "watchers": 5
+    "watchers": 6
   },
   {
     "org": "OWASP",
@@ -196,7 +196,7 @@
     "description": "OWASP ThreatAtlas is a collaborative platform for community-driven threat modeling. ",
     "language": "TypeScript",
     "stars": 128,
-    "forks": 36,
+    "forks": 37,
     "open_issues": 4,
     "topics": [],
     "maturity": "flagship",
@@ -641,7 +641,7 @@
       "hacktoberfest"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-26T12:12:40Z",
+    "pushed_at": "2026-12-27T12:14:06Z",
     "created_at": "2021-04-29T16:02:21Z",
     "archived": false,
     "license": "MIT",
@@ -649,7 +649,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 11307,
+    "size_kb": 11309,
     "watchers": 4
   },
   {
@@ -659,9 +659,9 @@
     "url": "https://github.com/juice-shop/multi-juicer",
     "description": "Host and manage multiple Juice Shop instances for security trainings and Capture The Flags",
     "language": "TypeScript",
-    "stars": 336,
-    "forks": 181,
-    "open_issues": 11,
+    "stars": 338,
+    "forks": 182,
+    "open_issues": 12,
     "topics": [
       "capture-the-flag",
       "ctf-platform",
@@ -683,7 +683,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 13709,
-    "watchers": 336
+    "watchers": 338
   },
   {
     "org": "juice-shop",
@@ -692,8 +692,8 @@
     "url": "https://github.com/juice-shop/juice-shop",
     "description": "OWASP Juice Shop: Probably the most modern and sophisticated insecure web application",
     "language": "TypeScript",
-    "stars": 14887,
-    "forks": 21536,
+    "stars": 14900,
+    "forks": 21548,
     "open_issues": 3,
     "topics": [
       "application-security",
@@ -719,7 +719,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 323036,
-    "watchers": 14887
+    "watchers": 14900
   },
   {
     "org": "juice-shop",
@@ -870,7 +870,7 @@
     "open_issues": 4,
     "topics": [],
     "maturity": "production",
-    "pushed_at": "2026-12-26T00:34:41Z",
+    "pushed_at": "2026-12-28T00:12:49Z",
     "created_at": "2021-08-25T02:36:26Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -933,7 +933,7 @@
       "vulnerable-web-application"
     ],
     "maturity": "production",
-    "pushed_at": "2026-12-13T05:15:57Z",
+    "pushed_at": "2026-12-27T23:33:05Z",
     "created_at": "2020-12-28T13:39:53Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -979,7 +979,7 @@
     "open_issues": 19,
     "topics": [],
     "maturity": "incubator",
-    "pushed_at": "2026-12-27T05:07:04Z",
+    "pushed_at": "2026-12-27T23:56:00Z",
     "created_at": "2026-04-29T18:29:37Z",
     "archived": false,
     "license": null,
@@ -987,7 +987,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 3697,
+    "size_kb": 3707,
     "watchers": 5
   },
   {

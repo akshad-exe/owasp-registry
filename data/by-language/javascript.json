@@ -1,14 +1,43 @@
 [
   {
     "org": "OWASP",
+    "repo": "OWASP-CRT",
+    "full_name": "OWASP/OWASP-CRT",
+    "url": "https://github.com/OWASP/OWASP-CRT",
+    "description": "An automated tool to verify contributions and generate verifiable credentials for OWASP community members.",
+    "language": "JavaScript",
+    "stars": 6,
+    "forks": 21,
+    "open_issues": 2,
+    "topics": [
+      "automation",
+      "certificates",
+      "community-recognition",
+      "credentials",
+      "owasp"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-28T08:26:18Z",
+    "created_at": "2026-04-24T18:04:34Z",
+    "archived": false,
+    "license": "MIT",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 8045,
+    "watchers": 6
+  },
+  {
+    "org": "OWASP",
     "repo": "CheatSheetSeries",
     "full_name": "OWASP/CheatSheetSeries",
     "url": "https://github.com/OWASP/CheatSheetSeries",
     "description": "The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.",
     "language": "JavaScript",
-    "stars": 34656,
-    "forks": 4868,
-    "open_issues": 28,
+    "stars": 34672,
+    "forks": 4874,
+    "open_issues": 29,
     "topics": [
       "application-security",
       "appsec",
@@ -19,7 +48,7 @@
       "security"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-27T03:56:00Z",
+    "pushed_at": "2026-12-28T07:45:49Z",
     "created_at": "2018-12-21T14:26:43Z",
     "archived": false,
     "license": "CC-BY-SA-4.0",
@@ -27,37 +56,8 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 3176437,
-    "watchers": 34656
-  },
-  {
-    "org": "OWASP",
-    "repo": "OWASP-CRT",
-    "full_name": "OWASP/OWASP-CRT",
-    "url": "https://github.com/OWASP/OWASP-CRT",
-    "description": "An automated tool to verify contributions and generate verifiable credentials for OWASP community members.",
-    "language": "JavaScript",
-    "stars": 6,
-    "forks": 20,
-    "open_issues": 2,
-    "topics": [
-      "automation",
-      "certificates",
-      "community-recognition",
-      "credentials",
-      "owasp"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-26T16:42:36Z",
-    "created_at": "2026-04-24T18:04:34Z",
-    "archived": false,
-    "license": "MIT",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 8038,
-    "watchers": 6
+    "size_kb": 3179178,
+    "watchers": 34672
   },
   {
     "org": "OWASP",
@@ -66,9 +66,9 @@
     "url": "https://github.com/OWASP/wstg",
     "description": "The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.",
     "language": "JavaScript",
-    "stars": 10768,
-    "forks": 1801,
-    "open_issues": 14,
+    "stars": 10774,
+    "forks": 1804,
+    "open_issues": 8,
     "topics": [
       "application-security",
       "appsec",
@@ -83,7 +83,7 @@
       "security"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-26T15:46:33Z",
+    "pushed_at": "2026-12-27T21:01:24Z",
     "created_at": "2017-05-14T23:20:40Z",
     "archived": false,
     "license": "CC-BY-SA-4.0",
@@ -91,8 +91,8 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 31621,
-    "watchers": 10768
+    "size_kb": 31658,
+    "watchers": 10774
   },
   {
     "org": "OWASP",
@@ -136,7 +136,7 @@
     "language": "JavaScript",
     "stars": 95,
     "forks": 50,
-    "open_issues": 32,
+    "open_issues": 34,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-12-24T17:13:55Z",
@@ -157,8 +157,8 @@
     "url": "https://github.com/OWASP/threat-dragon",
     "description": "An open source threat modeling tool from OWASP",
     "language": "JavaScript",
-    "stars": 1738,
-    "forks": 415,
+    "stars": 1739,
+    "forks": 416,
     "open_issues": 102,
     "topics": [
       "owasp",
@@ -177,7 +177,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 162649,
-    "watchers": 1738
+    "watchers": 1739
   },
   {
     "org": "OWASP",
@@ -301,7 +301,7 @@
     "url": "https://github.com/OWASP/OWASP-Agentic-AI-Goat",
     "description": null,
     "language": "JavaScript",
-    "stars": 21,
+    "stars": 22,
     "forks": 13,
     "open_issues": 11,
     "topics": [],
@@ -315,7 +315,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 75226,
-    "watchers": 21
+    "watchers": 22
   },
   {
     "org": "OWASP",
@@ -506,7 +506,7 @@
     "url": "https://github.com/OWASP/SecureTea-Project",
     "description": "The OWASP SecureTea Project provides a one-stop security solution for various devices (personal computers / servers / IoT devices)",
     "language": "JavaScript",
-    "stars": 304,
+    "stars": 305,
     "forks": 141,
     "open_issues": 16,
     "topics": [
@@ -529,7 +529,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 83213,
-    "watchers": 304
+    "watchers": 305
   },
   {
     "org": "OWASP",
@@ -794,6 +794,42 @@
   },
   {
     "org": "CycloneDX",
+    "repo": "cyclonedx-node-yarn",
+    "full_name": "CycloneDX/cyclonedx-node-yarn",
+    "url": "https://github.com/CycloneDX/cyclonedx-node-yarn",
+    "description": "Create CycloneDX Software Bill of Materials (SBOM) from Node.js Yarn projects.",
+    "language": "JavaScript",
+    "stars": 28,
+    "forks": 11,
+    "open_issues": 39,
+    "topics": [
+      "bill-of-materials",
+      "bom",
+      "cyclonedx",
+      "hacktoberfest",
+      "node",
+      "nodejs",
+      "sbom",
+      "sbom-generator",
+      "sbom-tool",
+      "software-bill-of-materials",
+      "yarn",
+      "yarn-plugin"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-27T22:27:22Z",
+    "created_at": "2022-06-25T06:08:00Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 9394,
+    "watchers": 28
+  },
+  {
+    "org": "CycloneDX",
     "repo": "cyclonedx-node-npm",
     "full_name": "CycloneDX/cyclonedx-node-npm",
     "url": "https://github.com/CycloneDX/cyclonedx-node-npm",
@@ -828,42 +864,6 @@
     "has_projects": false,
     "size_kb": 32112,
     "watchers": 154
-  },
-  {
-    "org": "CycloneDX",
-    "repo": "cyclonedx-node-yarn",
-    "full_name": "CycloneDX/cyclonedx-node-yarn",
-    "url": "https://github.com/CycloneDX/cyclonedx-node-yarn",
-    "description": "Create CycloneDX Software Bill of Materials (SBOM) from Node.js Yarn projects.",
-    "language": "JavaScript",
-    "stars": 28,
-    "forks": 11,
-    "open_issues": 39,
-    "topics": [
-      "bill-of-materials",
-      "bom",
-      "cyclonedx",
-      "hacktoberfest",
-      "node",
-      "nodejs",
-      "sbom",
-      "sbom-generator",
-      "sbom-tool",
-      "software-bill-of-materials",
-      "yarn",
-      "yarn-plugin"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-26T15:36:45Z",
-    "created_at": "2022-06-25T06:08:00Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 9393,
-    "watchers": 28
   },
   {
     "org": "CycloneDX",
@@ -1179,6 +1179,33 @@
   },
   {
     "org": "coreruleset",
+    "repo": "regexp-assemble-syntax",
+    "full_name": "coreruleset/regexp-assemble-syntax",
+    "url": "https://github.com/coreruleset/regexp-assemble-syntax",
+    "description": "A Visual Studio Code extension for working with RegExp-Assemble files",
+    "language": "JavaScript",
+    "stars": 10,
+    "forks": 2,
+    "open_issues": 1,
+    "topics": [
+      "coreruleset",
+      "syntax-highlighting",
+      "vscode-extension"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-28T03:14:09Z",
+    "created_at": "2022-11-03T10:40:19Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 154,
+    "watchers": 10
+  },
+  {
+    "org": "coreruleset",
     "repo": "documentation",
     "full_name": "coreruleset/documentation",
     "url": "https://github.com/coreruleset/documentation",
@@ -1202,33 +1229,6 @@
     "has_projects": false,
     "size_kb": 1503,
     "watchers": 6
-  },
-  {
-    "org": "coreruleset",
-    "repo": "regexp-assemble-syntax",
-    "full_name": "coreruleset/regexp-assemble-syntax",
-    "url": "https://github.com/coreruleset/regexp-assemble-syntax",
-    "description": "A Visual Studio Code extension for working with RegExp-Assemble files",
-    "language": "JavaScript",
-    "stars": 10,
-    "forks": 2,
-    "open_issues": 1,
-    "topics": [
-      "coreruleset",
-      "syntax-highlighting",
-      "vscode-extension"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-21T02:10:37Z",
-    "created_at": "2022-11-03T10:40:19Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 154,
-    "watchers": 10
   },
   {
     "org": "owtf",
@@ -1411,7 +1411,7 @@
     "url": "https://github.com/zaproxy/action-full-scan",
     "description": "A GitHub Action for running the ZAP Full scan ",
     "language": "JavaScript",
-    "stars": 391,
+    "stars": 392,
     "forks": 75,
     "open_issues": 11,
     "topics": [
@@ -1431,7 +1431,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 3895,
-    "watchers": 391
+    "watchers": 392
   },
   {
     "org": "zaproxy",
@@ -1657,9 +1657,9 @@
     "url": "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10",
     "description": "OWASP Top 10 for Large Language Model Applications",
     "language": "JavaScript",
-    "stars": 212,
-    "forks": 61,
-    "open_issues": 75,
+    "stars": 213,
+    "forks": 62,
+    "open_issues": 77,
     "topics": [],
     "maturity": "incubator",
     "pushed_at": "2026-08-27T15:24:36Z",
@@ -1671,7 +1671,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 12052,
-    "watchers": 212
+    "watchers": 213
   },
   {
     "org": "owasp-oasis",
