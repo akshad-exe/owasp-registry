@@ -305,8 +305,8 @@
     "url": "https://github.com/OWASP/owasp-summit-2017",
     "description": "Content for OWASP Summit 2017 site",
     "language": "CSS",
-    "stars": 129,
-    "forks": 214,
+    "stars": 130,
+    "forks": 213,
     "open_issues": 16,
     "topics": [],
     "maturity": "flagship",
@@ -319,7 +319,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 54866,
-    "watchers": 129
+    "watchers": 130
   },
   {
     "org": "OWASP",

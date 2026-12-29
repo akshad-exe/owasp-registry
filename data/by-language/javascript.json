@@ -17,7 +17,7 @@
       "owasp"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-28T08:26:18Z",
+    "pushed_at": "2026-12-29T08:13:52Z",
     "created_at": "2026-04-24T18:04:34Z",
     "archived": false,
     "license": "MIT",
@@ -25,39 +25,8 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 8045,
+    "size_kb": 8050,
     "watchers": 6
-  },
-  {
-    "org": "OWASP",
-    "repo": "CheatSheetSeries",
-    "full_name": "OWASP/CheatSheetSeries",
-    "url": "https://github.com/OWASP/CheatSheetSeries",
-    "description": "The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.",
-    "language": "JavaScript",
-    "stars": 34672,
-    "forks": 4874,
-    "open_issues": 29,
-    "topics": [
-      "application-security",
-      "appsec",
-      "best-practices",
-      "cheatsheets",
-      "code",
-      "owasp",
-      "security"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-28T07:45:49Z",
-    "created_at": "2018-12-21T14:26:43Z",
-    "archived": false,
-    "license": "CC-BY-SA-4.0",
-    "default_branch": "master",
-    "has_discussions": true,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 3179178,
-    "watchers": 34672
   },
   {
     "org": "OWASP",
@@ -66,9 +35,9 @@
     "url": "https://github.com/OWASP/wstg",
     "description": "The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.",
     "language": "JavaScript",
-    "stars": 10774,
-    "forks": 1804,
-    "open_issues": 8,
+    "stars": 10779,
+    "forks": 1809,
+    "open_issues": 17,
     "topics": [
       "application-security",
       "appsec",
@@ -83,7 +52,7 @@
       "security"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-27T21:01:24Z",
+    "pushed_at": "2026-12-28T22:49:05Z",
     "created_at": "2017-05-14T23:20:40Z",
     "archived": false,
     "license": "CC-BY-SA-4.0",
@@ -91,8 +60,8 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 31658,
-    "watchers": 10774
+    "size_kb": 31542,
+    "watchers": 10779
   },
   {
     "org": "OWASP",
@@ -116,7 +85,7 @@
       "training-materials"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-25T06:13:48Z",
+    "pushed_at": "2026-12-28T20:41:32Z",
     "created_at": "2022-09-04T05:22:54Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -124,8 +93,39 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 38524,
+    "size_kb": 35901,
     "watchers": 59
+  },
+  {
+    "org": "OWASP",
+    "repo": "CheatSheetSeries",
+    "full_name": "OWASP/CheatSheetSeries",
+    "url": "https://github.com/OWASP/CheatSheetSeries",
+    "description": "The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.",
+    "language": "JavaScript",
+    "stars": 34690,
+    "forks": 4879,
+    "open_issues": 41,
+    "topics": [
+      "application-security",
+      "appsec",
+      "best-practices",
+      "cheatsheets",
+      "code",
+      "owasp",
+      "security"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-28T18:14:02Z",
+    "created_at": "2018-12-21T14:26:43Z",
+    "archived": false,
+    "license": "CC-BY-SA-4.0",
+    "default_branch": "master",
+    "has_discussions": true,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 3164245,
+    "watchers": 34690
   },
   {
     "org": "OWASP",
@@ -136,7 +136,7 @@
     "language": "JavaScript",
     "stars": 95,
     "forks": 50,
-    "open_issues": 34,
+    "open_issues": 41,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-12-24T17:13:55Z",
@@ -157,9 +157,9 @@
     "url": "https://github.com/OWASP/threat-dragon",
     "description": "An open source threat modeling tool from OWASP",
     "language": "JavaScript",
-    "stars": 1739,
+    "stars": 1740,
     "forks": 416,
-    "open_issues": 102,
+    "open_issues": 101,
     "topics": [
       "owasp",
       "owasp-threat-dragon",
@@ -177,7 +177,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 162649,
-    "watchers": 1739
+    "watchers": 1740
   },
   {
     "org": "OWASP",
@@ -461,7 +461,7 @@
     "description": "OWASP Foundation Web Respository",
     "language": "JavaScript",
     "stars": 2,
-    "forks": 3,
+    "forks": 4,
     "open_issues": 14,
     "topics": [],
     "maturity": "flagship",
@@ -507,7 +507,7 @@
     "description": "The OWASP SecureTea Project provides a one-stop security solution for various devices (personal computers / servers / IoT devices)",
     "language": "JavaScript",
     "stars": 305,
-    "forks": 141,
+    "forks": 140,
     "open_issues": 16,
     "topics": [
       "antivirus",
@@ -817,7 +817,7 @@
       "yarn-plugin"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-27T22:27:22Z",
+    "pushed_at": "2026-12-28T21:44:54Z",
     "created_at": "2022-06-25T06:08:00Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -836,8 +836,8 @@
     "description": "Create CycloneDX Software Bill of Materials (SBOM) from Node.js NPM projects. ",
     "language": "JavaScript",
     "stars": 154,
-    "forks": 32,
-    "open_issues": 29,
+    "forks": 33,
+    "open_issues": 30,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -1308,6 +1308,29 @@
   },
   {
     "org": "zaproxy",
+    "repo": "zap-api-nodejs",
+    "full_name": "zaproxy/zap-api-nodejs",
+    "url": "https://github.com/zaproxy/zap-api-nodejs",
+    "description": null,
+    "language": "JavaScript",
+    "stars": 60,
+    "forks": 18,
+    "open_issues": 6,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-28T10:31:57Z",
+    "created_at": "2016-05-23T13:13:46Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 1005,
+    "watchers": 60
+  },
+  {
+    "org": "zaproxy",
     "repo": "crawlground",
     "full_name": "zaproxy/crawlground",
     "url": "https://github.com/zaproxy/crawlground",
@@ -1328,29 +1351,6 @@
     "has_projects": false,
     "size_kb": 250,
     "watchers": 7
-  },
-  {
-    "org": "zaproxy",
-    "repo": "zap-api-nodejs",
-    "full_name": "zaproxy/zap-api-nodejs",
-    "url": "https://github.com/zaproxy/zap-api-nodejs",
-    "description": null,
-    "language": "JavaScript",
-    "stars": 60,
-    "forks": 18,
-    "open_issues": 5,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-21T10:32:01Z",
-    "created_at": "2016-05-23T13:13:46Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 974,
-    "watchers": 60
   },
   {
     "org": "zaproxy",
@@ -1597,9 +1597,9 @@
     "url": "https://github.com/GenAI-Security-Project/crosswalk",
     "description": null,
     "language": "JavaScript",
-    "stars": 44,
-    "forks": 30,
-    "open_issues": 40,
+    "stars": 45,
+    "forks": 32,
+    "open_issues": 43,
     "topics": [
       "agentic-ai",
       "framework",
@@ -1623,7 +1623,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 7844,
-    "watchers": 44
+    "watchers": 45
   },
   {
     "org": "GenAI-Security-Project",
@@ -1657,8 +1657,8 @@
     "url": "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10",
     "description": "OWASP Top 10 for Large Language Model Applications",
     "language": "JavaScript",
-    "stars": 213,
-    "forks": 62,
+    "stars": 215,
+    "forks": 63,
     "open_issues": 77,
     "topics": [],
     "maturity": "incubator",
@@ -1671,7 +1671,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 12052,
-    "watchers": 213
+    "watchers": 215
   },
   {
     "org": "owasp-oasis",

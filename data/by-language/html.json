@@ -6,12 +6,12 @@
     "url": "https://github.com/OWASP/BLT",
     "description": "Read-only mirror of https://git.owaspblt.org/BLT. Issues and pull requests go there.",
     "language": "HTML",
-    "stars": 6,
-    "forks": 10,
+    "stars": 7,
+    "forks": 11,
     "open_issues": 0,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-28T07:20:21Z",
+    "pushed_at": "2026-12-29T06:19:41Z",
     "created_at": "2026-10-05T15:12:18Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -19,8 +19,8 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 404818,
-    "watchers": 6
+    "size_kb": 404916,
+    "watchers": 7
   },
   {
     "org": "OWASP",
@@ -30,11 +30,11 @@
     "description": "OWASP Foundation main site repository",
     "language": "HTML",
     "stars": 672,
-    "forks": 323,
+    "forks": 324,
     "open_issues": 21,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-28T05:16:04Z",
+    "pushed_at": "2026-12-29T05:16:08Z",
     "created_at": "2019-07-01T15:50:57Z",
     "archived": false,
     "license": "CC-BY-SA-4.0",
@@ -42,8 +42,35 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 223251,
+    "size_kb": 223317,
     "watchers": 672
+  },
+  {
+    "org": "OWASP",
+    "repo": "www-community",
+    "full_name": "OWASP/www-community",
+    "url": "https://github.com/OWASP/www-community",
+    "description": "OWASP Community Pages are a place where OWASP can accept community contributions for security-related content.",
+    "language": "HTML",
+    "stars": 1444,
+    "forks": 911,
+    "open_issues": 20,
+    "topics": [
+      "appsec",
+      "community-project",
+      "owasp"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-28T18:24:05Z",
+    "created_at": "2019-10-29T17:28:26Z",
+    "archived": false,
+    "license": null,
+    "default_branch": "master",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 226525,
+    "watchers": 1444
   },
   {
     "org": "OWASP",
@@ -52,9 +79,9 @@
     "url": "https://github.com/OWASP/www-project-ai-security-and-privacy-guide",
     "description": "OWASP Foundation Web Respository",
     "language": "HTML",
-    "stars": 448,
-    "forks": 166,
-    "open_issues": 77,
+    "stars": 450,
+    "forks": 167,
+    "open_issues": 78,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-12-27T12:45:30Z",
@@ -66,7 +93,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 94275,
-    "watchers": 448
+    "watchers": 450
   },
   {
     "org": "OWASP",
@@ -122,8 +149,8 @@
     "description": "Vulnerable app with examples showing how to not use secrets",
     "language": "HTML",
     "stars": 1489,
-    "forks": 678,
-    "open_issues": 18,
+    "forks": 679,
+    "open_issues": 19,
     "topics": [
       "agents",
       "ai",
@@ -294,33 +321,6 @@
   },
   {
     "org": "OWASP",
-    "repo": "www-community",
-    "full_name": "OWASP/www-community",
-    "url": "https://github.com/OWASP/www-community",
-    "description": "OWASP Community Pages are a place where OWASP can accept community contributions for security-related content.",
-    "language": "HTML",
-    "stars": 1444,
-    "forks": 910,
-    "open_issues": 21,
-    "topics": [
-      "appsec",
-      "community-project",
-      "owasp"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-22T10:35:30Z",
-    "created_at": "2019-10-29T17:28:26Z",
-    "archived": false,
-    "license": null,
-    "default_branch": "master",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 226516,
-    "watchers": 1444
-  },
-  {
-    "org": "OWASP",
     "repo": "www-chapter-sofia",
     "full_name": "OWASP/www-chapter-sofia",
     "url": "https://github.com/OWASP/www-chapter-sofia",
@@ -395,9 +395,9 @@
     "url": "https://github.com/OWASP/www-project-agentic-skills-top-10",
     "description": "OWASP Foundation web repository",
     "language": "HTML",
-    "stars": 562,
-    "forks": 137,
-    "open_issues": 65,
+    "stars": 564,
+    "forks": 139,
+    "open_issues": 67,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-12-12T20:14:18Z",
@@ -409,7 +409,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 56347,
-    "watchers": 562
+    "watchers": 564
   },
   {
     "org": "OWASP",
@@ -553,9 +553,9 @@
     "url": "https://github.com/OWASP/ASVS",
     "description": "Application Security Verification Standard",
     "language": "HTML",
-    "stars": 3936,
+    "stars": 3941,
     "forks": 885,
-    "open_issues": 116,
+    "open_issues": 117,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-12-08T10:49:39Z",
@@ -567,7 +567,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 165168,
-    "watchers": 3936
+    "watchers": 3941
   },
   {
     "org": "OWASP",
@@ -760,7 +760,7 @@
     "url": "https://github.com/OWASP/www-project-web-security-testing-guide",
     "description": "The Web Security Testing Guide (WSTG) Project produces the premier cybersecurity testing resource for web application developers and security professionals.",
     "language": "HTML",
-    "stars": 646,
+    "stars": 645,
     "forks": 258,
     "open_issues": 1,
     "topics": [
@@ -778,7 +778,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 39395,
-    "watchers": 646
+    "watchers": 645
   },
   {
     "org": "OWASP",
@@ -1952,8 +1952,8 @@
     "url": "https://github.com/OWASP/Top10",
     "description": "Official OWASP Top 10 Document Repository",
     "language": "HTML",
-    "stars": 6808,
-    "forks": 1208,
+    "stars": 6813,
+    "forks": 1209,
     "open_issues": 86,
     "topics": [],
     "maturity": "flagship",
@@ -1966,7 +1966,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 287357,
-    "watchers": 6808
+    "watchers": 6813
   },
   {
     "org": "OWASP",
@@ -12554,7 +12554,7 @@
     "url": "https://github.com/OWASP/www-project-cloud-native-application-security-top-10",
     "description": "OWASP Foundation Web Respository",
     "language": "HTML",
-    "stars": 36,
+    "stars": 37,
     "forks": 22,
     "open_issues": 4,
     "topics": [],
@@ -12568,7 +12568,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 1091,
-    "watchers": 36
+    "watchers": 37
   },
   {
     "org": "OWASP",
@@ -14109,9 +14109,9 @@
     "url": "https://github.com/OWASP/NodeGoat",
     "description": "The OWASP NodeGoat project provides an environment to learn how OWASP Top 10 security risks apply to web applications developed using Node.js and how to effectively address them.",
     "language": "HTML",
-    "stars": 2097,
-    "forks": 3374,
-    "open_issues": 121,
+    "stars": 2096,
+    "forks": 3379,
+    "open_issues": 122,
     "topics": [
       "docker",
       "heroku",
@@ -14132,7 +14132,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 9227,
-    "watchers": 2097
+    "watchers": 2096
   },
   {
     "org": "OWASP",
@@ -16441,7 +16441,7 @@
     "description": "OWASP Zed Attack Proxy project landing page.",
     "language": "HTML",
     "stars": 124,
-    "forks": 64,
+    "forks": 63,
     "open_issues": 0,
     "topics": [
       "appsec",
@@ -23851,8 +23851,8 @@
     "description": "Data and schema powering the worlds largest collection of SBOM/xBOM products, projects, and services",
     "language": "HTML",
     "stars": 31,
-    "forks": 178,
-    "open_issues": 76,
+    "forks": 180,
+    "open_issues": 78,
     "topics": [
       "aibom",
       "cbom",
@@ -23955,7 +23955,7 @@
     "description": "Public website cyclonedx.org",
     "language": "HTML",
     "stars": 13,
-    "forks": 81,
+    "forks": 80,
     "open_issues": 17,
     "topics": [
       "cyclonedx",
@@ -24050,7 +24050,7 @@
       "vulnerability-management"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-28T05:33:25Z",
+    "pushed_at": "2026-12-29T07:14:56Z",
     "created_at": "2024-10-15T00:19:12Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -24058,7 +24058,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 46332,
+    "size_kb": 46363,
     "watchers": 5
   },
   {
@@ -24078,7 +24078,7 @@
       "website"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-26T03:59:22Z",
+    "pushed_at": "2026-12-29T00:53:32Z",
     "created_at": "2024-02-19T23:55:46Z",
     "archived": false,
     "license": null,
@@ -24172,6 +24172,29 @@
   },
   {
     "org": "zaproxy",
+    "repo": "zaproxy.github.io",
+    "full_name": "zaproxy/zaproxy.github.io",
+    "url": "https://github.com/zaproxy/zaproxy.github.io",
+    "description": "ZAP Website",
+    "language": "HTML",
+    "stars": 20,
+    "forks": 12,
+    "open_issues": 0,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-28T18:42:26Z",
+    "created_at": "2015-12-16T16:43:52Z",
+    "archived": false,
+    "license": null,
+    "default_branch": "master",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 428688,
+    "watchers": 20
+  },
+  {
+    "org": "zaproxy",
     "repo": "zaproxy-website",
     "full_name": "zaproxy/zaproxy-website",
     "url": "https://github.com/zaproxy/zaproxy-website",
@@ -24192,7 +24215,7 @@
       "zaproxy"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-28T08:19:55Z",
+    "pushed_at": "2026-12-28T18:16:44Z",
     "created_at": "2020-01-27T10:06:19Z",
     "archived": false,
     "license": "MIT",
@@ -24200,31 +24223,8 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 106751,
+    "size_kb": 107073,
     "watchers": 83
-  },
-  {
-    "org": "zaproxy",
-    "repo": "zaproxy.github.io",
-    "full_name": "zaproxy/zaproxy.github.io",
-    "url": "https://github.com/zaproxy/zaproxy.github.io",
-    "description": "ZAP Website",
-    "language": "HTML",
-    "stars": 20,
-    "forks": 12,
-    "open_issues": 0,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-24T00:00:45Z",
-    "created_at": "2015-12-16T16:43:52Z",
-    "archived": false,
-    "license": null,
-    "default_branch": "master",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 428237,
-    "watchers": 20
   },
   {
     "org": "zaproxy",

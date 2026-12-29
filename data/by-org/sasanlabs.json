@@ -6,9 +6,9 @@
     "url": "https://github.com/SasanLabs/VulnerableApp",
     "description": "OWASP VulnerableApp Project: Break it. Scan it. Reproduce it. Benchmark against it. Improve it.",
     "language": "Java",
-    "stars": 490,
+    "stars": 493,
     "forks": 871,
-    "open_issues": 116,
+    "open_issues": 119,
     "topics": [
       "appsec",
       "benchmark",
@@ -30,7 +30,7 @@
       "zaproxy"
     ],
     "maturity": "production",
-    "pushed_at": "2026-12-28T09:06:00Z",
+    "pushed_at": "2026-12-29T07:47:38Z",
     "created_at": "2019-09-07T06:49:05Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -38,8 +38,8 @@
     "has_discussions": true,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 169289,
-    "watchers": 490
+    "size_kb": 169408,
+    "watchers": 493
   },
   {
     "org": "SasanLabs",
@@ -49,8 +49,8 @@
     "description": "Vulnerable Application written in PHP",
     "language": "PHP",
     "stars": 11,
-    "forks": 37,
-    "open_issues": 20,
+    "forks": 38,
+    "open_issues": 21,
     "topics": [
       "apache",
       "appsec",
@@ -81,9 +81,9 @@
     "url": "https://github.com/SasanLabs/VulnerableApp-facade",
     "description": "VulnerableApp-facade is probably most modern lightweight distributed farm of Vulnerable Applications built for handling wide range of vulnerabilities across tech stacks.",
     "language": "TypeScript",
-    "stars": 59,
-    "forks": 63,
-    "open_issues": 18,
+    "stars": 61,
+    "forks": 64,
+    "open_issues": 19,
     "topics": [
       "distributed-vulnerable-application",
       "docker",
@@ -112,7 +112,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 6796,
-    "watchers": 59
+    "watchers": 61
   },
   {
     "org": "SasanLabs",
@@ -121,9 +121,9 @@
     "url": "https://github.com/SasanLabs/LLMForge",
     "description": "LLMForge is probably the most modern AI vulnerability lab for OWASP VulnerableApp — real-LLM-backed labs for prompt injection, LLM-orchestrated BOLA, and RAG attacks.",
     "language": "Python",
-    "stars": 21,
-    "forks": 9,
-    "open_issues": 12,
+    "stars": 22,
+    "forks": 10,
+    "open_issues": 13,
     "topics": [
       "ai",
       "llm",
@@ -150,7 +150,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 422,
-    "watchers": 21
+    "watchers": 22
   },
   {
     "org": "SasanLabs",

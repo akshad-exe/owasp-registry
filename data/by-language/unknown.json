@@ -29,9 +29,9 @@
     "url": "https://github.com/OWASP/AISVS",
     "description": "The AI Security Verification Standard (AISVS) focuses on providing developers, architects, and security professionals with a structured checklist to verify the security of AI-driven applications.",
     "language": null,
-    "stars": 678,
-    "forks": 193,
-    "open_issues": 20,
+    "stars": 679,
+    "forks": 196,
+    "open_issues": 24,
     "topics": [
       "aisecurity"
     ],
@@ -45,7 +45,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 30063,
-    "watchers": 678
+    "watchers": 679
   },
   {
     "org": "OWASP",
@@ -54,9 +54,9 @@
     "url": "https://github.com/OWASP/AI-Gateway-Security-Top-10",
     "description": "OWASP AI Gateway Security Top 10: the ten most critical security risks in AI gateways and LLM proxies. Every risk is backed by a publicly disclosed vulnerability in a popular AI gateway.",
     "language": null,
-    "stars": 0,
-    "forks": 1,
-    "open_issues": 2,
+    "stars": 2,
+    "forks": 2,
+    "open_issues": 6,
     "topics": [
       "ai-gateway",
       "ai-security",
@@ -81,7 +81,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 702,
-    "watchers": 0
+    "watchers": 2
   },
   {
     "org": "OWASP",
@@ -255,7 +255,7 @@
     "description": "The OWASP Developer Guide",
     "language": null,
     "stars": 2201,
-    "forks": 412,
+    "forks": 411,
     "open_issues": 12,
     "topics": [
       "owasp",
@@ -420,7 +420,7 @@
     "language": null,
     "stars": 75,
     "forks": 39,
-    "open_issues": 30,
+    "open_issues": 31,
     "topics": [
       "mcp",
       "mcp-apps",
@@ -549,7 +549,7 @@
     "url": "https://github.com/OWASP/www-project-llm-verification-standard",
     "description": "OWASP LLM Security Verification Standard",
     "language": null,
-    "stars": 59,
+    "stars": 60,
     "forks": 17,
     "open_issues": 1,
     "topics": [
@@ -568,7 +568,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 607,
-    "watchers": 59
+    "watchers": 60
   },
   {
     "org": "OWASP",
@@ -2259,7 +2259,7 @@
     "description": "Women in AppSec Respository",
     "language": null,
     "stars": 2,
-    "forks": 3,
+    "forks": 2,
     "open_issues": 2,
     "topics": [],
     "maturity": "flagship",
@@ -4739,7 +4739,7 @@
       "visibility"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-28T04:24:45Z",
+    "pushed_at": "2026-12-29T07:45:50Z",
     "created_at": "2024-02-20T17:20:36Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -4747,7 +4747,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 7964,
+    "size_kb": 7996,
     "watchers": 55
   },
   {
@@ -6221,8 +6221,8 @@
     "description": "Artwork for all official Noir swag",
     "language": null,
     "stars": 4,
-    "forks": 2,
-    "open_issues": 0,
+    "forks": 3,
+    "open_issues": 1,
     "topics": [],
     "maturity": "incubator",
     "pushed_at": "2026-12-10T01:21:37Z",

@@ -6,9 +6,9 @@
     "url": "https://github.com/DefectDojo/django-DefectDojo",
     "description": "Open-Source Unified Vulnerability Management, DevSecOps & ASPM",
     "language": "Python",
-    "stars": 5449,
-    "forks": 2106,
-    "open_issues": 274,
+    "stars": 5452,
+    "forks": 2114,
+    "open_issues": 289,
     "topics": [
       "analytics",
       "appsec",
@@ -27,7 +27,7 @@
       "vulnerability-management"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-28T07:21:08Z",
+    "pushed_at": "2026-12-29T06:39:05Z",
     "created_at": "2015-02-19T17:53:47Z",
     "archived": false,
     "license": "BSD-3-Clause",
@@ -35,8 +35,8 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 1098388,
-    "watchers": 5449
+    "size_kb": 1101110,
+    "watchers": 5452
   },
   {
     "org": "DefectDojo",
@@ -45,7 +45,7 @@
     "url": "https://github.com/DefectDojo/defectdojo-mcp",
     "description": "Official MCP server for DefectDojo open source: connect Claude, Cursor and other AI agents to your findings through the DefectDojo API",
     "language": "Python",
-    "stars": 7,
+    "stars": 8,
     "forks": 0,
     "open_issues": 4,
     "topics": [],
@@ -59,7 +59,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 523,
-    "watchers": 7
+    "watchers": 8
   },
   {
     "org": "DefectDojo",

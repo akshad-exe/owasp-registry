@@ -1,6 +1,35 @@
 [
   {
     "org": "owasp-modsecurity",
+    "repo": "ModSecurity",
+    "full_name": "owasp-modsecurity/ModSecurity",
+    "url": "https://github.com/owasp-modsecurity/ModSecurity",
+    "description": "ModSecurity is an open source, cross platform web application firewall (WAF) engine for Apache, IIS and Nginx. It has a robust event-based programming language which provides protection from a range of attacks against web applications and allows for HTTP traffic monitoring, logging and real-time analysis.",
+    "language": "C++",
+    "stars": 9933,
+    "forks": 1776,
+    "open_issues": 362,
+    "topics": [
+      "apache",
+      "apache2",
+      "modsecurity",
+      "nginx",
+      "waf"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-28T16:26:18Z",
+    "created_at": "2011-02-02T14:57:01Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "v3/master",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 81339,
+    "watchers": 9933
+  },
+  {
+    "org": "owasp-modsecurity",
     "repo": "website",
     "full_name": "owasp-modsecurity/website",
     "url": "https://github.com/owasp-modsecurity/website",
@@ -29,9 +58,9 @@
     "url": "https://github.com/owasp-modsecurity/ModSecurity-nginx",
     "description": "ModSecurity v3 Nginx Connector",
     "language": "Perl",
-    "stars": 1871,
+    "stars": 1870,
     "forks": 313,
-    "open_issues": 83,
+    "open_issues": 82,
     "topics": [
       "libmodsecurity",
       "modsecurity",
@@ -50,36 +79,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 2008,
-    "watchers": 1871
-  },
-  {
-    "org": "owasp-modsecurity",
-    "repo": "ModSecurity",
-    "full_name": "owasp-modsecurity/ModSecurity",
-    "url": "https://github.com/owasp-modsecurity/ModSecurity",
-    "description": "ModSecurity is an open source, cross platform web application firewall (WAF) engine for Apache, IIS and Nginx. It has a robust event-based programming language which provides protection from a range of attacks against web applications and allows for HTTP traffic monitoring, logging and real-time analysis.",
-    "language": "C++",
-    "stars": 9930,
-    "forks": 1776,
-    "open_issues": 362,
-    "topics": [
-      "apache",
-      "apache2",
-      "modsecurity",
-      "nginx",
-      "waf"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-21T21:06:30Z",
-    "created_at": "2011-02-02T14:57:01Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "v3/master",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 81028,
-    "watchers": 9930
+    "watchers": 1870
   },
   {
     "org": "owasp-modsecurity",
