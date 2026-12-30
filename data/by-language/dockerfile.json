@@ -35,7 +35,7 @@
     "url": "https://github.com/OWASP/Docker-Security",
     "description": "Getting a handle on container security",
     "language": "Dockerfile",
-    "stars": 696,
+    "stars": 695,
     "forks": 135,
     "open_issues": 17,
     "topics": [],
@@ -49,7 +49,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 5682,
-    "watchers": 696
+    "watchers": 695
   },
   {
     "org": "OWASP",

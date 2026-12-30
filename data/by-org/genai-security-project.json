@@ -29,8 +29,8 @@
     "url": "https://github.com/GenAI-Security-Project/agent-control-standard",
     "description": "The open standard for runtime agent control — declarative hooks, policy enforcement, and observability across AI agent frameworks.",
     "language": "Python",
-    "stars": 322,
-    "forks": 110,
+    "stars": 323,
+    "forks": 112,
     "open_issues": 313,
     "topics": [
       "agent-safety",
@@ -54,7 +54,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 115160,
-    "watchers": 322
+    "watchers": 323
   },
   {
     "org": "GenAI-Security-Project",
@@ -63,9 +63,9 @@
     "url": "https://github.com/GenAI-Security-Project/GenAI-Data-Security-Initiative",
     "description": "OWASP GenAI Data Security Initiative — taxonomies, crosswalks, datasets, and tooling for securing data in generative AI systems",
     "language": "Python",
-    "stars": 35,
-    "forks": 30,
-    "open_issues": 20,
+    "stars": 36,
+    "forks": 31,
+    "open_issues": 21,
     "topics": [
       "agentic-ai",
       "ai-security",
@@ -91,7 +91,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 14494,
-    "watchers": 35
+    "watchers": 36
   },
   {
     "org": "GenAI-Security-Project",
@@ -100,9 +100,9 @@
     "url": "https://github.com/GenAI-Security-Project/finbot-ctf",
     "description": null,
     "language": "Python",
-    "stars": 151,
-    "forks": 129,
-    "open_issues": 552,
+    "stars": 152,
+    "forks": 131,
+    "open_issues": 560,
     "topics": [],
     "maturity": "incubator",
     "pushed_at": "2026-12-28T01:04:24Z",
@@ -114,7 +114,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 11706,
-    "watchers": 151
+    "watchers": 152
   },
   {
     "org": "GenAI-Security-Project",
@@ -321,9 +321,9 @@
     "url": "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10",
     "description": "OWASP Top 10 for Large Language Model Applications",
     "language": "JavaScript",
-    "stars": 215,
-    "forks": 63,
-    "open_issues": 77,
+    "stars": 217,
+    "forks": 64,
+    "open_issues": 80,
     "topics": [],
     "maturity": "incubator",
     "pushed_at": "2026-08-27T15:24:36Z",
@@ -335,7 +335,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 12052,
-    "watchers": 215
+    "watchers": 217
   },
   {
     "org": "GenAI-Security-Project",

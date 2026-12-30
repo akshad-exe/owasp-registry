@@ -6,9 +6,9 @@
     "url": "https://github.com/DependencyTrack/dependency-track",
     "description": "Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.",
     "language": "Java",
-    "stars": 4676,
-    "forks": 920,
-    "open_issues": 957,
+    "stars": 4680,
+    "forks": 923,
+    "open_issues": 960,
     "topics": [
       "appsec",
       "bill-of-materials",
@@ -40,7 +40,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 144968,
-    "watchers": 4676
+    "watchers": 4680
   },
   {
     "org": "DependencyTrack",
@@ -50,8 +50,8 @@
     "description": "Frontend UI for Dependency-Track",
     "language": "Vue",
     "stars": 192,
-    "forks": 291,
-    "open_issues": 222,
+    "forks": 294,
+    "open_issues": 223,
     "topics": [
       "front-end",
       "vue",
@@ -77,8 +77,8 @@
     "description": "Documentation of OWASP Dependency-Track",
     "language": "Python",
     "stars": 1,
-    "forks": 28,
-    "open_issues": 20,
+    "forks": 29,
+    "open_issues": 21,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-12-25T16:33:00Z",

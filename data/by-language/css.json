@@ -512,7 +512,7 @@
     "url": "https://github.com/CycloneDX/guides",
     "description": null,
     "language": "CSS",
-    "stars": 10,
+    "stars": 11,
     "forks": 14,
     "open_issues": 45,
     "topics": [],
@@ -526,7 +526,7 @@
     "has_wiki": false,
     "has_projects": false,
     "size_kb": 130755,
-    "watchers": 10
+    "watchers": 11
   },
   {
     "org": "juice-shop",

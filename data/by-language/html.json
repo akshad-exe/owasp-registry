@@ -11,7 +11,7 @@
     "open_issues": 0,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-29T06:19:41Z",
+    "pushed_at": "2026-12-30T08:30:57Z",
     "created_at": "2026-10-05T15:12:18Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -19,7 +19,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 404916,
+    "size_kb": 405059,
     "watchers": 7
   },
   {
@@ -29,12 +29,12 @@
     "url": "https://github.com/OWASP/owasp.github.io",
     "description": "OWASP Foundation main site repository",
     "language": "HTML",
-    "stars": 672,
+    "stars": 671,
     "forks": 324,
     "open_issues": 21,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-29T05:16:08Z",
+    "pushed_at": "2026-12-30T05:16:35Z",
     "created_at": "2019-07-01T15:50:57Z",
     "archived": false,
     "license": "CC-BY-SA-4.0",
@@ -42,8 +42,8 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 223317,
-    "watchers": 672
+    "size_kb": 223398,
+    "watchers": 671
   },
   {
     "org": "OWASP",
@@ -80,8 +80,8 @@
     "description": "OWASP Foundation Web Respository",
     "language": "HTML",
     "stars": 450,
-    "forks": 167,
-    "open_issues": 78,
+    "forks": 169,
+    "open_issues": 80,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-12-27T12:45:30Z",
@@ -184,48 +184,6 @@
     "has_projects": true,
     "size_kb": 193249,
     "watchers": 1489
-  },
-  {
-    "org": "OWASP",
-    "repo": "www-project-spvs",
-    "full_name": "OWASP/www-project-spvs",
-    "url": "https://github.com/OWASP/www-project-spvs",
-    "description": "The Secure Pipeline Verification Standard (SPVS) is a comprehensive, security-focused framework designed to assess, enhance, and standardize the security maturity of software delivery pipelines across the full lifecycle: Plan, Develop, Integrate, Release, and Operate.",
-    "language": "HTML",
-    "stars": 89,
-    "forks": 19,
-    "open_issues": 17,
-    "topics": [
-      "ai-pipeline-security",
-      "ai-security",
-      "application-security",
-      "ci-cd",
-      "cicd-security",
-      "compliance",
-      "devsecops",
-      "owasp",
-      "owasp-spvs",
-      "pipeline-security",
-      "product-security",
-      "sdlc",
-      "secure-sdlc",
-      "security-controls",
-      "security-standard",
-      "software-supply-chain",
-      "spvs",
-      "verification-standard"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-24T15:14:01Z",
-    "created_at": "2024-08-03T21:50:44Z",
-    "archived": false,
-    "license": "CC-BY-SA-4.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 19244,
-    "watchers": 89
   },
   {
     "org": "OWASP",
@@ -395,9 +353,9 @@
     "url": "https://github.com/OWASP/www-project-agentic-skills-top-10",
     "description": "OWASP Foundation web repository",
     "language": "HTML",
-    "stars": 564,
-    "forks": 139,
-    "open_issues": 67,
+    "stars": 567,
+    "forks": 140,
+    "open_issues": 68,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-12-12T20:14:18Z",
@@ -409,7 +367,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 56347,
-    "watchers": 564
+    "watchers": 567
   },
   {
     "org": "OWASP",
@@ -528,7 +486,7 @@
     "url": "https://github.com/OWASP/www-project-juice-shop",
     "description": "OWASP Foundation Web Respository",
     "language": "HTML",
-    "stars": 115,
+    "stars": 116,
     "forks": 189,
     "open_issues": 4,
     "topics": [
@@ -544,7 +502,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 7727,
-    "watchers": 115
+    "watchers": 116
   },
   {
     "org": "OWASP",
@@ -553,9 +511,9 @@
     "url": "https://github.com/OWASP/ASVS",
     "description": "Application Security Verification Standard",
     "language": "HTML",
-    "stars": 3941,
+    "stars": 3948,
     "forks": 885,
-    "open_issues": 117,
+    "open_issues": 118,
     "topics": [],
     "maturity": "flagship",
     "pushed_at": "2026-12-08T10:49:39Z",
@@ -567,7 +525,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 165168,
-    "watchers": 3941
+    "watchers": 3948
   },
   {
     "org": "OWASP",
@@ -1952,8 +1910,8 @@
     "url": "https://github.com/OWASP/Top10",
     "description": "Official OWASP Top 10 Document Repository",
     "language": "HTML",
-    "stars": 6813,
-    "forks": 1209,
+    "stars": 6822,
+    "forks": 1210,
     "open_issues": 86,
     "topics": [],
     "maturity": "flagship",
@@ -1966,7 +1924,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 287357,
-    "watchers": 6813
+    "watchers": 6822
   },
   {
     "org": "OWASP",
@@ -3463,7 +3421,7 @@
     "language": "HTML",
     "stars": 162,
     "forks": 62,
-    "open_issues": 54,
+    "open_issues": 55,
     "topics": [
       "mcp-security",
       "mcptop10",
@@ -6747,7 +6705,7 @@
     "url": "https://github.com/OWASP/www-project-top-10-ci-cd-security-risks",
     "description": "OWASP Foundation Web Respository",
     "language": "HTML",
-    "stars": 113,
+    "stars": 112,
     "forks": 29,
     "open_issues": 3,
     "topics": [],
@@ -6761,7 +6719,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 3687,
-    "watchers": 113
+    "watchers": 112
   },
   {
     "org": "OWASP",
@@ -6784,29 +6742,6 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 9707,
-    "watchers": 3
-  },
-  {
-    "org": "OWASP",
-    "repo": "www-chapter-cairo",
-    "full_name": "OWASP/www-chapter-cairo",
-    "url": "https://github.com/OWASP/www-chapter-cairo",
-    "description": "OWASP Foundation Web Respository",
-    "language": "HTML",
-    "stars": 3,
-    "forks": 1,
-    "open_issues": 5,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2025-12-22T00:19:32Z",
-    "created_at": "2019-09-12T20:31:05Z",
-    "archived": false,
-    "license": null,
-    "default_branch": "master",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 1773,
     "watchers": 3
   },
   {
@@ -6834,6 +6769,29 @@
   },
   {
     "org": "OWASP",
+    "repo": "www-chapter-cairo",
+    "full_name": "OWASP/www-chapter-cairo",
+    "url": "https://github.com/OWASP/www-chapter-cairo",
+    "description": "OWASP Foundation Web Respository",
+    "language": "HTML",
+    "stars": 3,
+    "forks": 1,
+    "open_issues": 5,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2025-12-22T00:19:32Z",
+    "created_at": "2019-09-12T20:31:05Z",
+    "archived": false,
+    "license": null,
+    "default_branch": "master",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 1773,
+    "watchers": 3
+  },
+  {
+    "org": "OWASP",
     "repo": "www-chapter-jkpg",
     "full_name": "OWASP/www-chapter-jkpg",
     "url": "https://github.com/OWASP/www-chapter-jkpg",
@@ -6853,29 +6811,6 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 8729,
-    "watchers": 0
-  },
-  {
-    "org": "OWASP",
-    "repo": "www-chapter-cebu",
-    "full_name": "OWASP/www-chapter-cebu",
-    "url": "https://github.com/OWASP/www-chapter-cebu",
-    "description": "OWASP Foundation web repository",
-    "language": "HTML",
-    "stars": 0,
-    "forks": 1,
-    "open_issues": 4,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2025-12-22T00:19:31Z",
-    "created_at": "2025-02-25T02:04:57Z",
-    "archived": false,
-    "license": null,
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 1641,
     "watchers": 0
   },
   {
@@ -6900,6 +6835,29 @@
     "has_projects": true,
     "size_kb": 21,
     "watchers": 4
+  },
+  {
+    "org": "OWASP",
+    "repo": "www-chapter-cebu",
+    "full_name": "OWASP/www-chapter-cebu",
+    "url": "https://github.com/OWASP/www-chapter-cebu",
+    "description": "OWASP Foundation web repository",
+    "language": "HTML",
+    "stars": 0,
+    "forks": 1,
+    "open_issues": 4,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2025-12-22T00:19:31Z",
+    "created_at": "2025-02-25T02:04:57Z",
+    "archived": false,
+    "license": null,
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 1641,
+    "watchers": 0
   },
   {
     "org": "OWASP",
@@ -10898,7 +10856,7 @@
     "url": "https://github.com/OWASP/www-project-top-25-parameters",
     "description": "OWASP Foundation Web Respository",
     "language": "HTML",
-    "stars": 25,
+    "stars": 26,
     "forks": 11,
     "open_issues": 2,
     "topics": [
@@ -10918,7 +10876,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 2213,
-    "watchers": 25
+    "watchers": 26
   },
   {
     "org": "OWASP",
@@ -12417,7 +12375,7 @@
     "description": "OWASP Foundation Web Respository",
     "language": "HTML",
     "stars": 16,
-    "forks": 6,
+    "forks": 7,
     "open_issues": 2,
     "topics": [],
     "maturity": "flagship",
@@ -14110,7 +14068,7 @@
     "description": "The OWASP NodeGoat project provides an environment to learn how OWASP Top 10 security risks apply to web applications developed using Node.js and how to effectively address them.",
     "language": "HTML",
     "stars": 2096,
-    "forks": 3379,
+    "forks": 3384,
     "open_issues": 122,
     "topics": [
       "docker",
@@ -20118,7 +20076,7 @@
     "description": "OWASP Code Review Guide Web Repository",
     "language": "HTML",
     "stars": 156,
-    "forks": 36,
+    "forks": 35,
     "open_issues": 5,
     "topics": [
       "appsec",
@@ -23851,8 +23809,8 @@
     "description": "Data and schema powering the worlds largest collection of SBOM/xBOM products, projects, and services",
     "language": "HTML",
     "stars": 31,
-    "forks": 180,
-    "open_issues": 78,
+    "forks": 181,
+    "open_issues": 79,
     "topics": [
       "aibom",
       "cbom",
@@ -24050,7 +24008,7 @@
       "vulnerability-management"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-29T07:14:56Z",
+    "pushed_at": "2026-12-30T03:32:56Z",
     "created_at": "2024-10-15T00:19:12Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -24058,7 +24016,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 46363,
+    "size_kb": 46371,
     "watchers": 5
   },
   {
@@ -24182,7 +24140,7 @@
     "open_issues": 0,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-28T18:42:26Z",
+    "pushed_at": "2026-12-29T17:50:43Z",
     "created_at": "2015-12-16T16:43:52Z",
     "archived": false,
     "license": null,
@@ -24190,7 +24148,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 428688,
+    "size_kb": 432847,
     "watchers": 20
   },
   {
@@ -24202,7 +24160,7 @@
     "language": "HTML",
     "stars": 83,
     "forks": 139,
-    "open_issues": 43,
+    "open_issues": 40,
     "topics": [
       "appsec",
       "dast",
@@ -24215,7 +24173,7 @@
       "zaproxy"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-28T18:16:44Z",
+    "pushed_at": "2026-12-29T17:34:26Z",
     "created_at": "2020-01-27T10:06:19Z",
     "archived": false,
     "license": "MIT",
@@ -24223,7 +24181,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 107073,
+    "size_kb": 107088,
     "watchers": 83
   },
   {
