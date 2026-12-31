@@ -1,14 +1,41 @@
 [
   {
     "org": "DependencyTrack",
+    "repo": "frontend",
+    "full_name": "DependencyTrack/frontend",
+    "url": "https://github.com/DependencyTrack/frontend",
+    "description": "Frontend UI for Dependency-Track",
+    "language": "Vue",
+    "stars": 192,
+    "forks": 294,
+    "open_issues": 225,
+    "topics": [
+      "front-end",
+      "vue",
+      "vuejs"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-30T09:33:26Z",
+    "created_at": "2019-10-23T19:50:03Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": false,
+    "has_projects": false,
+    "size_kb": 34005,
+    "watchers": 192
+  },
+  {
+    "org": "DependencyTrack",
     "repo": "dependency-track",
     "full_name": "DependencyTrack/dependency-track",
     "url": "https://github.com/DependencyTrack/dependency-track",
     "description": "Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.",
     "language": "Java",
-    "stars": 4680,
+    "stars": 4684,
     "forks": 923,
-    "open_issues": 960,
+    "open_issues": 962,
     "topics": [
       "appsec",
       "bill-of-materials",
@@ -40,34 +67,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 144968,
-    "watchers": 4680
-  },
-  {
-    "org": "DependencyTrack",
-    "repo": "frontend",
-    "full_name": "DependencyTrack/frontend",
-    "url": "https://github.com/DependencyTrack/frontend",
-    "description": "Frontend UI for Dependency-Track",
-    "language": "Vue",
-    "stars": 192,
-    "forks": 294,
-    "open_issues": 223,
-    "topics": [
-      "front-end",
-      "vue",
-      "vuejs"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-28T01:25:24Z",
-    "created_at": "2019-10-23T19:50:03Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": false,
-    "has_projects": false,
-    "size_kb": 38083,
-    "watchers": 192
+    "watchers": 4684
   },
   {
     "org": "DependencyTrack",
@@ -124,7 +124,7 @@
     "language": "Go",
     "stars": 40,
     "forks": 32,
-    "open_issues": 10,
+    "open_issues": 11,
     "topics": [
       "bom",
       "client",

@@ -6,9 +6,9 @@
     "url": "https://github.com/CycloneDX/specification",
     "description": "OWASP CycloneDX is a full-stack Bill of Materials (BOM) standard that provides advanced supply chain capabilities for cyber risk reduction. SBOM, SaaSBOM, HBOM, AI/ML-BOM, CBOM, OBOM, MBOM, VDR, and VEX",
     "language": "XSLT",
-    "stars": 598,
-    "forks": 105,
-    "open_issues": 257,
+    "stars": 599,
+    "forks": 106,
+    "open_issues": 259,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -32,7 +32,7 @@
       "vex"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-29T13:04:43Z",
+    "pushed_at": "2026-12-30T16:02:05Z",
     "created_at": "2017-05-29T02:22:06Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -40,7 +40,7 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 19791,
-    "watchers": 598
+    "size_kb": 18524,
+    "watchers": 599
   }
 ]

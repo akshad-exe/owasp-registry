@@ -19,7 +19,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 2578,
+    "size_kb": 2660,
     "watchers": 31
   },
   {
@@ -253,7 +253,7 @@
     "language": "PHP",
     "stars": 93,
     "forks": 8,
-    "open_issues": 22,
+    "open_issues": 21,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -273,7 +273,7 @@
       "spdx"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-30T05:11:17Z",
+    "pushed_at": "2026-12-30T11:59:23Z",
     "created_at": "2019-08-09T00:04:56Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -281,7 +281,7 @@
     "has_discussions": true,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 1690,
+    "size_kb": 1691,
     "watchers": 93
   },
   {
@@ -293,7 +293,7 @@
     "language": "PHP",
     "stars": 14,
     "forks": 1,
-    "open_issues": 29,
+    "open_issues": 28,
     "topics": [
       "bill-of-materials",
       "bom",
@@ -312,7 +312,7 @@
       "vex"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-30T01:27:57Z",
+    "pushed_at": "2026-12-30T11:59:17Z",
     "created_at": "2021-09-12T10:00:04Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -403,8 +403,8 @@
     "description": "Vulnerable Application written in PHP",
     "language": "PHP",
     "stars": 12,
-    "forks": 38,
-    "open_issues": 21,
+    "forks": 39,
+    "open_issues": 22,
     "topics": [
       "apache",
       "appsec",

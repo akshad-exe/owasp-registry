@@ -1,12 +1,42 @@
 [
   {
     "org": "owasp-modsecurity",
+    "repo": "ModSecurity-nginx",
+    "full_name": "owasp-modsecurity/ModSecurity-nginx",
+    "url": "https://github.com/owasp-modsecurity/ModSecurity-nginx",
+    "description": "ModSecurity v3 Nginx Connector",
+    "language": "Perl",
+    "stars": 1870,
+    "forks": 313,
+    "open_issues": 80,
+    "topics": [
+      "libmodsecurity",
+      "modsecurity",
+      "modsecurity-nginx",
+      "nginx",
+      "nginx-connector",
+      "waf"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2026-12-30T16:59:57Z",
+    "created_at": "2015-06-23T16:48:05Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "master",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 2122,
+    "watchers": 1870
+  },
+  {
+    "org": "owasp-modsecurity",
     "repo": "ModSecurity",
     "full_name": "owasp-modsecurity/ModSecurity",
     "url": "https://github.com/owasp-modsecurity/ModSecurity",
     "description": "ModSecurity is an open source, cross platform web application firewall (WAF) engine for Apache, IIS and Nginx. It has a robust event-based programming language which provides protection from a range of attacks against web applications and allows for HTTP traffic monitoring, logging and real-time analysis.",
     "language": "C++",
-    "stars": 9937,
+    "stars": 9939,
     "forks": 1775,
     "open_issues": 363,
     "topics": [
@@ -26,7 +56,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 81339,
-    "watchers": 9937
+    "watchers": 9939
   },
   {
     "org": "owasp-modsecurity",
@@ -50,36 +80,6 @@
     "has_projects": true,
     "size_kb": 14686,
     "watchers": 3
-  },
-  {
-    "org": "owasp-modsecurity",
-    "repo": "ModSecurity-nginx",
-    "full_name": "owasp-modsecurity/ModSecurity-nginx",
-    "url": "https://github.com/owasp-modsecurity/ModSecurity-nginx",
-    "description": "ModSecurity v3 Nginx Connector",
-    "language": "Perl",
-    "stars": 1870,
-    "forks": 313,
-    "open_issues": 82,
-    "topics": [
-      "libmodsecurity",
-      "modsecurity",
-      "modsecurity-nginx",
-      "nginx",
-      "nginx-connector",
-      "waf"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-21T21:25:58Z",
-    "created_at": "2015-06-23T16:48:05Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "master",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 2008,
-    "watchers": 1870
   },
   {
     "org": "owasp-modsecurity",
