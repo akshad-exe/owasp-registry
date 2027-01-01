@@ -354,8 +354,8 @@
     "description": "Official ModSecurity Docker + Core Rule Set (CRS) images",
     "language": "Shell",
     "stars": 467,
-    "forks": 95,
-    "open_issues": 6,
+    "forks": 96,
+    "open_issues": 8,
     "topics": [
       "core-rule-set",
       "docker",

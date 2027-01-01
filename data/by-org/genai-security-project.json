@@ -1,6 +1,40 @@
 [
   {
     "org": "GenAI-Security-Project",
+    "repo": "agent-control-standard",
+    "full_name": "GenAI-Security-Project/agent-control-standard",
+    "url": "https://github.com/GenAI-Security-Project/agent-control-standard",
+    "description": "The open standard for runtime agent control — declarative hooks, policy enforcement, and observability across AI agent frameworks.",
+    "language": "Python",
+    "stars": 329,
+    "forks": 113,
+    "open_issues": 314,
+    "topics": [
+      "agent-safety",
+      "ai-agents",
+      "governance",
+      "middleware",
+      "observability",
+      "open-standard",
+      "opentelemetry",
+      "owasp",
+      "policy-enforcement",
+      "runtime-control"
+    ],
+    "maturity": "incubator",
+    "pushed_at": "2026-12-31T10:02:33Z",
+    "created_at": "2026-04-10T22:30:37Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "integration",
+    "has_discussions": true,
+    "has_wiki": false,
+    "has_projects": true,
+    "size_kb": 115162,
+    "watchers": 329
+  },
+  {
+    "org": "GenAI-Security-Project",
     "repo": "GenAI-Red-Team-Lab",
     "full_name": "GenAI-Security-Project/GenAI-Red-Team-Lab",
     "url": "https://github.com/GenAI-Security-Project/GenAI-Red-Team-Lab",
@@ -21,40 +55,6 @@
     "has_projects": false,
     "size_kb": 7409,
     "watchers": 96
-  },
-  {
-    "org": "GenAI-Security-Project",
-    "repo": "agent-control-standard",
-    "full_name": "GenAI-Security-Project/agent-control-standard",
-    "url": "https://github.com/GenAI-Security-Project/agent-control-standard",
-    "description": "The open standard for runtime agent control — declarative hooks, policy enforcement, and observability across AI agent frameworks.",
-    "language": "Python",
-    "stars": 326,
-    "forks": 112,
-    "open_issues": 314,
-    "topics": [
-      "agent-safety",
-      "ai-agents",
-      "governance",
-      "middleware",
-      "observability",
-      "open-standard",
-      "opentelemetry",
-      "owasp",
-      "policy-enforcement",
-      "runtime-control"
-    ],
-    "maturity": "incubator",
-    "pushed_at": "2026-12-28T14:21:52Z",
-    "created_at": "2026-04-10T22:30:37Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "integration",
-    "has_discussions": true,
-    "has_wiki": false,
-    "has_projects": true,
-    "size_kb": 115160,
-    "watchers": 326
   },
   {
     "org": "GenAI-Security-Project",
@@ -100,9 +100,9 @@
     "url": "https://github.com/GenAI-Security-Project/finbot-ctf",
     "description": null,
     "language": "Python",
-    "stars": 153,
-    "forks": 130,
-    "open_issues": 562,
+    "stars": 155,
+    "forks": 133,
+    "open_issues": 567,
     "topics": [],
     "maturity": "incubator",
     "pushed_at": "2026-12-28T01:04:24Z",
@@ -114,7 +114,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 11706,
-    "watchers": 153
+    "watchers": 155
   },
   {
     "org": "GenAI-Security-Project",
@@ -321,7 +321,7 @@
     "url": "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10",
     "description": "OWASP Top 10 for Large Language Model Applications",
     "language": "JavaScript",
-    "stars": 218,
+    "stars": 219,
     "forks": 64,
     "open_issues": 80,
     "topics": [],
@@ -335,7 +335,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 12052,
-    "watchers": 218
+    "watchers": 219
   },
   {
     "org": "GenAI-Security-Project",

@@ -33,7 +33,7 @@
     "url": "https://github.com/DependencyTrack/dependency-track",
     "description": "Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.",
     "language": "Java",
-    "stars": 4684,
+    "stars": 4690,
     "forks": 923,
     "open_issues": 962,
     "topics": [
@@ -67,7 +67,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 144968,
-    "watchers": 4684
+    "watchers": 4690
   },
   {
     "org": "DependencyTrack",
