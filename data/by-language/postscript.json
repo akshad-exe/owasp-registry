@@ -6,7 +6,7 @@
     "url": "https://github.com/OWASP/www-committee-chapter",
     "description": "OWASP Foundation Web Respository",
     "language": "PostScript",
-    "stars": 16,
+    "stars": 17,
     "forks": 27,
     "open_issues": 3,
     "topics": [],
@@ -20,6 +20,6 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 54504,
-    "watchers": 16
+    "watchers": 17
   }
 ]

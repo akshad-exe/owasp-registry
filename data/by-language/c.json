@@ -6,7 +6,7 @@
     "url": "https://github.com/OWASP/IoTGoat",
     "description": " IoTGoat is a deliberately insecure firmware created to educate software developers and security professionals with testing commonly found vulnerabilities in IoT devices.",
     "language": "C",
-    "stars": 985,
+    "stars": 986,
     "forks": 159,
     "open_issues": 1,
     "topics": [
@@ -29,7 +29,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 214171,
-    "watchers": 985
+    "watchers": 986
   },
   {
     "org": "OWASP",
@@ -78,7 +78,7 @@
     "description": "OWASP iGoat (Swift) - A Damn Vulnerable Swift Application for iOS",
     "language": "C",
     "stars": 463,
-    "forks": 226,
+    "forks": 227,
     "open_issues": 12,
     "topics": [
       "insecure-data-storage",
@@ -131,7 +131,7 @@
     "url": "https://github.com/OWASP/mas-crackmes",
     "description": "The MAS Crackmes aka. UnCrackable Apps, a collection of mobile reverse engineering challenges part of the OWASP MAS project.",
     "language": "C",
-    "stars": 41,
+    "stars": 42,
     "forks": 16,
     "open_issues": 0,
     "topics": [
@@ -158,7 +158,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 9673,
-    "watchers": 41
+    "watchers": 42
   },
   {
     "org": "corazawaf",

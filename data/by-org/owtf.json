@@ -6,7 +6,7 @@
     "url": "https://github.com/owtf/owtf",
     "description": "Offensive Web Testing Framework (OWTF), is a framework which tries to unite great tools and make pen testing more efficient http://owtf.org https://twitter.com/owtfp",
     "language": "Python",
-    "stars": 1985,
+    "stars": 1986,
     "forks": 504,
     "open_issues": 168,
     "topics": [
@@ -29,7 +29,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 31084,
-    "watchers": 1985
+    "watchers": 1986
   },
   {
     "org": "owtf",

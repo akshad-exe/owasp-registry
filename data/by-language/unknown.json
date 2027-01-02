@@ -1,38 +1,12 @@
 [
   {
     "org": "OWASP",
-    "repo": "DevGuide",
-    "full_name": "OWASP/DevGuide",
-    "url": "https://github.com/OWASP/DevGuide",
-    "description": "The OWASP Developer Guide",
-    "language": null,
-    "stars": 2203,
-    "forks": 411,
-    "open_issues": 15,
-    "topics": [
-      "owasp",
-      "owasp-developer-guide"
-    ],
-    "maturity": "flagship",
-    "pushed_at": "2027-01-01T01:45:28Z",
-    "created_at": "2013-11-22T15:42:22Z",
-    "archived": false,
-    "license": "CC-BY-SA-4.0",
-    "default_branch": "main",
-    "has_discussions": true,
-    "has_wiki": true,
-    "has_projects": false,
-    "size_kb": 52571,
-    "watchers": 2203
-  },
-  {
-    "org": "OWASP",
     "repo": "www-project-spvs",
     "full_name": "OWASP/www-project-spvs",
     "url": "https://github.com/OWASP/www-project-spvs",
     "description": "The Secure Pipeline Verification Standard (SPVS) is a comprehensive, security-focused framework designed to assess, enhance, and standardize the security maturity of software delivery pipelines across the full lifecycle: Plan, Develop, Integrate, Release, and Operate.",
     "language": null,
-    "stars": 89,
+    "stars": 90,
     "forks": 19,
     "open_issues": 17,
     "topics": [
@@ -56,7 +30,7 @@
       "verification-standard"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-31T17:37:41Z",
+    "pushed_at": "2027-01-02T01:59:58Z",
     "created_at": "2024-08-03T21:50:44Z",
     "archived": false,
     "license": "CC-BY-SA-4.0",
@@ -64,8 +38,80 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 20861,
-    "watchers": 89
+    "size_kb": 23319,
+    "watchers": 90
+  },
+  {
+    "org": "OWASP",
+    "repo": "BomLens",
+    "full_name": "OWASP/BomLens",
+    "url": "https://github.com/OWASP/BomLens",
+    "description": "Local-first SBOM generator and open-source risk assessor. Development happens at sktelecom/bomlens.",
+    "language": null,
+    "stars": 2,
+    "forks": 1,
+    "open_issues": 0,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2027-01-02T01:23:18Z",
+    "created_at": "2026-10-18T20:42:55Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 9,
+    "watchers": 2
+  },
+  {
+    "org": "OWASP",
+    "repo": "Audio-Video-Communications-Top-10",
+    "full_name": "OWASP/Audio-Video-Communications-Top-10",
+    "url": "https://github.com/OWASP/Audio-Video-Communications-Top-10",
+    "description": null,
+    "language": null,
+    "stars": 0,
+    "forks": 1,
+    "open_issues": 0,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2027-01-01T22:32:51Z",
+    "created_at": "2026-07-24T02:16:21Z",
+    "archived": false,
+    "license": "GPL-3.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 152,
+    "watchers": 0
+  },
+  {
+    "org": "OWASP",
+    "repo": "DevGuide",
+    "full_name": "OWASP/DevGuide",
+    "url": "https://github.com/OWASP/DevGuide",
+    "description": "The OWASP Developer Guide",
+    "language": null,
+    "stars": 2203,
+    "forks": 411,
+    "open_issues": 15,
+    "topics": [
+      "owasp",
+      "owasp-developer-guide"
+    ],
+    "maturity": "flagship",
+    "pushed_at": "2027-01-01T01:45:28Z",
+    "created_at": "2013-11-22T15:42:22Z",
+    "archived": false,
+    "license": "CC-BY-SA-4.0",
+    "default_branch": "main",
+    "has_discussions": true,
+    "has_wiki": true,
+    "has_projects": false,
+    "size_kb": 52571,
+    "watchers": 2203
   },
   {
     "org": "OWASP",
@@ -105,9 +151,9 @@
     "url": "https://github.com/OWASP/AISVS",
     "description": "The AI Security Verification Standard (AISVS) focuses on providing developers, architects, and security professionals with a structured checklist to verify the security of AI-driven applications.",
     "language": null,
-    "stars": 680,
-    "forks": 198,
-    "open_issues": 13,
+    "stars": 682,
+    "forks": 199,
+    "open_issues": 16,
     "topics": [
       "aisecurity"
     ],
@@ -121,7 +167,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 30154,
-    "watchers": 680
+    "watchers": 682
   },
   {
     "org": "OWASP",
@@ -437,29 +483,6 @@
     "has_projects": true,
     "size_kb": 981,
     "watchers": 127
-  },
-  {
-    "org": "OWASP",
-    "repo": "BomLens",
-    "full_name": "OWASP/BomLens",
-    "url": "https://github.com/OWASP/BomLens",
-    "description": "Local-first SBOM generator and open-source risk assessor. Development happens at sktelecom/bomlens.",
-    "language": null,
-    "stars": 2,
-    "forks": 1,
-    "open_issues": 0,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-11-22T02:40:01Z",
-    "created_at": "2026-10-18T20:42:55Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 8,
-    "watchers": 2
   },
   {
     "org": "OWASP",
@@ -1153,29 +1176,6 @@
     "has_projects": true,
     "size_kb": 14,
     "watchers": 1
-  },
-  {
-    "org": "OWASP",
-    "repo": "Audio-Video-Communications-Top-10",
-    "full_name": "OWASP/Audio-Video-Communications-Top-10",
-    "url": "https://github.com/OWASP/Audio-Video-Communications-Top-10",
-    "description": null,
-    "language": null,
-    "stars": 0,
-    "forks": 1,
-    "open_issues": 0,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-07-24T02:16:22Z",
-    "created_at": "2026-07-24T02:16:21Z",
-    "archived": false,
-    "license": "GPL-3.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 14,
-    "watchers": 0
   },
   {
     "org": "OWASP",
@@ -4812,7 +4812,7 @@
       "visibility"
     ],
     "maturity": "flagship",
-    "pushed_at": "2026-12-31T02:03:05Z",
+    "pushed_at": "2027-01-01T21:13:07Z",
     "created_at": "2024-02-20T17:20:36Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -4820,7 +4820,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 8004,
+    "size_kb": 8028,
     "watchers": 55
   },
   {
@@ -4835,7 +4835,7 @@
     "open_issues": 0,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2025-08-03T19:36:45Z",
+    "pushed_at": "2027-01-01T20:40:54Z",
     "created_at": "2023-07-25T04:11:37Z",
     "archived": false,
     "license": null,
@@ -4843,7 +4843,7 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 13,
+    "size_kb": 14,
     "watchers": 1
   },
   {
@@ -5857,7 +5857,7 @@
     "open_issues": 0,
     "topics": [],
     "maturity": "flagship",
-    "pushed_at": "2026-12-31T19:29:18Z",
+    "pushed_at": "2027-01-02T08:21:13Z",
     "created_at": "2024-01-22T12:25:40Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -5865,7 +5865,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": false,
-    "size_kb": 318,
+    "size_kb": 336,
     "watchers": 2
   },
   {
@@ -6822,7 +6822,7 @@
     "url": "https://github.com/owasp-oasis/project-overview",
     "description": "General project information.",
     "language": null,
-    "stars": 45,
+    "stars": 46,
     "forks": 3,
     "open_issues": 1,
     "topics": [],
@@ -6836,7 +6836,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 394,
-    "watchers": 45
+    "watchers": 46
   },
   {
     "org": "owasp-oasis",

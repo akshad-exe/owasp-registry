@@ -627,7 +627,7 @@
     "url": "https://github.com/owasp-oasis/project-overview",
     "description": "General project information.",
     "language": null,
-    "stars": 45,
+    "stars": 46,
     "forks": 3,
     "open_issues": 1,
     "topics": [],
@@ -641,7 +641,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 394,
-    "watchers": 45
+    "watchers": 46
   },
   {
     "org": "owasp-oasis",

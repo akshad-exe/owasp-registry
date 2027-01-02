@@ -345,9 +345,9 @@
     "url": "https://github.com/owasp-amass/amass",
     "description": "In-depth attack surface mapping and asset discovery",
     "language": "Go",
-    "stars": 15701,
+    "stars": 15705,
     "forks": 2241,
-    "open_issues": 122,
+    "open_issues": 121,
     "topics": [
       "attack-surfaces",
       "dns",
@@ -364,7 +364,7 @@
       "subdomain"
     ],
     "maturity": "flagship",
-    "pushed_at": "2027-01-01T05:36:32Z",
+    "pushed_at": "2027-01-02T06:30:14Z",
     "created_at": "2018-07-10T16:05:08Z",
     "archived": false,
     "license": "NOASSERTION",
@@ -372,8 +372,8 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 405414,
-    "watchers": 15701
+    "size_kb": 406496,
+    "watchers": 15705
   },
   {
     "org": "owasp-amass",
@@ -394,7 +394,7 @@
       "vulnerability-management"
     ],
     "maturity": "flagship",
-    "pushed_at": "2027-01-01T04:23:28Z",
+    "pushed_at": "2027-01-02T06:26:50Z",
     "created_at": "2023-05-09T13:49:01Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -402,8 +402,31 @@
     "has_discussions": false,
     "has_wiki": true,
     "has_projects": true,
-    "size_kb": 1951,
+    "size_kb": 2069,
     "watchers": 31
+  },
+  {
+    "org": "owasp-amass",
+    "repo": "open-asset-model",
+    "full_name": "owasp-amass/open-asset-model",
+    "url": "https://github.com/owasp-amass/open-asset-model",
+    "description": "Asset definitions for an organization's external attack surface",
+    "language": "Go",
+    "stars": 70,
+    "forks": 18,
+    "open_issues": 1,
+    "topics": [],
+    "maturity": "flagship",
+    "pushed_at": "2027-01-02T01:59:28Z",
+    "created_at": "2023-05-09T13:44:31Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 1002,
+    "watchers": 70
   },
   {
     "org": "owasp-amass",
@@ -461,29 +484,6 @@
     "watchers": 55
   },
   {
-    "org": "owasp-amass",
-    "repo": "open-asset-model",
-    "full_name": "owasp-amass/open-asset-model",
-    "url": "https://github.com/owasp-amass/open-asset-model",
-    "description": "Asset definitions for an organization's external attack surface",
-    "language": "Go",
-    "stars": 70,
-    "forks": 18,
-    "open_issues": 1,
-    "topics": [],
-    "maturity": "flagship",
-    "pushed_at": "2026-12-28T18:33:12Z",
-    "created_at": "2023-05-09T13:44:31Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 974,
-    "watchers": 70
-  },
-  {
     "org": "coreruleset",
     "repo": "project-seaweed",
     "full_name": "coreruleset/project-seaweed",
@@ -500,7 +500,7 @@
       "waf"
     ],
     "maturity": "flagship",
-    "pushed_at": "2027-01-01T08:46:15Z",
+    "pushed_at": "2027-01-01T14:58:47Z",
     "created_at": "2022-08-29T17:39:27Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -508,7 +508,7 @@
     "has_discussions": false,
     "has_wiki": false,
     "has_projects": true,
-    "size_kb": 1257,
+    "size_kb": 1256,
     "watchers": 9
   },
   {
@@ -715,6 +715,29 @@
   },
   {
     "org": "corazawaf",
+    "repo": "charts",
+    "full_name": "corazawaf/charts",
+    "url": "https://github.com/corazawaf/charts",
+    "description": "Helm Charts for installing Coraza",
+    "language": "Go",
+    "stars": 4,
+    "forks": 2,
+    "open_issues": 4,
+    "topics": [],
+    "maturity": "production",
+    "pushed_at": "2027-01-02T02:01:36Z",
+    "created_at": "2025-06-25T11:32:23Z",
+    "archived": false,
+    "license": "Apache-2.0",
+    "default_branch": "main",
+    "has_discussions": false,
+    "has_wiki": true,
+    "has_projects": true,
+    "size_kb": 159,
+    "watchers": 4
+  },
+  {
+    "org": "corazawaf",
     "repo": "coraza-spoa",
     "full_name": "corazawaf/coraza-spoa",
     "url": "https://github.com/corazawaf/coraza-spoa",
@@ -731,7 +754,7 @@
       "web-application-firewall"
     ],
     "maturity": "production",
-    "pushed_at": "2027-01-01T03:08:27Z",
+    "pushed_at": "2027-01-02T01:54:32Z",
     "created_at": "2022-03-16T07:37:41Z",
     "archived": false,
     "license": "Apache-2.0",
@@ -749,8 +772,8 @@
     "url": "https://github.com/corazawaf/coraza",
     "description": "OWASP Coraza WAF is a golang modsecurity compatible web application firewall library",
     "language": "Go",
-    "stars": 4171,
-    "forks": 420,
+    "stars": 4172,
+    "forks": 421,
     "open_issues": 155,
     "topics": [
       "coraza",
@@ -776,7 +799,7 @@
     "has_wiki": false,
     "has_projects": true,
     "size_kb": 32685,
-    "watchers": 4171
+    "watchers": 4172
   },
   {
     "org": "corazawaf",
@@ -785,7 +808,7 @@
     "url": "https://github.com/corazawaf/coraza-caddy",
     "description": "OWASP Coraza middleware for Caddy. It provides Web Application Firewall capabilities",
     "language": "Go",
-    "stars": 723,
+    "stars": 724,
     "forks": 80,
     "open_issues": 13,
     "topics": [
@@ -809,30 +832,7 @@
     "has_wiki": true,
     "has_projects": true,
     "size_kb": 13333,
-    "watchers": 723
-  },
-  {
-    "org": "corazawaf",
-    "repo": "charts",
-    "full_name": "corazawaf/charts",
-    "url": "https://github.com/corazawaf/charts",
-    "description": "Helm Charts for installing Coraza",
-    "language": "Go",
-    "stars": 4,
-    "forks": 2,
-    "open_issues": 4,
-    "topics": [],
-    "maturity": "production",
-    "pushed_at": "2027-01-01T00:58:48Z",
-    "created_at": "2025-06-25T11:32:23Z",
-    "archived": false,
-    "license": "Apache-2.0",
-    "default_branch": "main",
-    "has_discussions": false,
-    "has_wiki": true,
-    "has_projects": true,
-    "size_kb": 157,
-    "watchers": 4
+    "watchers": 724
   },
   {
     "org": "corazawaf",
